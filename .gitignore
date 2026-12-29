@@ -1,0 +1,22 @@
+# Copyrighted IEEE standard PDF — keep local copy in raw/ only
+raw/*.pdf
+raw/*.PDF
+
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Scratch
+__pycache__/
+*.pyc
+.ua/intermediate/
+.ua/tmp/

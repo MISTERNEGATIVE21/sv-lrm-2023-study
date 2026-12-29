@@ -1,0 +1,5604 @@
+{
+  "standard": "IEEE Std 1800-2023",
+  "title": "SystemVerilog\u2014Unified Hardware Design, Specification, and Verification Language",
+  "totalPages": 1354,
+  "clauseCount": 41,
+  "annexCount": 17,
+  "subsectionCount": 620,
+  "keywordCount": 248,
+  "categories": {
+    "foundations": "Foundations & Scheduling",
+    "types-and-oop": "Data Types, Aggregates & OOP",
+    "procedural-rtl": "Procedural RTL & Expressions",
+    "hierarchy-design": "Hierarchy, Interfaces & Packages",
+    "verification": "Verification (SVA, CRV & Coverage)",
+    "system-io": "System Tasks, I/O & Directives",
+    "gate-timing": "Gate-Level, UDPs & Timing",
+    "apis-pli": "Foreign APIs (DPI-C & VPI)",
+    "annexes": "Normative & Informative Annexes"
+  },
+  "entries": [
+    {
+      "id": "clause-01",
+      "kind": "clause",
+      "number": "1",
+      "title": "Overview",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "foundations",
+      "categoryLabel": "Foundations & Scheduling",
+      "importance": "Core",
+      "complexity": "simple",
+      "page": 41,
+      "endPage": 47,
+      "pageCount": 7,
+      "summary": "Establishes scope, purpose, BNF notation, color conventions, and deprecated clause pointers for IEEE Std 1800-2023.",
+      "pdfExcerpt": "IEEE Standard for SystemVerilog\u2014 Specification, and Verification This standard provides the definition of the language syntax and semantics for the IEEE Std 1800\u2122 SystemVerilog language, which is a unified hardware design, specification, and verification language. The standard includes support for behavioral, register transfer level (RTL), and gate-level hardware descriptions; testbench, coverage, assertion, object-oriented, and constrained random constructs; and also provides application programming interfaces (APIs) to foreign programming languages. This standard develops the IEEE Std 1800 SystemVerilog language in order to meet the increasing usage of the language in specification, design, and verification of hardware.",
+      "relatedLinks": [
+        "clause-02",
+        "clause-03",
+        "annex-a",
+        "annex-b",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "1.1",
+          "title": "Scope",
+          "page": 41
+        },
+        {
+          "number": "1.2",
+          "title": "Purpose",
+          "page": 41
+        },
+        {
+          "number": "1.3",
+          "title": "Content summary",
+          "page": 41
+        },
+        {
+          "number": "1.4",
+          "title": "Special terms",
+          "page": 42
+        },
+        {
+          "number": "1.5",
+          "title": "Conventions used in this standard",
+          "page": 42
+        },
+        {
+          "number": "1.6",
+          "title": "Syntactic description",
+          "page": 43
+        },
+        {
+          "number": "1.7",
+          "title": "Use of color in this standard",
+          "page": 43
+        },
+        {
+          "number": "1.8",
+          "title": "Contents of this standard",
+          "page": 43
+        },
+        {
+          "number": "1.9",
+          "title": "Deprecated clauses",
+          "page": 47
+        },
+        {
+          "number": "1.10",
+          "title": "Examples",
+          "page": 47
+        },
+        {
+          "number": "1.11",
+          "title": "Prerequisites",
+          "page": 47
+        }
+      ]
+    },
+    {
+      "id": "clause-02",
+      "kind": "clause",
+      "number": "2",
+      "title": "Normative references",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "foundations",
+      "categoryLabel": "Foundations & Scheduling",
+      "importance": "Reference",
+      "complexity": "simple",
+      "page": 48,
+      "endPage": 49,
+      "pageCount": 2,
+      "summary": "Lists normative IEEE and international standards required to interpret SystemVerilog-2023.",
+      "pdfExcerpt": "The following referenced documents are indispensable for the application of this standard (i.e., they must be understood and used, so each referenced document is cited in the text and its relationship to this document is explained). For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments or corrigenda) applies. Anderson, R., Biham, E., and Knudsen, L. \u201cSerpent: A Proposal for the Advanced Encryption Standard,\u201d NIST AES Proposal, 1998.12 ANSI X9.52-1998, American National Standard for Financial Services\u2014Triple Data Encryption Algorithm ElGamal, T.",
+      "relatedLinks": [
+        "clause-01",
+        "annex-q"
+      ],
+      "subsections": []
+    },
+    {
+      "id": "clause-03",
+      "kind": "clause",
+      "number": "3",
+      "title": "Design and verification building blocks",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "foundations",
+      "categoryLabel": "Foundations & Scheduling",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 50,
+      "endPage": 61,
+      "pageCount": 12,
+      "summary": "Introduces modules, programs, interfaces, checkers, packages, compilation units, namespaces, and timeunits/precision.",
+      "pdfExcerpt": "3. Design and verification building blocks This clause describes the following: \u2014 The purpose of modules, programs, interfaces, checkers, and primitives \u2014 An overview of subroutines \u2014 An overview of packages \u2014 An overview of configurations \u2014 An overview of design hierarchy \u2014 Definition of compilation and elaboration \u2014 Declaration name spaces \u2014 Simulation time, time units, and time precision This clause defines several important SystemVerilog terms and concepts that are used throughout this document. The clause also provides an overview of the purpose and usage of the modeling blocks used to represent a hardware design and its verification environment.",
+      "relatedLinks": [
+        "clause-04",
+        "clause-23",
+        "clause-24",
+        "clause-25",
+        "clause-26",
+        "rtl-best-practices"
+      ],
+      "subsections": [
+        {
+          "number": "3.1",
+          "title": "General",
+          "page": 50
+        },
+        {
+          "number": "3.2",
+          "title": "Design elements",
+          "page": 50
+        },
+        {
+          "number": "3.3",
+          "title": "Modules",
+          "page": 50
+        },
+        {
+          "number": "3.4",
+          "title": "Programs",
+          "page": 51
+        },
+        {
+          "number": "3.5",
+          "title": "Interfaces",
+          "page": 52
+        },
+        {
+          "number": "3.6",
+          "title": "Checkers",
+          "page": 53
+        },
+        {
+          "number": "3.7",
+          "title": "Primitives",
+          "page": 53
+        },
+        {
+          "number": "3.8",
+          "title": "Subroutines",
+          "page": 53
+        },
+        {
+          "number": "3.9",
+          "title": "Packages",
+          "page": 53
+        },
+        {
+          "number": "3.10",
+          "title": "Configurations",
+          "page": 54
+        },
+        {
+          "number": "3.11",
+          "title": "Overview of hierarchy",
+          "page": 54
+        },
+        {
+          "number": "3.12",
+          "title": "Compilation and elaboration",
+          "page": 55
+        },
+        {
+          "number": "3.13",
+          "title": "Name spaces",
+          "page": 57
+        },
+        {
+          "number": "3.14",
+          "title": "Simulation time units and precision",
+          "page": 58
+        }
+      ]
+    },
+    {
+      "id": "clause-04",
+      "kind": "clause",
+      "number": "4",
+      "title": "Scheduling semantics",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "foundations",
+      "categoryLabel": "Foundations & Scheduling",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 62,
+      "endPage": 72,
+      "pageCount": 11,
+      "summary": "Defines the stratified event queue across Active, Inactive, NBA, Observed, Reactive, Re-Inactive, Re-NBA, and Postponed regions.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Event-based simulation scheduling semantics \u2014 SystemVerilog\u2019s stratified event scheduling algorithm \u2014 Determinism and nondeterminism of event ordering \u2014 Possible sources of race conditions \u2014 PLI callback control points 4.2 Execution of a hardware model and its verification environment The balance of the clauses of this standard describe the behavior of each of the elements of the language. This clause gives an overview of the interactions between these elements, especially with respect to the scheduling and execution of events. The elements that make up the SystemVerilog language can be used to describe the behavior, at varying levels of abstraction, of electronic hardware.",
+      "relatedLinks": [
+        "clause-03",
+        "clause-09",
+        "clause-10",
+        "clause-14",
+        "clause-16",
+        "clause-24",
+        "scheduling-regions"
+      ],
+      "subsections": [
+        {
+          "number": "4.1",
+          "title": "General",
+          "page": 62
+        },
+        {
+          "number": "4.2",
+          "title": "Execution of a hardware model and its verification environment",
+          "page": 62
+        },
+        {
+          "number": "4.3",
+          "title": "Event simulation",
+          "page": 62
+        },
+        {
+          "number": "4.4",
+          "title": "Stratified event scheduler",
+          "page": 63
+        },
+        {
+          "number": "4.5",
+          "title": "SystemVerilog simulation reference algorithm",
+          "page": 68
+        },
+        {
+          "number": "4.6",
+          "title": "Determinism",
+          "page": 69
+        },
+        {
+          "number": "4.7",
+          "title": "Nondeterminism",
+          "page": 69
+        },
+        {
+          "number": "4.8",
+          "title": "Race conditions",
+          "page": 69
+        },
+        {
+          "number": "4.9",
+          "title": "Scheduling implication of assignments",
+          "page": 70
+        },
+        {
+          "number": "4.10",
+          "title": "PLI callback control points",
+          "page": 71
+        }
+      ]
+    },
+    {
+      "id": "clause-05",
+      "kind": "clause",
+      "number": "5",
+      "title": "Lexical conventions",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "foundations",
+      "categoryLabel": "Foundations & Scheduling",
+      "importance": "Core",
+      "complexity": "simple",
+      "page": 73,
+      "endPage": 87,
+      "pageCount": 15,
+      "summary": "Covers lexical tokens, comments, numbers, identifiers, attributes, and the new 2023 triple-quoted multiline string literals (`\"\"\"...\"\"\"`).",
+      "pdfExcerpt": "This clause describes the following: \u2014 Lexical tokens (white space, comments, operators) \u2014 Integer, real, string, array, structure, and time literals \u2014 Built-in method calls SystemVerilog source text files shall be a stream of lexical tokens. A lexical token shall consist of one or more characters. The layout of tokens in a source file shall be free format; that is, spaces and newline characters shall not be syntactically significant other than being token separators, except for escaped identifiers (see 5.6.1). The types of lexical tokens in the language are as follows: White space shall contain the characters for spaces, tabs, newlines, formfeeds, and end of file.",
+      "relatedLinks": [
+        "clause-06",
+        "clause-22",
+        "annex-b",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "5.1",
+          "title": "General",
+          "page": 73
+        },
+        {
+          "number": "5.2",
+          "title": "Lexical tokens",
+          "page": 73
+        },
+        {
+          "number": "5.3",
+          "title": "White space",
+          "page": 73
+        },
+        {
+          "number": "5.4",
+          "title": "Comments",
+          "page": 73
+        },
+        {
+          "number": "5.5",
+          "title": "Operators",
+          "page": 73
+        },
+        {
+          "number": "5.6",
+          "title": "Identifiers, keywords, and system names",
+          "page": 74
+        },
+        {
+          "number": "5.7",
+          "title": "Numbers",
+          "page": 75
+        },
+        {
+          "number": "5.8",
+          "title": "Time literals",
+          "page": 80
+        },
+        {
+          "number": "5.9",
+          "title": "String literals",
+          "page": 80
+        },
+        {
+          "number": "5.10",
+          "title": "Structure literals",
+          "page": 83
+        },
+        {
+          "number": "5.11",
+          "title": "Array literals",
+          "page": 85
+        },
+        {
+          "number": "5.12",
+          "title": "Attributes",
+          "page": 85
+        },
+        {
+          "number": "5.13",
+          "title": "Built-in methods",
+          "page": 87
+        }
+      ]
+    },
+    {
+      "id": "clause-06",
+      "kind": "clause",
+      "number": "6",
+      "title": "Data types",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "types-and-oop",
+      "categoryLabel": "Data Types, Aggregates & OOP",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 88,
+      "endPage": 145,
+      "pageCount": 58,
+      "summary": "Specifies 2-state vs 4-state types, nets vs variables, enums, typedefs, nettypes, parameter type restrictions (2023), and casting.",
+      "pdfExcerpt": "This clause describes the following: \u2014 SystemVerilog logic value and strength set \u2014 Singular variable declarations \u2014 Singular net and variable data types \u2014 Scope and lifetime of data \u2014 Type compatibility \u2014 Type operator and type casting 6.2 Data types and data objects SystemVerilog makes a distinction between an object and its data type. A data type is a set of values and a set of operations that can be performed on those values. Data types can be used to declare data objects or to define user-defined data types that are constructed from other data types. A data object is a named entity that has a data value and a data type associated with it, such as a parameter, a variable, or a net.",
+      "relatedLinks": [
+        "clause-05",
+        "clause-07",
+        "clause-10",
+        "clause-11",
+        "data-types-guide",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "6.1",
+          "title": "General",
+          "page": 88
+        },
+        {
+          "number": "6.2",
+          "title": "Data types and data objects",
+          "page": 88
+        },
+        {
+          "number": "6.3",
+          "title": "Value set",
+          "page": 88
+        },
+        {
+          "number": "6.4",
+          "title": "Singular and aggregate types",
+          "page": 89
+        },
+        {
+          "number": "6.5",
+          "title": "Nets and variables",
+          "page": 90
+        },
+        {
+          "number": "6.6",
+          "title": "Net types",
+          "page": 91
+        },
+        {
+          "number": "6.7",
+          "title": "Net declarations",
+          "page": 102
+        },
+        {
+          "number": "6.8",
+          "title": "Variable declarations",
+          "page": 105
+        },
+        {
+          "number": "6.9",
+          "title": "Vector declarations",
+          "page": 107
+        },
+        {
+          "number": "6.10",
+          "title": "Implicit declarations",
+          "page": 108
+        },
+        {
+          "number": "6.11",
+          "title": "Integer data types",
+          "page": 109
+        },
+        {
+          "number": "6.12",
+          "title": "Real, shortreal, and realtime data types",
+          "page": 110
+        },
+        {
+          "number": "6.13",
+          "title": "Void data type",
+          "page": 110
+        },
+        {
+          "number": "6.14",
+          "title": "Chandle data type",
+          "page": 111
+        },
+        {
+          "number": "6.15",
+          "title": "Class",
+          "page": 111
+        },
+        {
+          "number": "6.16",
+          "title": "String data type",
+          "page": 112
+        },
+        {
+          "number": "6.17",
+          "title": "Event data type",
+          "page": 117
+        },
+        {
+          "number": "6.18",
+          "title": "User-defined types",
+          "page": 117
+        },
+        {
+          "number": "6.19",
+          "title": "Enumerations",
+          "page": 119
+        },
+        {
+          "number": "6.20",
+          "title": "Constants",
+          "page": 124
+        },
+        {
+          "number": "6.21",
+          "title": "Scope and lifetime",
+          "page": 132
+        },
+        {
+          "number": "6.22",
+          "title": "Type compatibility",
+          "page": 134
+        },
+        {
+          "number": "6.23",
+          "title": "Type operator",
+          "page": 138
+        },
+        {
+          "number": "6.24",
+          "title": "Casting",
+          "page": 139
+        },
+        {
+          "number": "6.25",
+          "title": "Parameterized data types",
+          "page": 144
+        }
+      ]
+    },
+    {
+      "id": "clause-07",
+      "kind": "clause",
+      "number": "7",
+      "title": "Aggregate data types",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "types-and-oop",
+      "categoryLabel": "Data Types, Aggregates & OOP",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 146,
+      "endPage": 178,
+      "pageCount": 33,
+      "summary": "Covers packed/unpacked structs, unions, fixed/dynamic/associative arrays, queues, array manipulation methods including 2023 `map()`.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Structure definitions and usage \u2014 Union definitions and usage \u2014 Packed arrays, unpacked arrays, including dynamic arrays, associative arrays, and queues \u2014 Array query and manipulation methods A structure represents a collection of data types that can be referenced as a whole, or the individual data types that make up the structure can be referenced by name. By default, structures are unpacked, meaning that there is an implementation-dependent packing of the data types. Unpacked structures can contain any data type. Structure declarations follow the C syntax, but without the optional structure tags before the \u201c{\u201d. The syntax for structure declarations is shown in Syntax 7-1. ...",
+      "relatedLinks": [
+        "clause-06",
+        "clause-08",
+        "clause-11",
+        "data-types-guide",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "7.1",
+          "title": "General",
+          "page": 146
+        },
+        {
+          "number": "7.2",
+          "title": "Structures",
+          "page": 146
+        },
+        {
+          "number": "7.3",
+          "title": "Unions",
+          "page": 148
+        },
+        {
+          "number": "7.4",
+          "title": "Packed and unpacked arrays",
+          "page": 153
+        },
+        {
+          "number": "7.5",
+          "title": "Dynamic arrays",
+          "page": 157
+        },
+        {
+          "number": "7.6",
+          "title": "Array assignments",
+          "page": 160
+        },
+        {
+          "number": "7.7",
+          "title": "Arrays as arguments to subroutines",
+          "page": 162
+        },
+        {
+          "number": "7.8",
+          "title": "Associative arrays",
+          "page": 163
+        },
+        {
+          "number": "7.9",
+          "title": "Associative array methods",
+          "page": 166
+        },
+        {
+          "number": "7.10",
+          "title": "Queues",
+          "page": 169
+        },
+        {
+          "number": "7.11",
+          "title": "Array querying functions",
+          "page": 173
+        },
+        {
+          "number": "7.12",
+          "title": "Array manipulation methods",
+          "page": 173
+        }
+      ]
+    },
+    {
+      "id": "clause-08",
+      "kind": "clause",
+      "number": "8",
+      "title": "Classes",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "types-and-oop",
+      "categoryLabel": "Data Types, Aggregates & OOP",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 179,
+      "endPage": 219,
+      "pageCount": 41,
+      "summary": "Full OOP specification: classes, inheritance, polymorphism, interface classes, `:final`/`:initial`/`:extends` (2023), and `std::weak_reference` (Clause 8.30).",
+      "pdfExcerpt": "This clause describes the following: \u2014 Virtual classes and methods \u2014 Parameterized classes A class is a type that includes data and subroutines (functions and tasks) that operate on those data. A class\u2019s data are referred to as class properties, and its subroutines are called methods; both are members of the class. The class properties and methods, taken together, define the contents and capabilities of some kind of object. For example, a packet might be an object. It might have a command field, an address, a sequence number, a time stamp, and a packet payload. In addition, there are various things that can be done with a packet: initialize the packet, set the command, read the packet\u2019s status, or check the sequence number.",
+      "relatedLinks": [
+        "clause-07",
+        "clause-13",
+        "clause-18",
+        "oop-and-classes",
+        "whats-new-2023",
+        "annex-g"
+      ],
+      "subsections": [
+        {
+          "number": "8.1",
+          "title": "General",
+          "page": 179
+        },
+        {
+          "number": "8.2",
+          "title": "Overview",
+          "page": 179
+        },
+        {
+          "number": "8.3",
+          "title": "Syntax",
+          "page": 180
+        },
+        {
+          "number": "8.4",
+          "title": "Objects (class instance)",
+          "page": 181
+        },
+        {
+          "number": "8.5",
+          "title": "Object properties and object parameter data",
+          "page": 183
+        },
+        {
+          "number": "8.6",
+          "title": "Object methods",
+          "page": 183
+        },
+        {
+          "number": "8.7",
+          "title": "Constructors",
+          "page": 184
+        },
+        {
+          "number": "8.8",
+          "title": "Typed constructor calls",
+          "page": 185
+        },
+        {
+          "number": "8.9",
+          "title": "Static class properties",
+          "page": 186
+        },
+        {
+          "number": "8.10",
+          "title": "Static methods",
+          "page": 186
+        },
+        {
+          "number": "8.11",
+          "title": "This",
+          "page": 187
+        },
+        {
+          "number": "8.12",
+          "title": "Assignment, renaming, and copying",
+          "page": 187
+        },
+        {
+          "number": "8.13",
+          "title": "Inheritance and subclasses",
+          "page": 189
+        },
+        {
+          "number": "8.14",
+          "title": "Overridden members",
+          "page": 190
+        },
+        {
+          "number": "8.15",
+          "title": "Super",
+          "page": 191
+        },
+        {
+          "number": "8.16",
+          "title": "Casting",
+          "page": 191
+        },
+        {
+          "number": "8.17",
+          "title": "Chaining constructors",
+          "page": 192
+        },
+        {
+          "number": "8.18",
+          "title": "Data hiding and encapsulation",
+          "page": 194
+        },
+        {
+          "number": "8.19",
+          "title": "Constant class properties",
+          "page": 195
+        },
+        {
+          "number": "8.20",
+          "title": "Virtual methods",
+          "page": 195
+        },
+        {
+          "number": "8.21",
+          "title": "Abstract classes and pure virtual methods",
+          "page": 198
+        },
+        {
+          "number": "8.22",
+          "title": "Polymorphism: dynamic method lookup",
+          "page": 199
+        },
+        {
+          "number": "8.23",
+          "title": "Class scope resolution operator ::",
+          "page": 200
+        },
+        {
+          "number": "8.24",
+          "title": "Out-of-block declarations",
+          "page": 202
+        },
+        {
+          "number": "8.25",
+          "title": "Parameterized classes",
+          "page": 203
+        },
+        {
+          "number": "8.26",
+          "title": "Interface classes",
+          "page": 206
+        },
+        {
+          "number": "8.27",
+          "title": "Typedef class",
+          "page": 215
+        },
+        {
+          "number": "8.28",
+          "title": "Classes and structures",
+          "page": 216
+        },
+        {
+          "number": "8.29",
+          "title": "Memory management",
+          "page": 216
+        },
+        {
+          "number": "8.30",
+          "title": "Weak references",
+          "page": 217
+        }
+      ]
+    },
+    {
+      "id": "clause-09",
+      "kind": "clause",
+      "number": "9",
+      "title": "Processes",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "procedural-rtl",
+      "categoryLabel": "Procedural RTL & Expressions",
+      "importance": "Essential",
+      "complexity": "moderate",
+      "page": 220,
+      "endPage": 246,
+      "pageCount": 27,
+      "summary": "Defines `initial`, `always`, `always_comb`, `always_ff`, `always_latch`, `final`, `fork...join/join_any/join_none`, and `std::process` control.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Structured procedures (initial procedures, always procedures, final procedures) \u2014 Block statements (begin-end sequential blocks, fork-join parallel blocks) \u2014 Timing control (delays, events, waits, intra-assignment) \u2014 Process threads and process control 9.2 Structured procedures All structured procedures in SystemVerilog are specified within one of the following constructs: \u2014 initial procedure, denoted with the keyword initial (see 9.2.1) \u2014 always procedure, denoted with the keywords: \u2022 always_comb (see 9.2.2.2) \u2022 always_latch (see 9.2.2.3) \u2022 always_ff (see 9.2.2.4) \u2014 final procedure, denoted with the keyword final (see 9.2.3) The syntax for these structured procedures is shown in Syntax 9-1.",
+      "relatedLinks": [
+        "clause-04",
+        "clause-10",
+        "clause-12",
+        "clause-15",
+        "rtl-best-practices",
+        "ipc-and-dpi"
+      ],
+      "subsections": [
+        {
+          "number": "9.1",
+          "title": "General",
+          "page": 220
+        },
+        {
+          "number": "9.2",
+          "title": "Structured procedures",
+          "page": 220
+        },
+        {
+          "number": "9.3",
+          "title": "Block statements",
+          "page": 224
+        },
+        {
+          "number": "9.4",
+          "title": "Procedural timing controls",
+          "page": 230
+        },
+        {
+          "number": "9.5",
+          "title": "Process execution threads",
+          "page": 240
+        },
+        {
+          "number": "9.6",
+          "title": "Process control",
+          "page": 240
+        },
+        {
+          "number": "9.7",
+          "title": "Fine-grain process control",
+          "page": 244
+        }
+      ]
+    },
+    {
+      "id": "clause-10",
+      "kind": "clause",
+      "number": "10",
+      "title": "Assignment statements",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "procedural-rtl",
+      "categoryLabel": "Procedural RTL & Expressions",
+      "importance": "Essential",
+      "complexity": "moderate",
+      "page": 247,
+      "endPage": 268,
+      "pageCount": 22,
+      "summary": "Covers continuous assignments, procedural blocking (`=`) vs nonblocking (`<=`), procedural continuous assign, and assignment patterns.",
+      "pdfExcerpt": "10. Assignment statements This clause describes the following: \u2014 Continuous assignments \u2014 Procedural blocking and nonblocking assignments \u2014 Procedural continuous assignments (assign, deassign, force, release) The assignment is the basic mechanism for placing values into nets and variables. There are two basic forms \u2014 The continuous assignment, which assigns values to nets or variables \u2014 The procedural assignment, which assigns values to variables Continuous assignments drive nets or variables in a manner similar to the way gates drive nets or variables. The expression on the right-hand side can be thought of as a combinational circuit that drives the net or variable continuously. In contrast, procedural assignments put values in variables.",
+      "relatedLinks": [
+        "clause-04",
+        "clause-06",
+        "clause-11",
+        "scheduling-regions",
+        "rtl-best-practices"
+      ],
+      "subsections": [
+        {
+          "number": "10.1",
+          "title": "General",
+          "page": 247
+        },
+        {
+          "number": "10.2",
+          "title": "Overview",
+          "page": 247
+        },
+        {
+          "number": "10.3",
+          "title": "Continuous assignments",
+          "page": 248
+        },
+        {
+          "number": "10.4",
+          "title": "Procedural assignments",
+          "page": 251
+        },
+        {
+          "number": "10.5",
+          "title": "Variable declaration assignment (variable initialization)",
+          "page": 256
+        },
+        {
+          "number": "10.6",
+          "title": "Procedural continuous assignments",
+          "page": 256
+        },
+        {
+          "number": "10.7",
+          "title": "Assignment extension and truncation",
+          "page": 258
+        },
+        {
+          "number": "10.8",
+          "title": "Assignment-like contexts",
+          "page": 259
+        },
+        {
+          "number": "10.9",
+          "title": "Assignment patterns",
+          "page": 260
+        },
+        {
+          "number": "10.10",
+          "title": "Unpacked array concatenation",
+          "page": 264
+        },
+        {
+          "number": "10.11",
+          "title": "Net aliasing",
+          "page": 267
+        }
+      ]
+    },
+    {
+      "id": "clause-11",
+      "kind": "clause",
+      "number": "11",
+      "title": "Operators and expressions",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "procedural-rtl",
+      "categoryLabel": "Procedural RTL & Expressions",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 269,
+      "endPage": 313,
+      "pageCount": 45,
+      "summary": "Defines operators, precedence, bit-length and signedness rules, streaming operators (`{<<{}}`, `{>>{}}`), and `inside`/wildcard equality.",
+      "pdfExcerpt": "11. Operators and expressions This clause describes the following: \u2014 Expression semantics \u2014 Operations on expressions \u2014 Operator precedence \u2014 Operand size extension rules \u2014 Signed and unsigned operation rules \u2014 Bit-select and part-select operations and longest static prefix \u2014 Bit-stream operations This clause describes the operators and operands available in SystemVerilog and how to use them to form expressions. An expression is a construct that combines operands with operators to produce a result that is a function of the values of the operands and the semantic meaning of the operator. Any legal operand, such as a net bit- select, without any operator is considered an expression.",
+      "relatedLinks": [
+        "clause-06",
+        "clause-07",
+        "clause-10",
+        "data-types-guide"
+      ],
+      "subsections": [
+        {
+          "number": "11.1",
+          "title": "General",
+          "page": 269
+        },
+        {
+          "number": "11.2",
+          "title": "Overview",
+          "page": 269
+        },
+        {
+          "number": "11.3",
+          "title": "Operators",
+          "page": 270
+        },
+        {
+          "number": "11.4",
+          "title": "Operator descriptions",
+          "page": 275
+        },
+        {
+          "number": "11.5",
+          "title": "Operands",
+          "page": 295
+        },
+        {
+          "number": "11.6",
+          "title": "Expression bit lengths",
+          "page": 298
+        },
+        {
+          "number": "11.7",
+          "title": "Signed expressions",
+          "page": 301
+        },
+        {
+          "number": "11.8",
+          "title": "Expression evaluation rules",
+          "page": 302
+        },
+        {
+          "number": "11.9",
+          "title": "Tagged union expressions and member access",
+          "page": 303
+        },
+        {
+          "number": "11.10",
+          "title": "String literal expressions",
+          "page": 304
+        },
+        {
+          "number": "11.11",
+          "title": "Minimum, typical, and maximum delay expressions",
+          "page": 306
+        },
+        {
+          "number": "11.12",
+          "title": "Let construct",
+          "page": 307
+        }
+      ]
+    },
+    {
+      "id": "clause-12",
+      "kind": "clause",
+      "number": "12",
+      "title": "Procedural programming statements",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "procedural-rtl",
+      "categoryLabel": "Procedural RTL & Expressions",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 314,
+      "endPage": 334,
+      "pageCount": 21,
+      "summary": "Covers `if/else`, `case/casez/casex`, `unique`/`unique0`/`priority` qualifiers, loops (`for`, `foreach`, `while`, `do-while`, `repeat`), and jumps.",
+      "pdfExcerpt": "12. Procedural programming statements This clause describes the following: \u2014 Selection statements (if\u2013else, case, casez, casex, unique, unique0, priority) \u2014 Loop statements (for, repeat, foreach, while, do...while, forever) \u2014 Jump statements (break, continue, return) Procedural programming statements shall be contained within any of the following constructs: \u2014 Procedural blocks that automatically activate, introduced with one of the keywords: See Clause 9 for a description of each type of procedural block. \u2014 Procedural blocks that activate when called, introduced with one of the keywords: See Clause 13 for a description of tasks and functions. Procedural programming statements include the following: \u2014 Selection statements (see 12.4 and 12.",
+      "relatedLinks": [
+        "clause-09",
+        "clause-11",
+        "rtl-best-practices"
+      ],
+      "subsections": [
+        {
+          "number": "12.1",
+          "title": "General",
+          "page": 314
+        },
+        {
+          "number": "12.2",
+          "title": "Overview",
+          "page": 314
+        },
+        {
+          "number": "12.3",
+          "title": "Syntax",
+          "page": 314
+        },
+        {
+          "number": "12.4",
+          "title": "Conditional if\u2013else statement",
+          "page": 315
+        },
+        {
+          "number": "12.5",
+          "title": "Case statement",
+          "page": 320
+        },
+        {
+          "number": "12.6",
+          "title": "Pattern matching conditional statements",
+          "page": 325
+        },
+        {
+          "number": "12.7",
+          "title": "Loop statements",
+          "page": 329
+        },
+        {
+          "number": "12.8",
+          "title": "Jump statements",
+          "page": 334
+        }
+      ]
+    },
+    {
+      "id": "clause-13",
+      "kind": "clause",
+      "number": "13",
+      "title": "Tasks and functions (subroutines)",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "procedural-rtl",
+      "categoryLabel": "Procedural RTL & Expressions",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 335,
+      "endPage": 353,
+      "pageCount": 19,
+      "summary": "Defines tasks, functions, automatic vs static lifetimes, pass-by-value/ref/const ref, default arguments, and `void` functions.",
+      "pdfExcerpt": "13. Tasks and functions (subroutines) This clause describes the following: \u2014 Function declarations \u2014 Calling tasks and functions Tasks and functions provide the ability to execute common procedures from several different places in a description. They also provide a means of breaking up large procedures into smaller ones to make it easier to read and debug the source descriptions. This clause discusses the differences between tasks and functions, describes how to define and invoke tasks and functions, and presents examples of each. Tasks and functions are collectively referred to as subroutines. The following rules distinguish tasks from functions, with exceptions noted in 13.4.",
+      "relatedLinks": [
+        "clause-08",
+        "clause-09",
+        "clause-35",
+        "ipc-and-dpi"
+      ],
+      "subsections": [
+        {
+          "number": "13.1",
+          "title": "General",
+          "page": 335
+        },
+        {
+          "number": "13.2",
+          "title": "Overview",
+          "page": 335
+        },
+        {
+          "number": "13.3",
+          "title": "Tasks",
+          "page": 335
+        },
+        {
+          "number": "13.4",
+          "title": "Functions",
+          "page": 340
+        },
+        {
+          "number": "13.5",
+          "title": "Subroutine calls and argument passing",
+          "page": 347
+        },
+        {
+          "number": "13.6",
+          "title": "Import and export functions",
+          "page": 352
+        },
+        {
+          "number": "13.7",
+          "title": "Task and function names",
+          "page": 352
+        },
+        {
+          "number": "13.8",
+          "title": "Parameterized tasks and functions",
+          "page": 352
+        }
+      ]
+    },
+    {
+      "id": "clause-14",
+      "kind": "clause",
+      "number": "14",
+      "title": "Clocking blocks",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "verification",
+      "categoryLabel": "Verification (SVA, CRV & Coverage)",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 354,
+      "endPage": 371,
+      "pageCount": 18,
+      "summary": "Specifies clocking blocks, input/output skews, clocking drives (`<=`), default clocking, and race-free testbench synchronization.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Clocking block declarations \u2014 Input and output skews \u2014 Clocking block signal events \u2014 Synchronous events \u2014 Synchronous drives Module port connections and interfaces can specify the signals or nets through which a testbench communicates with a device under test (DUT). However, such specification does not explicitly denote any timing disciplines, synchronization requirements, or clocking paradigms. The clocking block construct identifies clock signals and captures the timing and synchronization requirements of the blocks being modeled. A clocking block is defined between the keywords clocking and endclocking.",
+      "relatedLinks": [
+        "clause-04",
+        "clause-16",
+        "clause-24",
+        "clause-25",
+        "interfaces-clocking",
+        "scheduling-regions"
+      ],
+      "subsections": [
+        {
+          "number": "14.1",
+          "title": "General",
+          "page": 354
+        },
+        {
+          "number": "14.2",
+          "title": "Overview",
+          "page": 354
+        },
+        {
+          "number": "14.3",
+          "title": "Clocking block declaration",
+          "page": 354
+        },
+        {
+          "number": "14.4",
+          "title": "Input and output skews",
+          "page": 356
+        },
+        {
+          "number": "14.5",
+          "title": "Hierarchical expressions",
+          "page": 357
+        },
+        {
+          "number": "14.6",
+          "title": "Signals in multiple clocking blocks",
+          "page": 358
+        },
+        {
+          "number": "14.7",
+          "title": "Clocking block scope and lifetime",
+          "page": 358
+        },
+        {
+          "number": "14.8",
+          "title": "Multiple clocking blocks example",
+          "page": 358
+        },
+        {
+          "number": "14.9",
+          "title": "Interfaces and clocking blocks",
+          "page": 359
+        },
+        {
+          "number": "14.10",
+          "title": "Clocking block events",
+          "page": 360
+        },
+        {
+          "number": "14.11",
+          "title": "Cycle delay: ##",
+          "page": 361
+        },
+        {
+          "number": "14.12",
+          "title": "Default clocking",
+          "page": 361
+        },
+        {
+          "number": "14.13",
+          "title": "Input sampling",
+          "page": 363
+        },
+        {
+          "number": "14.14",
+          "title": "Global clocking",
+          "page": 363
+        },
+        {
+          "number": "14.15",
+          "title": "Synchronous events",
+          "page": 367
+        },
+        {
+          "number": "14.16",
+          "title": "Synchronous drives",
+          "page": 368
+        }
+      ]
+    },
+    {
+      "id": "clause-15",
+      "kind": "clause",
+      "number": "15",
+      "title": "Interprocess synchronization and communication",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "verification",
+      "categoryLabel": "Verification (SVA, CRV & Coverage)",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 372,
+      "endPage": 382,
+      "pageCount": 11,
+      "summary": "Defines interprocess synchronization using `std::semaphore`, `std::mailbox`, named `event`s (`->`, `->>`), and `wait_order`.",
+      "pdfExcerpt": "15. Interprocess synchronization and communication This clause describes the following: High-level and easy-to-use synchronization and communication mechanisms are essential to control the kinds of interactions that occur between dynamic processes used to model a complex system or a highly reactive testbench. The basic synchronization mechanism is the named event type, along with the event trigger and event control constructs (i.e., -> and @). This type of control is limited to static objects. It is adequate for synchronization at the hardware level and simple system level, but falls short of the needs of a highly dynamic, reactive testbench.",
+      "relatedLinks": [
+        "clause-09",
+        "clause-14",
+        "annex-g",
+        "ipc-and-dpi"
+      ],
+      "subsections": [
+        {
+          "number": "15.1",
+          "title": "General",
+          "page": 372
+        },
+        {
+          "number": "15.2",
+          "title": "Overview",
+          "page": 372
+        },
+        {
+          "number": "15.3",
+          "title": "Semaphores",
+          "page": 372
+        },
+        {
+          "number": "15.4",
+          "title": "Mailboxes",
+          "page": 374
+        },
+        {
+          "number": "15.5",
+          "title": "Named events",
+          "page": 377
+        }
+      ]
+    },
+    {
+      "id": "clause-16",
+      "kind": "clause",
+      "number": "16",
+      "title": "Assertions",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "verification",
+      "categoryLabel": "Verification (SVA, CRV & Coverage)",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 383,
+      "endPage": 502,
+      "pageCount": 120,
+      "summary": "Deep specification of immediate, deferred, and concurrent SystemVerilog Assertions (SVA): sequences, properties, operators, and `bind`.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Immediate assertions \u2014 Concurrent assertions \u2014 Sequence specifications \u2014 Property specifications An assertion specifies a behavior of the system. Assertions are primarily used to validate the behavior of a design. In addition, assertions can be used to provide functional coverage and to flag that input stimulus, which is used for validation, does not conform to assumed requirements. An assertion appears as an assertion statement that states the verification function to be performed. The statement shall be of one of the following kinds: \u2014 assert, to specify the property as an obligation for the design that is to be checked to verify that the property holds.",
+      "relatedLinks": [
+        "clause-04",
+        "clause-14",
+        "clause-17",
+        "clause-39",
+        "annex-f",
+        "assertions-sva"
+      ],
+      "subsections": [
+        {
+          "number": "16.1",
+          "title": "General",
+          "page": 383
+        },
+        {
+          "number": "16.2",
+          "title": "Overview",
+          "page": 383
+        },
+        {
+          "number": "16.3",
+          "title": "Immediate assertions",
+          "page": 383
+        },
+        {
+          "number": "16.4",
+          "title": "Deferred assertions",
+          "page": 386
+        },
+        {
+          "number": "16.5",
+          "title": "Concurrent assertions overview",
+          "page": 393
+        },
+        {
+          "number": "16.6",
+          "title": "Boolean expressions",
+          "page": 396
+        },
+        {
+          "number": "16.7",
+          "title": "Sequences",
+          "page": 398
+        },
+        {
+          "number": "16.8",
+          "title": "Declaring sequences",
+          "page": 402
+        },
+        {
+          "number": "16.9",
+          "title": "Sequence operations",
+          "page": 410
+        },
+        {
+          "number": "16.10",
+          "title": "Local variables",
+          "page": 432
+        },
+        {
+          "number": "16.11",
+          "title": "Calling subroutines on match of a sequence",
+          "page": 438
+        },
+        {
+          "number": "16.12",
+          "title": "Declaring properties",
+          "page": 439
+        },
+        {
+          "number": "16.13",
+          "title": "Multiclock support",
+          "page": 465
+        },
+        {
+          "number": "16.14",
+          "title": "Concurrent assertions",
+          "page": 475
+        },
+        {
+          "number": "16.15",
+          "title": "Disable iff resolution",
+          "page": 493
+        },
+        {
+          "number": "16.16",
+          "title": "Clock resolution",
+          "page": 495
+        },
+        {
+          "number": "16.17",
+          "title": "Expect statement",
+          "page": 500
+        },
+        {
+          "number": "16.18",
+          "title": "Clocking blocks and concurrent assertions",
+          "page": 501
+        }
+      ]
+    },
+    {
+      "id": "clause-17",
+      "kind": "clause",
+      "number": "17",
+      "title": "Checkers",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "verification",
+      "categoryLabel": "Verification (SVA, CRV & Coverage)",
+      "importance": "Advanced",
+      "complexity": "complex",
+      "page": 503,
+      "endPage": 521,
+      "pageCount": 19,
+      "summary": "Defines `checker` constructs for encapsulating assertions, free variables, formal verification modeling, and reusable verification IP.",
+      "pdfExcerpt": "Assertions provide building blocks to validate the behavior of the design. In many cases there is a need to group several assertions together into bigger blocks having a well-defined functionality. These verification blocks may also need to contain modeling code to compute values of auxiliary variables used in assertions or covergroup instances to be integrated with cover statements. The checker construct in SystemVerilog was specifically created to represent such verification blocks encapsulating assertions along with the modeling code. The intended use of checkers is to serve as verification library units, or as building blocks for creating abstract auxiliary models used in formal verification.",
+      "relatedLinks": [
+        "clause-16",
+        "clause-03",
+        "assertions-sva"
+      ],
+      "subsections": [
+        {
+          "number": "17.1",
+          "title": "Overview",
+          "page": 503
+        },
+        {
+          "number": "17.2",
+          "title": "Checker declaration",
+          "page": 503
+        },
+        {
+          "number": "17.3",
+          "title": "Checker instantiation",
+          "page": 506
+        },
+        {
+          "number": "17.4",
+          "title": "Context inference",
+          "page": 509
+        },
+        {
+          "number": "17.5",
+          "title": "Checker procedures",
+          "page": 510
+        },
+        {
+          "number": "17.6",
+          "title": "Covergroups in checkers",
+          "page": 512
+        },
+        {
+          "number": "17.7",
+          "title": "Checker variables",
+          "page": 513
+        },
+        {
+          "number": "17.8",
+          "title": "Functions in checkers",
+          "page": 519
+        },
+        {
+          "number": "17.9",
+          "title": "Complex checker example",
+          "page": 520
+        }
+      ]
+    },
+    {
+      "id": "clause-18",
+      "kind": "clause",
+      "number": "18",
+      "title": "Constrained random value generation",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "verification",
+      "categoryLabel": "Verification (SVA, CRV & Coverage)",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 522,
+      "endPage": 574,
+      "pageCount": 53,
+      "summary": "Constrained random value generation: `rand`/`randc`, `constraint`, `soft`, `unique`, `dist`, `solve...before`, inline constraints, and `randomize(null)`.",
+      "pdfExcerpt": "18. Constrained random value generation This clause describes the following: \u2014 Randomization methods \u2014 Disabling randomization \u2014 Controlling constraints \u2014 Scope variable randomization \u2014 Seeding the random number generator (RNG) \u2014 Random weighted case statements \u2014 Random sequence generation Constraint-driven test generation allows users to automatically generate tests for functional verification. Random testing can be more effective than a traditional, directed testing approach. By specifying constraints, one can easily create tests that can find hard-to-reach corner cases. SystemVerilog allows users to specify constraints in a compact, declarative way.",
+      "relatedLinks": [
+        "clause-08",
+        "clause-19",
+        "annex-g",
+        "constrained-random",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "18.1",
+          "title": "General",
+          "page": 522
+        },
+        {
+          "number": "18.2",
+          "title": "Overview",
+          "page": 522
+        },
+        {
+          "number": "18.3",
+          "title": "Concepts and usage",
+          "page": 522
+        },
+        {
+          "number": "18.4",
+          "title": "Random variables",
+          "page": 525
+        },
+        {
+          "number": "18.5",
+          "title": "Constraint blocks",
+          "page": 528
+        },
+        {
+          "number": "18.6",
+          "title": "Randomization methods",
+          "page": 550
+        },
+        {
+          "number": "18.7",
+          "title": "Inline constraints\u2014randomize() with",
+          "page": 552
+        },
+        {
+          "number": "18.8",
+          "title": "Disabling random variables with rand_mode()",
+          "page": 554
+        },
+        {
+          "number": "18.9",
+          "title": "Controlling constraints with constraint_mode()",
+          "page": 556
+        },
+        {
+          "number": "18.10",
+          "title": "Dynamic constraint modification",
+          "page": 557
+        },
+        {
+          "number": "18.11",
+          "title": "Inline random variable control",
+          "page": 557
+        },
+        {
+          "number": "18.12",
+          "title": "Randomization of scope variables\u2014std::randomize()",
+          "page": 558
+        },
+        {
+          "number": "18.13",
+          "title": "Random number system functions and methods",
+          "page": 560
+        },
+        {
+          "number": "18.14",
+          "title": "Random stability",
+          "page": 561
+        },
+        {
+          "number": "18.15",
+          "title": "Manually seeding randomize",
+          "page": 564
+        },
+        {
+          "number": "18.16",
+          "title": "Random weighted case\u2014randcase",
+          "page": 564
+        },
+        {
+          "number": "18.17",
+          "title": "Random sequence generation\u2014randsequence",
+          "page": 565
+        }
+      ]
+    },
+    {
+      "id": "clause-19",
+      "kind": "clause",
+      "number": "19",
+      "title": "Functional coverage",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "verification",
+      "categoryLabel": "Verification (SVA, CRV & Coverage)",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 575,
+      "endPage": 618,
+      "pageCount": 44,
+      "summary": "Functional coverage modeling: `covergroup`, `coverpoint`, bins (`bins`, `illegal_bins`, `ignore_bins`, `wildcard`), `cross`, options, and class-embedded covergroups.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Defining coverage groups \u2014 Defining coverage points \u2014 Defining cross coverage \u2014 Coverage system tasks and system functions \u2014 Coverage computation Functional verification comprises a large portion of the resources required to design and validate a complex system. Often, the validation needs to be comprehensive without redundant effort. To minimize wasted effort, coverage is used as a guide for directing verification resources by identifying tested and untested portions of the design. Coverage is defined as the percentage of verification objectives that have been met.",
+      "relatedLinks": [
+        "clause-08",
+        "clause-18",
+        "clause-40",
+        "functional-coverage"
+      ],
+      "subsections": [
+        {
+          "number": "19.1",
+          "title": "General",
+          "page": 575
+        },
+        {
+          "number": "19.2",
+          "title": "Overview",
+          "page": 575
+        },
+        {
+          "number": "19.3",
+          "title": "Defining the coverage model: covergroup",
+          "page": 576
+        },
+        {
+          "number": "19.4",
+          "title": "Using covergroups in classes",
+          "page": 578
+        },
+        {
+          "number": "19.5",
+          "title": "Defining coverage points",
+          "page": 582
+        },
+        {
+          "number": "19.6",
+          "title": "Defining cross coverage",
+          "page": 597
+        },
+        {
+          "number": "19.7",
+          "title": "Specifying coverage options",
+          "page": 605
+        },
+        {
+          "number": "19.8",
+          "title": "Predefined coverage methods",
+          "page": 610
+        },
+        {
+          "number": "19.9",
+          "title": "Predefined coverage system tasks and system functions",
+          "page": 612
+        },
+        {
+          "number": "19.10",
+          "title": "Organization of option and type_option members",
+          "page": 613
+        },
+        {
+          "number": "19.11",
+          "title": "Coverage computation",
+          "page": 614
+        }
+      ]
+    },
+    {
+      "id": "clause-20",
+      "kind": "clause",
+      "number": "20",
+      "title": "Utility system tasks and system functions",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "system-io",
+      "categoryLabel": "System Tasks, I/O & Directives",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 619,
+      "endPage": 653,
+      "pageCount": 35,
+      "summary": "Utility system tasks/functions: simulation control, timescale, conversion, math, bit-vector, severity (`$fatal`/`$error`/`$warning`/`$info`), and assertion control.",
+      "pdfExcerpt": "20. Utility system tasks and system functions This clause describes the utility system tasks and system functions that are part of SystemVerilog. Clause 21 presents additional system tasks and system functions that are specific to I/O operations. The system tasks and system functions described in this clause are divided into several categories, as follows: Simulation control tasks (20.2) Assertion control tasks (20.11) $finish $stop $asserton $assertoff $exit $assertkill $assertcontrol Simulation time functions (20.3) $assertpasson $assertpassoff $assertfailon $assertfailoff $realtime $stime $assertnonvacuouson $assertvacuousoff Sampled value functions (20.12) Timescale tasks and functions (20.",
+      "relatedLinks": [
+        "clause-21",
+        "clause-22",
+        "annex-d"
+      ],
+      "subsections": [
+        {
+          "number": "20.1",
+          "title": "General",
+          "page": 619
+        },
+        {
+          "number": "20.2",
+          "title": "Simulation control system tasks",
+          "page": 620
+        },
+        {
+          "number": "20.3",
+          "title": "Simulation time system functions",
+          "page": 620
+        },
+        {
+          "number": "20.4",
+          "title": "Timescale system tasks and system functions",
+          "page": 622
+        },
+        {
+          "number": "20.5",
+          "title": "Conversion functions",
+          "page": 626
+        },
+        {
+          "number": "20.6",
+          "title": "Data query functions",
+          "page": 628
+        },
+        {
+          "number": "20.7",
+          "title": "Array query functions",
+          "page": 630
+        },
+        {
+          "number": "20.8",
+          "title": "Math functions",
+          "page": 632
+        },
+        {
+          "number": "20.9",
+          "title": "Bit vector system functions",
+          "page": 633
+        },
+        {
+          "number": "20.10",
+          "title": "Severity system tasks",
+          "page": 635
+        },
+        {
+          "number": "20.11",
+          "title": "Assertion control system tasks",
+          "page": 637
+        },
+        {
+          "number": "20.12",
+          "title": "Sampled value system functions",
+          "page": 644
+        },
+        {
+          "number": "20.13",
+          "title": "Coverage system functions",
+          "page": 644
+        },
+        {
+          "number": "20.14",
+          "title": "Probabilistic distribution functions",
+          "page": 644
+        },
+        {
+          "number": "20.15",
+          "title": "Stochastic analysis tasks and functions",
+          "page": 646
+        },
+        {
+          "number": "20.16",
+          "title": "Programmable logic array modeling system tasks",
+          "page": 648
+        },
+        {
+          "number": "20.17",
+          "title": "Miscellaneous tasks and functions",
+          "page": 652
+        }
+      ]
+    },
+    {
+      "id": "clause-21",
+      "kind": "clause",
+      "number": "21",
+      "title": "Input/output system tasks and system functions",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "system-io",
+      "categoryLabel": "System Tasks, I/O & Directives",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 654,
+      "endPage": 703,
+      "pageCount": 50,
+      "summary": "I/O system tasks: `$display`/`$write`/`$strobe`/`$monitor`, file descriptors (`$fopen`/`$fclose`), `$readmemh`/`$readmemb`, and VCD dumping.",
+      "pdfExcerpt": "21. Input/output system tasks and system functions This clause describes input/output (I/O) system tasks and system functions. These system tasks and system functions are divided into several categories as follows: Display tasks (21.2) Memory load tasks (21.4) $display $write $readmemb $readmemh $displayb $writeb $displayh $writeh Memory dump tasks (21.5) $displayo $writeo $strobe $monitor $writememb $writememh $strobeb $monitorb $strobeh $monitorh Command line input (21.6) $strobeo $monitoro $test$plusargs $value$plusargs File I/O tasks and functions (21.",
+      "relatedLinks": [
+        "clause-20",
+        "clause-05"
+      ],
+      "subsections": [
+        {
+          "number": "21.1",
+          "title": "General",
+          "page": 654
+        },
+        {
+          "number": "21.2",
+          "title": "Display system tasks",
+          "page": 654
+        },
+        {
+          "number": "21.3",
+          "title": "File input/output system tasks and system functions",
+          "page": 665
+        },
+        {
+          "number": "21.4",
+          "title": "Loading memory array data from a file",
+          "page": 676
+        },
+        {
+          "number": "21.5",
+          "title": "Writing memory array data to a file",
+          "page": 679
+        },
+        {
+          "number": "21.6",
+          "title": "Command line input",
+          "page": 680
+        },
+        {
+          "number": "21.7",
+          "title": "Value change dump (VCD) files",
+          "page": 683
+        }
+      ]
+    },
+    {
+      "id": "clause-22",
+      "kind": "clause",
+      "number": "22",
+      "title": "Compiler directives",
+      "part": "Part One: Design and Verification Constructs",
+      "status": "normative",
+      "category": "system-io",
+      "categoryLabel": "System Tasks, I/O & Directives",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 704,
+      "endPage": 727,
+      "pageCount": 24,
+      "summary": "Compiler directives: `` `define ``, `` `include ``, `` `ifdef ``, `` `timescale ``, `` `default_nettype ``, `` `pragma ``, and `` `resetall ``.",
+      "pdfExcerpt": "This clause describes the following compiler directives (listed alphabetically): `__FILE__ [22.13] `__LINE__ [22.13] `begin_keywords [22.14] `celldefine [22.10] `default_nettype [22.8] `define [22.5.1] `else [22.6] `elsif [22.6] `end_keywords [22.14] `endcelldefine [22.10] `endif [22.6] `ifdef [22.6] `ifndef [22.6] `include [22.4] `line [22.12] `nounconnected_drive [22.9] `pragma [22.11] `resetall [22.3] `timescale [22.7] `unconnected_drive [22.9] `undef [22.5.2] `undefineall [22.5.3] All compiler directives are preceded by the (`) character. This character is called grave accent (ASCII 0x60). It is different from the character ('), which is the apostrophe character (ASCII 0x27).",
+      "relatedLinks": [
+        "clause-05",
+        "clause-03",
+        "clause-26"
+      ],
+      "subsections": [
+        {
+          "number": "22.1",
+          "title": "General",
+          "page": 704
+        },
+        {
+          "number": "22.2",
+          "title": "Overview",
+          "page": 704
+        },
+        {
+          "number": "22.3",
+          "title": "`resetall",
+          "page": 705
+        },
+        {
+          "number": "22.4",
+          "title": "`include",
+          "page": 705
+        },
+        {
+          "number": "22.5",
+          "title": "`define, `undef, and `undefineall",
+          "page": 706
+        },
+        {
+          "number": "22.6",
+          "title": "`ifdef, `else, `elsif, `endif, `ifndef",
+          "page": 712
+        },
+        {
+          "number": "22.7",
+          "title": "`timescale",
+          "page": 716
+        },
+        {
+          "number": "22.8",
+          "title": "`default_nettype",
+          "page": 718
+        },
+        {
+          "number": "22.9",
+          "title": "`unconnected_drive and `nounconnected_drive",
+          "page": 718
+        },
+        {
+          "number": "22.10",
+          "title": "`celldefine and `endcelldefine",
+          "page": 718
+        },
+        {
+          "number": "22.11",
+          "title": "`pragma",
+          "page": 718
+        },
+        {
+          "number": "22.12",
+          "title": "`line",
+          "page": 719
+        },
+        {
+          "number": "22.13",
+          "title": "`__FILE__ and `__LINE__",
+          "page": 720
+        },
+        {
+          "number": "22.14",
+          "title": "`begin_keywords, `end_keywords",
+          "page": 721
+        }
+      ]
+    },
+    {
+      "id": "clause-23",
+      "kind": "clause",
+      "number": "23",
+      "title": "Modules and hierarchy",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "hierarchy-design",
+      "categoryLabel": "Hierarchy, Interfaces & Packages",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 728,
+      "endPage": 773,
+      "pageCount": 46,
+      "summary": "Modules, port connection styles (`.*`, `.name`), parameters vs localparams, `bind`, hierarchical names, and elaboration rules.",
+      "pdfExcerpt": "23. Modules and hierarchy This clause describes the following: \u2014 Formal syntax for module definitions \u2014 Formal syntax for module instantiations \u2014 Hierarchical name referencing \u2014 Parameter redefinition \u2014 Elaboration considerations The module construct is the basic building block of a SystemVerilog design. The primary purpose of a module is to encapsulate the data, functionality, and timing of digital hardware objects. A module can represent low-level digital components, such as a simple AND gate, or an entire complex digital system. A module can represent function and timing at a very detailed level, at a very abstract level, or as a mix of abstract and detail levels.",
+      "relatedLinks": [
+        "clause-03",
+        "clause-25",
+        "clause-26",
+        "clause-27",
+        "clause-33",
+        "rtl-best-practices"
+      ],
+      "subsections": [
+        {
+          "number": "23.1",
+          "title": "General",
+          "page": 728
+        },
+        {
+          "number": "23.2",
+          "title": "Module definitions",
+          "page": 728
+        },
+        {
+          "number": "23.3",
+          "title": "Module instances (hierarchy)",
+          "page": 740
+        },
+        {
+          "number": "23.4",
+          "title": "Nested modules",
+          "page": 751
+        },
+        {
+          "number": "23.5",
+          "title": "Extern modules",
+          "page": 752
+        },
+        {
+          "number": "23.6",
+          "title": "Hierarchical names",
+          "page": 753
+        },
+        {
+          "number": "23.7",
+          "title": "Member selects and hierarchical names",
+          "page": 757
+        },
+        {
+          "number": "23.8",
+          "title": "Upwards name referencing",
+          "page": 759
+        },
+        {
+          "number": "23.9",
+          "title": "Scope rules",
+          "page": 761
+        },
+        {
+          "number": "23.10",
+          "title": "Overriding module parameters",
+          "page": 763
+        },
+        {
+          "number": "23.11",
+          "title": "Binding auxiliary code to scopes or instances",
+          "page": 771
+        }
+      ]
+    },
+    {
+      "id": "clause-24",
+      "kind": "clause",
+      "number": "24",
+      "title": "Programs",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "hierarchy-design",
+      "categoryLabel": "Hierarchy, Interfaces & Packages",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 774,
+      "endPage": 779,
+      "pageCount": 6,
+      "summary": "Program blocks, Reactive region execution semantics, `$exit`, and anonymous programs.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Program declarations \u2014 Program scheduling semantics \u2014 Programs in conjunction with clocking blocks \u2014 Anonymous programs The module is the basic building block for designs. Modules can contain hierarchies of other modules, nets, variables, subroutine declarations, and procedural statements within always and initial procedures. This construct works extremely well for the description of hardware. However, for the testbench, the emphasis is not in the hardware-level details such as wires, structural hierarchy, and interconnects, but in modeling the complete environment in which a design is verified.",
+      "relatedLinks": [
+        "clause-04",
+        "clause-14",
+        "clause-25",
+        "scheduling-regions",
+        "interfaces-clocking"
+      ],
+      "subsections": [
+        {
+          "number": "24.1",
+          "title": "General",
+          "page": 774
+        },
+        {
+          "number": "24.2",
+          "title": "Overview",
+          "page": 774
+        },
+        {
+          "number": "24.3",
+          "title": "The program construct",
+          "page": 774
+        },
+        {
+          "number": "24.4",
+          "title": "Eliminating testbench races",
+          "page": 778
+        },
+        {
+          "number": "24.5",
+          "title": "Blocking tasks in cycle/event mode",
+          "page": 778
+        },
+        {
+          "number": "24.6",
+          "title": "Program-wide space and anonymous programs",
+          "page": 779
+        },
+        {
+          "number": "24.7",
+          "title": "Program control tasks",
+          "page": 779
+        }
+      ]
+    },
+    {
+      "id": "clause-25",
+      "kind": "clause",
+      "number": "25",
+      "title": "Interfaces",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "hierarchy-design",
+      "categoryLabel": "Hierarchy, Interfaces & Packages",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 780,
+      "endPage": 806,
+      "pageCount": 27,
+      "summary": "Interfaces, `modport` declarations, tasks/functions in interfaces, parameterized interfaces, and `virtual interface` handles.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Purpose of interfaces \u2014 Interface modports \u2014 Parameterized interfaces \u2014 Virtual interfaces \u2014 Accessing interface objects The communication between blocks of a digital system is a critical area that can affect everything from ease of RTL coding to hardware-software partitioning to performance analysis to bus implementation choices and protocol checking. The interface construct in SystemVerilog was specifically created to encapsulate the communication between blocks, allowing a smooth migration from abstract system-level design through successive refinement down to lower level register-transfer and structural views of the design.",
+      "relatedLinks": [
+        "clause-14",
+        "clause-23",
+        "clause-24",
+        "interfaces-clocking"
+      ],
+      "subsections": [
+        {
+          "number": "25.1",
+          "title": "General",
+          "page": 780
+        },
+        {
+          "number": "25.2",
+          "title": "Overview",
+          "page": 780
+        },
+        {
+          "number": "25.3",
+          "title": "Interface syntax",
+          "page": 781
+        },
+        {
+          "number": "25.4",
+          "title": "Ports in interfaces",
+          "page": 785
+        },
+        {
+          "number": "25.5",
+          "title": "Modports",
+          "page": 786
+        },
+        {
+          "number": "25.6",
+          "title": "Interfaces and specify blocks",
+          "page": 792
+        },
+        {
+          "number": "25.7",
+          "title": "Tasks and functions in interfaces",
+          "page": 793
+        },
+        {
+          "number": "25.8",
+          "title": "Parameterized interfaces",
+          "page": 799
+        },
+        {
+          "number": "25.9",
+          "title": "Virtual interfaces",
+          "page": 801
+        },
+        {
+          "number": "25.10",
+          "title": "Access to interface objects",
+          "page": 806
+        }
+      ]
+    },
+    {
+      "id": "clause-26",
+      "kind": "clause",
+      "number": "26",
+      "title": "Packages",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "hierarchy-design",
+      "categoryLabel": "Hierarchy, Interfaces & Packages",
+      "importance": "Essential",
+      "complexity": "moderate",
+      "page": 807,
+      "endPage": 817,
+      "pageCount": 11,
+      "summary": "Packages, wildcard vs explicit imports, search order rules, `export`, package headers, and the built-in `std` package.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Package declarations \u2014 Referencing data within packages \u2014 Package search order rules \u2014 Exporting imported names from packages \u2014 The std built-in package 26.2 Package declarations SystemVerilog packages provide an additional mechanism for sharing parameters, data, type, task, function, sequence, property, and checker declarations among multiple SystemVerilog modules, interfaces, programs, and checkers. Packages are explicitly named scopes appearing at the outermost level of the source text (at the same level as top-level modules and primitives). Types, nets, variables, tasks, functions, sequences, properties, and checkers may be declared within a package.",
+      "relatedLinks": [
+        "clause-03",
+        "clause-08",
+        "clause-23",
+        "annex-g",
+        "rtl-best-practices"
+      ],
+      "subsections": [
+        {
+          "number": "26.1",
+          "title": "General",
+          "page": 807
+        },
+        {
+          "number": "26.2",
+          "title": "Package declarations",
+          "page": 807
+        },
+        {
+          "number": "26.3",
+          "title": "Referencing data in packages",
+          "page": 808
+        },
+        {
+          "number": "26.4",
+          "title": "Using packages in module headers",
+          "page": 812
+        },
+        {
+          "number": "26.5",
+          "title": "Search order rules",
+          "page": 813
+        },
+        {
+          "number": "26.6",
+          "title": "Exporting imported names from packages",
+          "page": 815
+        },
+        {
+          "number": "26.7",
+          "title": "The std built-in package",
+          "page": 816
+        }
+      ]
+    },
+    {
+      "id": "clause-27",
+      "kind": "clause",
+      "number": "27",
+      "title": "Generate constructs",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "hierarchy-design",
+      "categoryLabel": "Hierarchy, Interfaces & Packages",
+      "importance": "Core",
+      "complexity": "moderate",
+      "page": 818,
+      "endPage": 828,
+      "pageCount": 11,
+      "summary": "Generate constructs: `genvar`, loop generates, conditional `if`/`case` generates, and hierarchical naming of generate blocks.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Loop generate constructs \u2014 Conditional generate constructs \u2014 External names in unnamed generate constructs Generate constructs are used to either conditionally or multiply instantiate generate blocks into a model. A generate block is a collection of one or more module items. A generate block may not contain port declarations, specify blocks, or specparam declarations. Parameters declared in generate blocks shall be treated as localparams (see 6.20.4). All other module items, including other generate constructs, are allowed in a generate block. Generate constructs provide the ability for parameter values to affect the structure of the design.",
+      "relatedLinks": [
+        "clause-23",
+        "rtl-best-practices"
+      ],
+      "subsections": [
+        {
+          "number": "27.1",
+          "title": "General",
+          "page": 818
+        },
+        {
+          "number": "27.2",
+          "title": "Overview",
+          "page": 818
+        },
+        {
+          "number": "27.3",
+          "title": "Generate construct syntax",
+          "page": 818
+        },
+        {
+          "number": "27.4",
+          "title": "Loop generate constructs",
+          "page": 820
+        },
+        {
+          "number": "27.5",
+          "title": "Conditional generate constructs",
+          "page": 824
+        },
+        {
+          "number": "27.6",
+          "title": "External names for unnamed generate blocks",
+          "page": 827
+        }
+      ]
+    },
+    {
+      "id": "clause-28",
+      "kind": "clause",
+      "number": "28",
+      "title": "Gate-level and switch-level modeling",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "gate-timing",
+      "categoryLabel": "Gate-Level, UDPs & Timing",
+      "importance": "Reference",
+      "complexity": "complex",
+      "page": 829,
+      "endPage": 859,
+      "pageCount": 31,
+      "summary": "Gate-level primitives (`and`, `or`, `bufif1`, etc.), MOS/CMOS switches, logic strengths, and gate/net delays.",
+      "pdfExcerpt": "28. Gate-level and switch-level modeling This clause describes the following: \u2014 Gate and switch primitives \u2014 Logic strength modeling \u2014 Gate and net delays This clause describes the syntax and semantics of the built-in primitives of gate- and switch-level modeling and how a hardware design can be described using these primitives. There are 14 logic gates and 12 switches predefined in the SystemVerilog to provide the gate- and switch-level modeling facility. Modeling with logic gates and switches has the following advantages: \u2014 Gates provide a much closer one-to-one mapping between the actual circuit and the model. \u2014 There is no continuous assignment equivalent to the bidirectional transfer gate. 28.",
+      "relatedLinks": [
+        "clause-29",
+        "clause-30"
+      ],
+      "subsections": [
+        {
+          "number": "28.1",
+          "title": "General",
+          "page": 829
+        },
+        {
+          "number": "28.2",
+          "title": "Overview",
+          "page": 829
+        },
+        {
+          "number": "28.3",
+          "title": "Gate and switch declaration syntax",
+          "page": 829
+        },
+        {
+          "number": "28.4",
+          "title": "and, nand, nor, or, xor, and xnor gates",
+          "page": 835
+        },
+        {
+          "number": "28.5",
+          "title": "buf and not gates",
+          "page": 836
+        },
+        {
+          "number": "28.6",
+          "title": "bufif1, bufif0, notif1, and notif0 gates",
+          "page": 837
+        },
+        {
+          "number": "28.7",
+          "title": "MOS switches",
+          "page": 838
+        },
+        {
+          "number": "28.8",
+          "title": "Bidirectional pass switches",
+          "page": 839
+        },
+        {
+          "number": "28.9",
+          "title": "CMOS switches",
+          "page": 840
+        },
+        {
+          "number": "28.10",
+          "title": "pullup and pulldown sources",
+          "page": 841
+        },
+        {
+          "number": "28.11",
+          "title": "Logic strength modeling",
+          "page": 842
+        },
+        {
+          "number": "28.12",
+          "title": "Strengths and values of combined signals",
+          "page": 843
+        },
+        {
+          "number": "28.13",
+          "title": "Strength reduction by nonresistive devices",
+          "page": 855
+        },
+        {
+          "number": "28.14",
+          "title": "Strength reduction by resistive devices",
+          "page": 855
+        },
+        {
+          "number": "28.15",
+          "title": "Strengths of net types",
+          "page": 855
+        },
+        {
+          "number": "28.16",
+          "title": "Gate and net delays",
+          "page": 856
+        }
+      ]
+    },
+    {
+      "id": "clause-29",
+      "kind": "clause",
+      "number": "29",
+      "title": "User-defined primitives",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "gate-timing",
+      "categoryLabel": "Gate-Level, UDPs & Timing",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 860,
+      "endPage": 870,
+      "pageCount": 11,
+      "summary": "User-defined primitives (UDPs): combinational, level-sensitive, and edge-sensitive state tables.",
+      "pdfExcerpt": "29. User-defined primitives This clause describes the following: \u2014 User-defined primitive (UDP) definitions \u2014 Combinational UDPs \u2014 Level-sensitive sequential UDPs \u2014 Edge-sensitive sequential UDPs \u2014 Sequential UDP initialization This clause describes a modeling technique to augment the set of predefined gate primitives by designing and specifying new primitive elements called UDPs. Instances of these new UDPs can be used in exactly the same manner as the gate primitives to represent the circuit being modeled.",
+      "relatedLinks": [
+        "clause-28"
+      ],
+      "subsections": [
+        {
+          "number": "29.1",
+          "title": "General",
+          "page": 860
+        },
+        {
+          "number": "29.2",
+          "title": "Overview",
+          "page": 860
+        },
+        {
+          "number": "29.3",
+          "title": "UDP definition",
+          "page": 860
+        },
+        {
+          "number": "29.4",
+          "title": "Combinational UDPs",
+          "page": 864
+        },
+        {
+          "number": "29.5",
+          "title": "Level-sensitive sequential UDPs",
+          "page": 865
+        },
+        {
+          "number": "29.6",
+          "title": "Edge-sensitive sequential UDPs",
+          "page": 865
+        },
+        {
+          "number": "29.7",
+          "title": "Sequential UDP initialization",
+          "page": 866
+        },
+        {
+          "number": "29.8",
+          "title": "UDP instances",
+          "page": 868
+        },
+        {
+          "number": "29.9",
+          "title": "Mixing level-sensitive and edge-sensitive descriptions",
+          "page": 869
+        },
+        {
+          "number": "29.10",
+          "title": "Level-sensitive dominance",
+          "page": 870
+        }
+      ]
+    },
+    {
+      "id": "clause-30",
+      "kind": "clause",
+      "number": "30",
+      "title": "Specify blocks",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "gate-timing",
+      "categoryLabel": "Gate-Level, UDPs & Timing",
+      "importance": "Reference",
+      "complexity": "complex",
+      "page": 871,
+      "endPage": 894,
+      "pageCount": 24,
+      "summary": "Specify blocks, module path declarations (`specparam`, `=>`, `*>`) and pulse filtering behavior.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Module path declarations \u2014 Module path delays \u2014 Mixed path and distributed delays \u2014 Pulse control filtering Two types of constructs are often used to describe delays for structural models such as ASIC cells. They are \u2014 Distributed delays, which specify the time it takes events to propagate through gates and nets inside \u2014 Module path delays, which describe the time it takes an event at a source (input port or inout port) to propagate to a destination (output port or inout port) This clause describes how paths are specified in a module and how delays are assigned to these paths. 30.",
+      "relatedLinks": [
+        "clause-31",
+        "clause-32"
+      ],
+      "subsections": [
+        {
+          "number": "30.1",
+          "title": "General",
+          "page": 871
+        },
+        {
+          "number": "30.2",
+          "title": "Overview",
+          "page": 871
+        },
+        {
+          "number": "30.3",
+          "title": "Specify block declaration",
+          "page": 871
+        },
+        {
+          "number": "30.4",
+          "title": "Module path declarations",
+          "page": 872
+        },
+        {
+          "number": "30.5",
+          "title": "Assigning delays to module paths",
+          "page": 881
+        },
+        {
+          "number": "30.6",
+          "title": "Mixing module path delays and distributed delays",
+          "page": 885
+        },
+        {
+          "number": "30.7",
+          "title": "Detailed control of pulse filtering behavior",
+          "page": 886
+        }
+      ]
+    },
+    {
+      "id": "clause-31",
+      "kind": "clause",
+      "number": "31",
+      "title": "Timing checks",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "gate-timing",
+      "categoryLabel": "Gate-Level, UDPs & Timing",
+      "importance": "Reference",
+      "complexity": "complex",
+      "page": 895,
+      "endPage": 923,
+      "pageCount": 29,
+      "summary": "Timing checks: `$setup`, `$hold`, `$setuphold`, `$recovery`, `$removal`, `$width`, `$period`, notifiers, and conditioned events.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Stability timing checks \u2014 Clock and control timing checks \u2014 Edge control specifiers \u2014 Enabling timing checks \u2014 Vectors in timing checks \u2014 Negative timing checks Timing checks can be placed in specify blocks to verify the timing performance of a design by making sure critical events occur within given time limits. The syntax for system timing checks is given in Syntax 31-1.",
+      "relatedLinks": [
+        "clause-30",
+        "clause-32"
+      ],
+      "subsections": [
+        {
+          "number": "31.1",
+          "title": "General",
+          "page": 895
+        },
+        {
+          "number": "31.2",
+          "title": "Overview",
+          "page": 895
+        },
+        {
+          "number": "31.3",
+          "title": "Timing checks using a stability window",
+          "page": 898
+        },
+        {
+          "number": "31.4",
+          "title": "Timing checks for clock and control signals",
+          "page": 905
+        },
+        {
+          "number": "31.5",
+          "title": "Edge-control specifiers",
+          "page": 914
+        },
+        {
+          "number": "31.6",
+          "title": "Notifiers: user-defined responses to timing violations",
+          "page": 915
+        },
+        {
+          "number": "31.7",
+          "title": "Enabling timing checks with conditioned events",
+          "page": 917
+        },
+        {
+          "number": "31.8",
+          "title": "Vector signals in timing checks",
+          "page": 918
+        },
+        {
+          "number": "31.9",
+          "title": "Negative timing checks",
+          "page": 919
+        }
+      ]
+    },
+    {
+      "id": "clause-32",
+      "kind": "clause",
+      "number": "32",
+      "title": "Backannotation using the standard delay format",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "gate-timing",
+      "categoryLabel": "Gate-Level, UDPs & Timing",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 924,
+      "endPage": 933,
+      "pageCount": 10,
+      "summary": "Standard Delay Format (SDF) backannotation mapping for timing simulation.",
+      "pdfExcerpt": "32. Backannotation using the standard delay format This clause describes the following: \u2014 Standard delay format (SDF) annotator \u2014 Mapping SDF constructs to SystemVerilog \u2014 Multiple annotations \u2014 Multiple SDF files \u2014 Pulse limit annotation \u2014 SDF to SystemVerilog value mapping \u2014 The $sdf_annotate SDF file reader SDF files contain timing values for specify path delays, specparam values, timing check constraints, and interconnect delays. SDF files can also contain other information in addition to simulation timing, but these need not concern SystemVerilog simulation.",
+      "relatedLinks": [
+        "clause-30",
+        "clause-31"
+      ],
+      "subsections": [
+        {
+          "number": "32.1",
+          "title": "General",
+          "page": 924
+        },
+        {
+          "number": "32.2",
+          "title": "Overview",
+          "page": 924
+        },
+        {
+          "number": "32.3",
+          "title": "The SDF annotator",
+          "page": 924
+        },
+        {
+          "number": "32.4",
+          "title": "Mapping of SDF constructs to SystemVerilog",
+          "page": 924
+        },
+        {
+          "number": "32.5",
+          "title": "Multiple annotations",
+          "page": 929
+        },
+        {
+          "number": "32.6",
+          "title": "Multiple SDF files",
+          "page": 930
+        },
+        {
+          "number": "32.7",
+          "title": "Pulse limit annotation",
+          "page": 930
+        },
+        {
+          "number": "32.8",
+          "title": "SDF to SystemVerilog delay value mapping",
+          "page": 931
+        },
+        {
+          "number": "32.9",
+          "title": "Loading timing data from an SDF file",
+          "page": 932
+        }
+      ]
+    },
+    {
+      "id": "clause-33",
+      "kind": "clause",
+      "number": "33",
+      "title": "Configuring the contents of a design",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "hierarchy-design",
+      "categoryLabel": "Hierarchy, Interfaces & Packages",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 934,
+      "endPage": 948,
+      "pageCount": 15,
+      "summary": "Design configurations (`config`, `design`, `liblist`, `instance`, `cell`) for binding alternate module implementations.",
+      "pdfExcerpt": "33. Configuring the contents of a design This clause describes the following: \u2014 Configuration libraries \u2014 Configuration syntax \u2014 Using libraries and configurations To facilitate both the sharing of SystemVerilog designs between designers and/or design groups and the repeatability of the exact contents of a given simulation (or other tool) session, the concept of configurations is used in the SystemVerilog language. A configuration is simply an explicit set of rules to specify the exact source description to be used to represent each instance in a design. The operation of selecting a source representation for an instance is referred to as binding the instance. The following example shows a simple configuration problem: file top.v file adder.",
+      "relatedLinks": [
+        "clause-03",
+        "clause-23"
+      ],
+      "subsections": [
+        {
+          "number": "33.1",
+          "title": "General",
+          "page": 934
+        },
+        {
+          "number": "33.2",
+          "title": "Overview",
+          "page": 934
+        },
+        {
+          "number": "33.3",
+          "title": "Libraries",
+          "page": 935
+        },
+        {
+          "number": "33.4",
+          "title": "Configurations",
+          "page": 937
+        },
+        {
+          "number": "33.5",
+          "title": "Using libraries and configs",
+          "page": 943
+        },
+        {
+          "number": "33.6",
+          "title": "Configuration examples",
+          "page": 944
+        },
+        {
+          "number": "33.7",
+          "title": "Displaying library binding information",
+          "page": 946
+        },
+        {
+          "number": "33.8",
+          "title": "Library mapping examples",
+          "page": 946
+        }
+      ]
+    },
+    {
+      "id": "clause-34",
+      "kind": "clause",
+      "number": "34",
+      "title": "Protected envelopes",
+      "part": "Part Two: Hierarchy Constructs",
+      "status": "normative",
+      "category": "hierarchy-design",
+      "categoryLabel": "Hierarchy, Interfaces & Packages",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 949,
+      "endPage": 969,
+      "pageCount": 21,
+      "summary": "Protected envelopes (`pragma protect`) for IP encryption, decryption, and licensing.",
+      "pdfExcerpt": "This clause describes the following: \u2014 Processing protected envelopes \u2014 Protect pragma directives \u2014 Protect pragma keywords Protected envelopes specify a region of text that shall be transformed prior to analysis by the source language processor. These regions of text are structured to provide the source language processor with the specification of the cryptographic algorithm, key, envelope attributes, and textual design data. All information that identifies a protected envelope is introduced by the protect pragma (see 22.11). This pragma is reserved by this standard for the description of protected envelopes and is the prefix for specifying the regions and processing specifications for each protected envelope.",
+      "relatedLinks": [
+        "annex-o"
+      ],
+      "subsections": [
+        {
+          "number": "34.1",
+          "title": "General",
+          "page": 949
+        },
+        {
+          "number": "34.2",
+          "title": "Overview",
+          "page": 949
+        },
+        {
+          "number": "34.3",
+          "title": "Processing protected envelopes",
+          "page": 949
+        },
+        {
+          "number": "34.4",
+          "title": "Protect pragma directives",
+          "page": 951
+        },
+        {
+          "number": "34.5",
+          "title": "Protect pragma keywords",
+          "page": 953
+        }
+      ]
+    },
+    {
+      "id": "clause-35",
+      "kind": "clause",
+      "number": "35",
+      "title": "Direct programming interface",
+      "part": "Part Three: Application Programming Interfaces",
+      "status": "normative",
+      "category": "apis-pli",
+      "categoryLabel": "Foreign APIs (DPI-C & VPI)",
+      "importance": "Core",
+      "complexity": "complex",
+      "page": 970,
+      "endPage": 984,
+      "pageCount": 15,
+      "summary": "Direct Programming Interface (DPI-C): `import \"DPI-C\"` and `export \"DPI-C\"`, pure/context calls, and C type mappings.",
+      "pdfExcerpt": "35. Direct programming interface This clause describes the following: \u2014 Direct programming interface (DPI) tasks and functions \u2014 Importing and exporting functions \u2014 Importing and exporting tasks \u2014 Disabling DPI tasks and functions This clause highlights the DPI and provides a detailed description of the SystemVerilog layer of the interface. The C layer is defined in Annex H. DPI is an interface between SystemVerilog and a foreign programming language. It consists of two separate layers: the SystemVerilog layer and a foreign language layer. Both sides of DPI are fully isolated. Which programming language is actually used as the foreign language is transparent and irrelevant for the SystemVerilog side of this interface.",
+      "relatedLinks": [
+        "annex-h",
+        "annex-i",
+        "annex-j",
+        "clause-13",
+        "ipc-and-dpi"
+      ],
+      "subsections": [
+        {
+          "number": "35.1",
+          "title": "General",
+          "page": 970
+        },
+        {
+          "number": "35.2",
+          "title": "Overview",
+          "page": 970
+        },
+        {
+          "number": "35.3",
+          "title": "Two layers of DPI",
+          "page": 971
+        },
+        {
+          "number": "35.4",
+          "title": "Global name space of imported and exported functions",
+          "page": 972
+        },
+        {
+          "number": "35.5",
+          "title": "Imported tasks and functions",
+          "page": 973
+        },
+        {
+          "number": "35.6",
+          "title": "Calling imported functions",
+          "page": 981
+        },
+        {
+          "number": "35.7",
+          "title": "Exported functions",
+          "page": 982
+        },
+        {
+          "number": "35.8",
+          "title": "Exported tasks",
+          "page": 983
+        },
+        {
+          "number": "35.9",
+          "title": "Disabling DPI tasks and functions",
+          "page": 983
+        }
+      ]
+    },
+    {
+      "id": "clause-36",
+      "kind": "clause",
+      "number": "36",
+      "title": "Programming language interface (PLI/VPI) overview",
+      "part": "Part Three: Application Programming Interfaces",
+      "status": "normative",
+      "category": "apis-pli",
+      "categoryLabel": "Foreign APIs (DPI-C & VPI)",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 985,
+      "endPage": 997,
+      "pageCount": 13,
+      "summary": "Programming Language Interface (PLI/VPI) architecture, callbacks, and tool integration overview.",
+      "pdfExcerpt": "36. Programming language interface (PLI/VPI) overview This clause describes the following: \u2014 Definition and history of PLI and VPI \u2014 User-defined system tasks and system functions \u2014 VPI sizetf, compiletf, and calltf routines \u2014 Access to SystemVerilog and simulation objects \u2014 List of VPI routines by functional category 36.2 PLI purpose and history The Programming Language Interface (PLI) is a procedural interface that allows foreign language functions to access the internal data structures of a SystemVerilog simulation. The SystemVerilog Verification Procedural Interface (VPI) is part of the PLI.",
+      "relatedLinks": [
+        "clause-37",
+        "clause-38",
+        "annex-k",
+        "annex-m"
+      ],
+      "subsections": [
+        {
+          "number": "36.1",
+          "title": "General",
+          "page": 985
+        },
+        {
+          "number": "36.2",
+          "title": "PLI purpose and history",
+          "page": 985
+        },
+        {
+          "number": "36.3",
+          "title": "User-defined system task and system function names",
+          "page": 986
+        },
+        {
+          "number": "36.4",
+          "title": "User-defined system task and system function arguments",
+          "page": 987
+        },
+        {
+          "number": "36.5",
+          "title": "User-defined system task and system function types",
+          "page": 987
+        },
+        {
+          "number": "36.6",
+          "title": "User-supplied PLI applications",
+          "page": 987
+        },
+        {
+          "number": "36.7",
+          "title": "PLI include files",
+          "page": 987
+        },
+        {
+          "number": "36.8",
+          "title": "VPI sizetf, compiletf, and calltf routines",
+          "page": 987
+        },
+        {
+          "number": "36.9",
+          "title": "PLI mechanism",
+          "page": 988
+        },
+        {
+          "number": "36.10",
+          "title": "VPI access to SystemVerilog objects and simulation objects",
+          "page": 990
+        },
+        {
+          "number": "36.11",
+          "title": "List of VPI routines by functional category",
+          "page": 991
+        },
+        {
+          "number": "36.12",
+          "title": "VPI backwards compatibility features and limitations",
+          "page": 993
+        }
+      ]
+    },
+    {
+      "id": "clause-37",
+      "kind": "clause",
+      "number": "37",
+      "title": "VPI object model diagrams",
+      "part": "Part Three: Application Programming Interfaces",
+      "status": "normative",
+      "category": "apis-pli",
+      "categoryLabel": "Foreign APIs (DPI-C & VPI)",
+      "importance": "Reference",
+      "complexity": "complex",
+      "page": 998,
+      "endPage": 1087,
+      "pageCount": 90,
+      "summary": "VPI object model diagrams including 2023 updates for nettype declarations, generic interconnect, and concurrent assertions.",
+      "pdfExcerpt": "37. VPI object model diagrams This clause describes the following: \u2014 Using VPI data models \u2014 VPI data model diagrams A handle is an opaque reference to an object in the VPI information model. It is represented as a value of the data type vpiHandle (see Annex K); however, the interpretation of the representation is implementation defined. A handle allows a VPI program to refer to an object without assuming details of the representation of the object. The VPI provides functions that operate on objects referred to by handles. The particular operations that are legal for an object referred to by a handle depend on the type of the object.",
+      "relatedLinks": [
+        "clause-36",
+        "clause-38",
+        "annex-m",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "37.1",
+          "title": "General",
+          "page": 998
+        },
+        {
+          "number": "37.2",
+          "title": "VPI handles",
+          "page": 998
+        },
+        {
+          "number": "37.3",
+          "title": "VPI object classifications",
+          "page": 999
+        },
+        {
+          "number": "37.4",
+          "title": "Key to data model diagrams",
+          "page": 1005
+        },
+        {
+          "number": "37.5",
+          "title": "Module",
+          "page": 1008
+        },
+        {
+          "number": "37.6",
+          "title": "Interface",
+          "page": 1009
+        },
+        {
+          "number": "37.7",
+          "title": "Modport",
+          "page": 1009
+        },
+        {
+          "number": "37.8",
+          "title": "Interface task or function declaration",
+          "page": 1009
+        },
+        {
+          "number": "37.9",
+          "title": "Program",
+          "page": 1010
+        },
+        {
+          "number": "37.10",
+          "title": "Instance",
+          "page": 1011
+        },
+        {
+          "number": "37.11",
+          "title": "Instance arrays",
+          "page": 1013
+        },
+        {
+          "number": "37.12",
+          "title": "Scope",
+          "page": 1014
+        },
+        {
+          "number": "37.13",
+          "title": "IO declaration",
+          "page": 1015
+        },
+        {
+          "number": "37.14",
+          "title": "Ports",
+          "page": 1016
+        },
+        {
+          "number": "37.15",
+          "title": "Reference objects",
+          "page": 1017
+        },
+        {
+          "number": "37.16",
+          "title": "Nets",
+          "page": 1019
+        },
+        {
+          "number": "37.17",
+          "title": "Variables",
+          "page": 1025
+        },
+        {
+          "number": "37.18",
+          "title": "Packed array variables",
+          "page": 1029
+        },
+        {
+          "number": "37.19",
+          "title": "Variable select",
+          "page": 1030
+        },
+        {
+          "number": "37.20",
+          "title": "Memory",
+          "page": 1031
+        },
+        {
+          "number": "37.21",
+          "title": "Variable drivers and loads",
+          "page": 1031
+        },
+        {
+          "number": "37.22",
+          "title": "Object range",
+          "page": 1032
+        },
+        {
+          "number": "37.23",
+          "title": "Nettype declaration",
+          "page": 1032
+        },
+        {
+          "number": "37.24",
+          "title": "Generic interconnect",
+          "page": 1033
+        },
+        {
+          "number": "37.25",
+          "title": "Typespec",
+          "page": 1034
+        },
+        {
+          "number": "37.26",
+          "title": "Structures and unions",
+          "page": 1036
+        },
+        {
+          "number": "37.27",
+          "title": "Named events",
+          "page": 1037
+        },
+        {
+          "number": "37.28",
+          "title": "Parameter, spec param, def param, param assign",
+          "page": 1038
+        },
+        {
+          "number": "37.29",
+          "title": "Virtual interface",
+          "page": 1039
+        },
+        {
+          "number": "37.30",
+          "title": "Interface typespec",
+          "page": 1041
+        },
+        {
+          "number": "37.31",
+          "title": "Class definition",
+          "page": 1042
+        },
+        {
+          "number": "37.32",
+          "title": "Class typespec",
+          "page": 1043
+        },
+        {
+          "number": "37.33",
+          "title": "Class variables and class objects",
+          "page": 1045
+        },
+        {
+          "number": "37.34",
+          "title": "Constraint, constraint ordering, distribution",
+          "page": 1047
+        },
+        {
+          "number": "37.35",
+          "title": "Primitive, prim term",
+          "page": 1048
+        },
+        {
+          "number": "37.36",
+          "title": "UDP",
+          "page": 1049
+        },
+        {
+          "number": "37.37",
+          "title": "Intermodule path",
+          "page": 1049
+        },
+        {
+          "number": "37.38",
+          "title": "Constraint expression",
+          "page": 1050
+        },
+        {
+          "number": "37.39",
+          "title": "Module path, path term",
+          "page": 1051
+        },
+        {
+          "number": "37.40",
+          "title": "Timing check",
+          "page": 1052
+        },
+        {
+          "number": "37.41",
+          "title": "Task and function declaration",
+          "page": 1053
+        },
+        {
+          "number": "37.42",
+          "title": "Task and function call",
+          "page": 1054
+        },
+        {
+          "number": "37.43",
+          "title": "Frames",
+          "page": 1056
+        },
+        {
+          "number": "37.44",
+          "title": "Threads",
+          "page": 1057
+        },
+        {
+          "number": "37.45",
+          "title": "Delay terminals",
+          "page": 1057
+        },
+        {
+          "number": "37.46",
+          "title": "Net drivers and loads",
+          "page": 1058
+        },
+        {
+          "number": "37.47",
+          "title": "Continuous assignment",
+          "page": 1059
+        },
+        {
+          "number": "37.48",
+          "title": "Clocking block",
+          "page": 1060
+        },
+        {
+          "number": "37.49",
+          "title": "Assertion",
+          "page": 1061
+        },
+        {
+          "number": "37.50",
+          "title": "Concurrent assertion",
+          "page": 1062
+        },
+        {
+          "number": "37.51",
+          "title": "Property declaration",
+          "page": 1063
+        },
+        {
+          "number": "37.52",
+          "title": "Property specification",
+          "page": 1064
+        },
+        {
+          "number": "37.53",
+          "title": "Sequence declaration",
+          "page": 1065
+        },
+        {
+          "number": "37.54",
+          "title": "Sequence expression",
+          "page": 1066
+        },
+        {
+          "number": "37.55",
+          "title": "Immediate assertions",
+          "page": 1067
+        },
+        {
+          "number": "37.56",
+          "title": "Multiclock sequence expression",
+          "page": 1068
+        },
+        {
+          "number": "37.57",
+          "title": "Let",
+          "page": 1068
+        },
+        {
+          "number": "37.58",
+          "title": "Simple expressions",
+          "page": 1069
+        },
+        {
+          "number": "37.59",
+          "title": "Expressions",
+          "page": 1070
+        },
+        {
+          "number": "37.60",
+          "title": "Atomic statement",
+          "page": 1073
+        },
+        {
+          "number": "37.61",
+          "title": "Dynamic prefixing",
+          "page": 1074
+        },
+        {
+          "number": "37.62",
+          "title": "Event statement",
+          "page": 1075
+        },
+        {
+          "number": "37.63",
+          "title": "Process",
+          "page": 1075
+        },
+        {
+          "number": "37.64",
+          "title": "Assignment",
+          "page": 1076
+        },
+        {
+          "number": "37.65",
+          "title": "Event control",
+          "page": 1076
+        },
+        {
+          "number": "37.66",
+          "title": "While, repeat",
+          "page": 1077
+        },
+        {
+          "number": "37.67",
+          "title": "Waits",
+          "page": 1077
+        },
+        {
+          "number": "37.68",
+          "title": "Delay control",
+          "page": 1077
+        },
+        {
+          "number": "37.69",
+          "title": "Repeat control",
+          "page": 1078
+        },
+        {
+          "number": "37.70",
+          "title": "Forever",
+          "page": 1078
+        },
+        {
+          "number": "37.71",
+          "title": "If, if\u2013else",
+          "page": 1078
+        },
+        {
+          "number": "37.72",
+          "title": "Case, pattern",
+          "page": 1079
+        },
+        {
+          "number": "37.73",
+          "title": "Expect",
+          "page": 1080
+        },
+        {
+          "number": "37.74",
+          "title": "For",
+          "page": 1080
+        },
+        {
+          "number": "37.75",
+          "title": "Do-while, foreach",
+          "page": 1080
+        },
+        {
+          "number": "37.76",
+          "title": "Alias statement",
+          "page": 1081
+        },
+        {
+          "number": "37.77",
+          "title": "Disables",
+          "page": 1081
+        },
+        {
+          "number": "37.78",
+          "title": "Return statement",
+          "page": 1081
+        },
+        {
+          "number": "37.79",
+          "title": "Assign statement, deassign, force, release",
+          "page": 1082
+        },
+        {
+          "number": "37.80",
+          "title": "Callback",
+          "page": 1082
+        },
+        {
+          "number": "37.81",
+          "title": "Time queue",
+          "page": 1083
+        },
+        {
+          "number": "37.82",
+          "title": "Active time format",
+          "page": 1083
+        },
+        {
+          "number": "37.83",
+          "title": "Attribute",
+          "page": 1084
+        },
+        {
+          "number": "37.84",
+          "title": "Iterator",
+          "page": 1085
+        },
+        {
+          "number": "37.85",
+          "title": "Generates",
+          "page": 1086
+        }
+      ]
+    },
+    {
+      "id": "clause-38",
+      "kind": "clause",
+      "number": "38",
+      "title": "VPI routine definitions",
+      "part": "Part Three: Application Programming Interfaces",
+      "status": "normative",
+      "category": "apis-pli",
+      "categoryLabel": "Foreign APIs (DPI-C & VPI)",
+      "importance": "Reference",
+      "complexity": "complex",
+      "page": 1088,
+      "endPage": 1146,
+      "pageCount": 59,
+      "summary": "Reference definitions for all standard `vpi_*` routines for inspecting and controlling simulation objects.",
+      "pdfExcerpt": "38. VPI routine definitions This clause describes the VPI routines and explains their function, syntax, and usage. The routines are listed in alphabetical order. The following conventions are used in the definitions of the PLI routines described in this clause: \u2014 Synopsis: A brief description of the PLI routine functionality, intended to be used as a quick reference when searching for PLI routines to perform specific tasks. \u2014 Syntax: The exact name of the PLI routine and the order of the arguments passed to the routine. \u2014 Returns: The definition of the value returned when the PLI routine is called, along with a brief description of what the value represents.",
+      "relatedLinks": [
+        "clause-36",
+        "clause-37",
+        "annex-k",
+        "annex-m"
+      ],
+      "subsections": [
+        {
+          "number": "38.1",
+          "title": "General",
+          "page": 1088
+        },
+        {
+          "number": "38.2",
+          "title": "vpi_chk_error()",
+          "page": 1088
+        },
+        {
+          "number": "38.3",
+          "title": "vpi_compare_objects()",
+          "page": 1089
+        },
+        {
+          "number": "38.4",
+          "title": "vpi_control()",
+          "page": 1091
+        },
+        {
+          "number": "38.5",
+          "title": "vpi_flush()",
+          "page": 1092
+        },
+        {
+          "number": "38.6",
+          "title": "vpi_get()",
+          "page": 1092
+        },
+        {
+          "number": "38.7",
+          "title": "vpi_get64()",
+          "page": 1093
+        },
+        {
+          "number": "38.8",
+          "title": "vpi_get_cb_info()",
+          "page": 1093
+        },
+        {
+          "number": "38.9",
+          "title": "vpi_get_data()",
+          "page": 1094
+        },
+        {
+          "number": "38.10",
+          "title": "vpi_get_delays()",
+          "page": 1095
+        },
+        {
+          "number": "38.11",
+          "title": "vpi_get_str()",
+          "page": 1097
+        },
+        {
+          "number": "38.12",
+          "title": "vpi_get_systf_info()",
+          "page": 1098
+        },
+        {
+          "number": "38.13",
+          "title": "vpi_get_time()",
+          "page": 1099
+        },
+        {
+          "number": "38.14",
+          "title": "vpi_get_userdata()",
+          "page": 1100
+        },
+        {
+          "number": "38.15",
+          "title": "vpi_get_value()",
+          "page": 1100
+        },
+        {
+          "number": "38.16",
+          "title": "vpi_get_value_array()",
+          "page": 1106
+        },
+        {
+          "number": "38.17",
+          "title": "vpi_get_vlog_info()",
+          "page": 1110
+        },
+        {
+          "number": "38.18",
+          "title": "vpi_handle()",
+          "page": 1111
+        },
+        {
+          "number": "38.19",
+          "title": "vpi_handle_by_index()",
+          "page": 1112
+        },
+        {
+          "number": "38.20",
+          "title": "vpi_handle_by_multi_index()",
+          "page": 1112
+        },
+        {
+          "number": "38.21",
+          "title": "vpi_handle_by_name()",
+          "page": 1113
+        },
+        {
+          "number": "38.22",
+          "title": "vpi_handle_multi()",
+          "page": 1114
+        },
+        {
+          "number": "38.23",
+          "title": "vpi_iterate()",
+          "page": 1114
+        },
+        {
+          "number": "38.24",
+          "title": "vpi_mcd_close()",
+          "page": 1115
+        },
+        {
+          "number": "38.25",
+          "title": "vpi_mcd_flush()",
+          "page": 1116
+        },
+        {
+          "number": "38.26",
+          "title": "vpi_mcd_name()",
+          "page": 1116
+        },
+        {
+          "number": "38.27",
+          "title": "vpi_mcd_open()",
+          "page": 1117
+        },
+        {
+          "number": "38.28",
+          "title": "vpi_mcd_printf()",
+          "page": 1118
+        },
+        {
+          "number": "38.29",
+          "title": "vpi_mcd_vprintf()",
+          "page": 1119
+        },
+        {
+          "number": "38.30",
+          "title": "vpi_printf()",
+          "page": 1119
+        },
+        {
+          "number": "38.31",
+          "title": "vpi_put_data()",
+          "page": 1120
+        },
+        {
+          "number": "38.32",
+          "title": "vpi_put_delays()",
+          "page": 1122
+        },
+        {
+          "number": "38.33",
+          "title": "vpi_put_userdata()",
+          "page": 1125
+        },
+        {
+          "number": "38.34",
+          "title": "vpi_put_value()",
+          "page": 1125
+        },
+        {
+          "number": "38.35",
+          "title": "vpi_put_value_array()",
+          "page": 1128
+        },
+        {
+          "number": "38.36",
+          "title": "vpi_register_cb()",
+          "page": 1132
+        },
+        {
+          "number": "38.37",
+          "title": "vpi_register_systf()",
+          "page": 1140
+        },
+        {
+          "number": "38.38",
+          "title": "vpi_release_handle()",
+          "page": 1144
+        },
+        {
+          "number": "38.39",
+          "title": "vpi_remove_cb()",
+          "page": 1144
+        },
+        {
+          "number": "38.40",
+          "title": "vpi_scan()",
+          "page": 1145
+        },
+        {
+          "number": "38.41",
+          "title": "vpi_vprintf()",
+          "page": 1146
+        }
+      ]
+    },
+    {
+      "id": "clause-39",
+      "kind": "clause",
+      "number": "39",
+      "title": "Assertion API",
+      "part": "Part Three: Application Programming Interfaces",
+      "status": "normative",
+      "category": "apis-pli",
+      "categoryLabel": "Foreign APIs (DPI-C & VPI)",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 1147,
+      "endPage": 1155,
+      "pageCount": 9,
+      "summary": "Assertion API for registering callbacks and inspecting SVA state from C tools.",
+      "pdfExcerpt": "This clause describes the following: \u2014 SystemVerilog assertion API \u2014 Obtaining assertion handles \u2014 Assertions system callbacks \u2014 Assertion control API functions SystemVerilog provides assertion capabilities to enable the following: \u2014 A user\u2019s C code to react to assertion events \u2014 Third-party assertion \u201cwaveform\u201d dumping tools to be written \u2014 Third-party assertion coverage tools to be written \u2014 Third-party assertion debug tools to be written This subclause defines how to obtain assertion handles and other static assertion information. 39.3.1 Obtaining assertion handles SystemVerilog extends the VPI navigation model to encompass assertions, properties, and sequences.",
+      "relatedLinks": [
+        "clause-16",
+        "clause-36"
+      ],
+      "subsections": [
+        {
+          "number": "39.1",
+          "title": "General",
+          "page": 1147
+        },
+        {
+          "number": "39.2",
+          "title": "Overview",
+          "page": 1147
+        },
+        {
+          "number": "39.3",
+          "title": "Static information",
+          "page": 1147
+        },
+        {
+          "number": "39.4",
+          "title": "Dynamic information",
+          "page": 1148
+        },
+        {
+          "number": "39.5",
+          "title": "Control functions",
+          "page": 1152
+        }
+      ]
+    },
+    {
+      "id": "clause-40",
+      "kind": "clause",
+      "number": "40",
+      "title": "Code coverage control and API",
+      "part": "Part Three: Application Programming Interfaces",
+      "status": "normative",
+      "category": "apis-pli",
+      "categoryLabel": "Foreign APIs (DPI-C & VPI)",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 1156,
+      "endPage": 1169,
+      "pageCount": 14,
+      "summary": "Code coverage control and query API for EDA coverage tooling.",
+      "pdfExcerpt": "40. Code coverage control and API This clause describes the following: \u2014 SystemVerilog coverage API \u2014 Coverage constants \u2014 Coverage VPI routines \u2014 Coverage VPI extensions This clause defines the coverage API in SystemVerilog. 40.2.1 SystemVerilog coverage API The following criteria are used within this API: a) This API shall be similar for all coverages. A wide number of coverage types are available, with possibly different sets offered by different vendors. Maintaining a common interface across all the different types enhances portability and ease of use. b) At a minimum, the following types of coverage shall be supported: 3) Finite state machine (FSM) coverage c) Coverage APIs shall be extensible in a transparent manner, i.e.",
+      "relatedLinks": [
+        "clause-19",
+        "clause-36"
+      ],
+      "subsections": [
+        {
+          "number": "40.1",
+          "title": "General",
+          "page": 1156
+        },
+        {
+          "number": "40.2",
+          "title": "Overview",
+          "page": 1156
+        },
+        {
+          "number": "40.3",
+          "title": "SystemVerilog real-time coverage access",
+          "page": 1157
+        },
+        {
+          "number": "40.4",
+          "title": "FSM recognition",
+          "page": 1162
+        },
+        {
+          "number": "40.5",
+          "title": "VPI coverage extensions",
+          "page": 1165
+        }
+      ]
+    },
+    {
+      "id": "clause-41",
+      "kind": "clause",
+      "number": "41",
+      "title": "Data read API",
+      "part": "Part Three: Application Programming Interfaces",
+      "status": "normative",
+      "category": "apis-pli",
+      "categoryLabel": "Foreign APIs (DPI-C & VPI)",
+      "importance": "Reference",
+      "complexity": "simple",
+      "page": 1170,
+      "endPage": 1171,
+      "pageCount": 2,
+      "summary": "Data read API placeholder/deprecated reference retained for standard continuity.",
+      "pdfExcerpt": "This clause has been deprecated. See IEEE Std 1800-2005 for the contents of this clause. Downloaded on IEEE. OctoberAll rightsatreserved. 01,2024 20:05:22 UTC from IEEE Xplore. Restrictions apply. Downloaded on IEEE. OctoberAll rightsatreserved. 01,2024 20:05:22 UTC from IEEE Xplore. Restrictions apply.",
+      "relatedLinks": [
+        "clause-36"
+      ],
+      "subsections": []
+    },
+    {
+      "id": "annex-a",
+      "kind": "annex",
+      "number": "Annex A",
+      "title": "Formal syntax",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Essential",
+      "complexity": "complex",
+      "page": 1172,
+      "endPage": 1218,
+      "pageCount": 47,
+      "summary": "Complete normative Backus-Naur Form (BNF) grammar for IEEE Std 1800-2023.",
+      "pdfExcerpt": "The formal syntax of SystemVerilog is described using Backus-Naur Form (BNF). The syntax of SystemVerilog source is derived from the starting symbol source_text. The syntax of a library map file is derived from the starting symbol library_text. The conventions used are as follows: \u2014 Keywords and punctuation are in bold-red text. \u2014 Syntactic categories are named in nonbold text. \u2014 A vertical bar ( | ) separates alternatives. \u2014 Square brackets ( [ ] ) enclose optional items. \u2014 Braces ( { } ) enclose items that can be repeated zero or more times. \u2014 Superscript numbers inserted in BNF productions refer to the corresponding list element in A.10 that specifies a clarification or limitation on the application of the BNF production.",
+      "relatedLinks": [
+        "clause-01",
+        "clause-05",
+        "annex-b"
+      ],
+      "subsections": [
+        {
+          "number": "A.1",
+          "title": "Source text",
+          "page": 1172
+        },
+        {
+          "number": "A.2",
+          "title": "Declarations",
+          "page": 1181
+        },
+        {
+          "number": "A.3",
+          "title": "Primitive instances",
+          "page": 1193
+        },
+        {
+          "number": "A.4",
+          "title": "Instantiations",
+          "page": 1194
+        },
+        {
+          "number": "A.5",
+          "title": "UDP declaration and instantiation",
+          "page": 1196
+        },
+        {
+          "number": "A.6",
+          "title": "Behavioral statements",
+          "page": 1197
+        },
+        {
+          "number": "A.7",
+          "title": "Specify section",
+          "page": 1204
+        },
+        {
+          "number": "A.8",
+          "title": "Expressions",
+          "page": 1208
+        },
+        {
+          "number": "A.9",
+          "title": "General",
+          "page": 1213
+        },
+        {
+          "number": "A.10",
+          "title": "BNF clarifications",
+          "page": 1216
+        }
+      ]
+    },
+    {
+      "id": "annex-b",
+      "kind": "annex",
+      "number": "Annex B",
+      "title": "Keywords",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Essential",
+      "complexity": "simple",
+      "page": 1219,
+      "endPage": 1220,
+      "pageCount": 2,
+      "summary": "Exact normative table of all 248 reserved SystemVerilog keywords.",
+      "pdfExcerpt": "SystemVerilog reserves the keywords listed in Table B.1. accept_on default forkjoin alias defparam function always design generate always_comb disable genvar always_ff dist global always_latch do highz0 and edge highz1 assert else if assign end iff assume endcase ifnone automatic endchecker ignore_bins before endclass illegal_bins begin endclocking implements bind endconfig implies bins endfunction import binsof endgenerate incdir bit endgroup include break endinterface initial buf endmodule inout bufif0 endpackage input bufif1 endprimitive inside byte endprogram instance case endproperty int casex endspecify integer casez endsequence interconnect cell endtable interface chandle endtask intersect checker enum join class event join_any clock...",
+      "relatedLinks": [
+        "clause-05",
+        "annex-a"
+      ],
+      "subsections": []
+    },
+    {
+      "id": "annex-c",
+      "kind": "annex",
+      "number": "Annex C",
+      "title": "Deprecation",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Core",
+      "complexity": "simple",
+      "page": 1221,
+      "endPage": 1224,
+      "pageCount": 4,
+      "summary": "Deprecated constructs (e.g., `defparam`, legacy SV3.1a DPI access) and migration advice.",
+      "pdfExcerpt": "This annex identifies constructs that either \u2014 have been deprecated from SystemVerilog and no longer appear in this standard, or \u2014 are under consideration for deprecation and might be removed from future versions of this standard. C.2 Constructs that have been deprecated C.2.1 PLI TF and ACC routine libraries IEEE Std 1364-2005 deprecated the Programming Language Interface (PLI) libraries containing the task/ function (TF) and access (ACC) routines that were contained in previous versions of that standard. These routines were described in Clause 21 through Clause 25, Annex E, and Annex F of IEEE Std 1364-2001. The text of these deprecated clauses and annexes do not appear in this version of the standard.",
+      "relatedLinks": [
+        "clause-01",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "C.1",
+          "title": "General",
+          "page": 1221
+        },
+        {
+          "number": "C.2",
+          "title": "Constructs that have been deprecated",
+          "page": 1221
+        },
+        {
+          "number": "C.3",
+          "title": "Accellera SystemVerilog 3.1a-compatible access to packed data",
+          "page": 1222
+        },
+        {
+          "number": "C.4",
+          "title": "Constructs identified for deprecation",
+          "page": 1222
+        }
+      ]
+    },
+    {
+      "id": "annex-d",
+      "kind": "annex",
+      "number": "Annex D",
+      "title": "Optional system tasks and system functions",
+      "part": "Annexes",
+      "status": "informative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "simple",
+      "page": 1225,
+      "endPage": 1231,
+      "pageCount": 7,
+      "summary": "Optional legacy system tasks and functions.",
+      "pdfExcerpt": "Optional system tasks and system functions The system tasks and system functions described in this annex are for informative purposes only and are not part of this standard. This annex describes system tasks and system functions, which are companions to the system tasks and system functions described in Clause 20 and Clause 21. The system tasks and system functions described in this annex may not be available in all implementations of SystemVerilog. The following system tasks and system functions are described in this annex: $countdrivers [D.2] $reset_count [D.8] $getpattern [D.3] $reset_value [D.8] $incsave [D.9] $restart [D.9] $input [D.4] $save [D.9] $key [D.5] $scale [D.10] $list [D.6] $scope [D.11] $log [D.7] $showscopes [D.",
+      "relatedLinks": [
+        "clause-20"
+      ],
+      "subsections": [
+        {
+          "number": "D.1",
+          "title": "General",
+          "page": 1225
+        },
+        {
+          "number": "D.2",
+          "title": "$countdrivers",
+          "page": 1225
+        },
+        {
+          "number": "D.3",
+          "title": "$getpattern",
+          "page": 1226
+        },
+        {
+          "number": "D.4",
+          "title": "$input",
+          "page": 1227
+        },
+        {
+          "number": "D.5",
+          "title": "$key and $nokey",
+          "page": 1227
+        },
+        {
+          "number": "D.6",
+          "title": "$list",
+          "page": 1227
+        },
+        {
+          "number": "D.7",
+          "title": "$log and $nolog",
+          "page": 1227
+        },
+        {
+          "number": "D.8",
+          "title": "$reset, $reset_count, and $reset_value",
+          "page": 1228
+        },
+        {
+          "number": "D.9",
+          "title": "$save, $restart, and $incsave",
+          "page": 1229
+        },
+        {
+          "number": "D.10",
+          "title": "$scale",
+          "page": 1230
+        },
+        {
+          "number": "D.11",
+          "title": "$scope",
+          "page": 1230
+        },
+        {
+          "number": "D.12",
+          "title": "$showscopes",
+          "page": 1230
+        },
+        {
+          "number": "D.13",
+          "title": "$showvars",
+          "page": 1230
+        },
+        {
+          "number": "D.14",
+          "title": "$sreadmemb and $sreadmemh",
+          "page": 1230
+        }
+      ]
+    },
+    {
+      "id": "annex-e",
+      "kind": "annex",
+      "number": "Annex E",
+      "title": "Optional compiler directives",
+      "part": "Annexes",
+      "status": "informative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "simple",
+      "page": 1232,
+      "endPage": 1233,
+      "pageCount": 2,
+      "summary": "Optional legacy compiler directives.",
+      "pdfExcerpt": "Optional compiler directives The compiler directives described in this annex are for informative purposes only and are not part of this standard. This annex describes additional compiler directives as companions to the compiler directives described in Clause 22. The compiler directives described in this annex may not be available in all implementations of SystemVerilog. The following compiler directives are described in this annex: `default_decay_time [E.2] `delay_mode_path [E.5] `default_trireg_strength [E.3] `delay_mode_unit [E.6] `delay_mode_distributed [E.4] `delay_mode_zero [E.7] The `default_decay_time compiler directive specifies the decay time for the trireg nets that do not have any decay time specified in the declaration.",
+      "relatedLinks": [
+        "clause-22"
+      ],
+      "subsections": [
+        {
+          "number": "E.1",
+          "title": "General",
+          "page": 1232
+        },
+        {
+          "number": "E.2",
+          "title": "`default_decay_time",
+          "page": 1232
+        },
+        {
+          "number": "E.3",
+          "title": "`default_trireg_strength",
+          "page": 1232
+        },
+        {
+          "number": "E.4",
+          "title": "`delay_mode_distributed",
+          "page": 1233
+        },
+        {
+          "number": "E.5",
+          "title": "`delay_mode_path",
+          "page": 1233
+        },
+        {
+          "number": "E.6",
+          "title": "`delay_mode_unit",
+          "page": 1233
+        },
+        {
+          "number": "E.7",
+          "title": "`delay_mode_zero",
+          "page": 1233
+        }
+      ]
+    },
+    {
+      "id": "annex-f",
+      "kind": "annex",
+      "number": "Annex F",
+      "title": "Formal semantics of concurrent assertions",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Advanced",
+      "complexity": "complex",
+      "page": 1234,
+      "endPage": 1256,
+      "pageCount": 23,
+      "summary": "Mathematical formal semantics of concurrent assertions and rewriting algorithms.",
+      "pdfExcerpt": "Formal semantics of concurrent assertions This annex presents a formal semantics for SystemVerilog concurrent assertions. Immediate assertions and coverage statements are not discussed here. Throughout this annex, \u201cassertion\u201d is used to mean \u201cconcurrent assertion\u201d and \u201ciff\u201d is used to mean \u201cif and only if.\u201d The semantics is defined by a relation that determines when a finite or infinite word (i.e., trace) satisfies an assertion. Intuitively, such a word represents a sequence of valuations of SystemVerilog variables sampled at the finest relevant granularity of time (e.g., at the granularity of simulator cycles). The process by which such words are produced is closely related to the SystemVerilog scheduling semantics and is not defined here.",
+      "relatedLinks": [
+        "clause-16",
+        "assertions-sva"
+      ],
+      "subsections": [
+        {
+          "number": "F.1",
+          "title": "General",
+          "page": 1234
+        },
+        {
+          "number": "F.2",
+          "title": "Overview",
+          "page": 1234
+        },
+        {
+          "number": "F.3",
+          "title": "Abstract syntax",
+          "page": 1235
+        },
+        {
+          "number": "F.4",
+          "title": "Rewriting algorithms",
+          "page": 1241
+        },
+        {
+          "number": "F.5",
+          "title": "Semantics",
+          "page": 1245
+        },
+        {
+          "number": "F.6",
+          "title": "Extended expressions",
+          "page": 1255
+        },
+        {
+          "number": "F.7",
+          "title": "Recursive properties",
+          "page": 1255
+        }
+      ]
+    },
+    {
+      "id": "annex-g",
+      "kind": "annex",
+      "number": "Annex G",
+      "title": "Std package",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Essential",
+      "complexity": "moderate",
+      "page": 1257,
+      "endPage": 1258,
+      "pageCount": 2,
+      "summary": "Built-in `std` package prototypes: `semaphore`, `mailbox`, `randomize`, `process` (`:final`), and 2023 `weak_reference`.",
+      "pdfExcerpt": "This annex describes the contents of the built-in standard package, including the following: \u2014 The semaphore class \u2014 The randomize function \u2014 The weak reference class The standard package contains system types (see 26.7). The following types are provided by the std built-in package. The descriptions of the semantics of these types are defined in the indicated subclauses. The semaphore class is described in 15.3, and its prototype is as follows: function new(int keyCount = 0); function void put(int keyCount = 1); task get(int keyCount = 1); function int try_get(int keyCount = 1); The mailbox class is described in 15.",
+      "relatedLinks": [
+        "clause-08",
+        "clause-09",
+        "clause-15",
+        "clause-18",
+        "clause-26",
+        "whats-new-2023"
+      ],
+      "subsections": [
+        {
+          "number": "G.1",
+          "title": "General",
+          "page": 1257
+        },
+        {
+          "number": "G.2",
+          "title": "Overview",
+          "page": 1257
+        },
+        {
+          "number": "G.3",
+          "title": "Semaphore",
+          "page": 1257
+        },
+        {
+          "number": "G.4",
+          "title": "Mailbox",
+          "page": 1257
+        },
+        {
+          "number": "G.5",
+          "title": "Randomize",
+          "page": 1258
+        },
+        {
+          "number": "G.6",
+          "title": "Process",
+          "page": 1258
+        },
+        {
+          "number": "G.7",
+          "title": "Weak reference",
+          "page": 1258
+        }
+      ]
+    },
+    {
+      "id": "annex-h",
+      "kind": "annex",
+      "number": "Annex H",
+      "title": "DPI C layer",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Core",
+      "complexity": "complex",
+      "page": 1259,
+      "endPage": 1291,
+      "pageCount": 33,
+      "summary": "Normative DPI C-layer specification, open arrays, logic vectors, and portability rules.",
+      "pdfExcerpt": "This annex describes the foreign language side of the direct programming interface (DPI). The SystemVerilog DPI allows direct inter-language function calls between SystemVerilog and any foreign programming language with a C function call protocol and linking model, as follows: \u2014 Functions implemented in C and given import declarations in SystemVerilog can be called from SystemVerilog; such functions are referred to as imported functions. \u2014 Functions implemented in SystemVerilog and specified in export declarations can be called from C; such functions are referred to as exported functions. \u2014 Tasks implemented in SystemVerilog and specified in export declarations can be called from C; such functions are referred to as exported tasks.",
+      "relatedLinks": [
+        "clause-35",
+        "annex-i",
+        "ipc-and-dpi"
+      ],
+      "subsections": [
+        {
+          "number": "H.1",
+          "title": "General",
+          "page": 1259
+        },
+        {
+          "number": "H.2",
+          "title": "Overview",
+          "page": 1259
+        },
+        {
+          "number": "H.3",
+          "title": "Naming conventions",
+          "page": 1260
+        },
+        {
+          "number": "H.4",
+          "title": "Portability",
+          "page": 1260
+        },
+        {
+          "number": "H.5",
+          "title": "svdpi.h include file",
+          "page": 1260
+        },
+        {
+          "number": "H.6",
+          "title": "Semantic constraints",
+          "page": 1261
+        },
+        {
+          "number": "H.7",
+          "title": "Data types",
+          "page": 1263
+        },
+        {
+          "number": "H.8",
+          "title": "Argument passing modes",
+          "page": 1267
+        },
+        {
+          "number": "H.9",
+          "title": "Context tasks and functions",
+          "page": 1270
+        },
+        {
+          "number": "H.10",
+          "title": "Include files",
+          "page": 1274
+        },
+        {
+          "number": "H.11",
+          "title": "Arrays",
+          "page": 1277
+        },
+        {
+          "number": "H.12",
+          "title": "Open arrays",
+          "page": 1280
+        },
+        {
+          "number": "H.13",
+          "title": "Time and timescale",
+          "page": 1286
+        },
+        {
+          "number": "H.14",
+          "title": "SV3.1a-compatible access to packed data (deprecated functionality)",
+          "page": 1286
+        }
+      ]
+    },
+    {
+      "id": "annex-i",
+      "kind": "annex",
+      "number": "Annex I",
+      "title": "svdpi.h",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 1292,
+      "endPage": 1301,
+      "pageCount": 10,
+      "summary": "Full `svdpi.h` C header file definition.",
+      "pdfExcerpt": "This annex lists the contents of the svdpi.h include file. This is a normative include file that shall be provided by all SystemVerilog simulators. However, there is deprecated functionality at the bottom of the file that need not be provided. This functionality is clearly delimited by comments in the file. Implementations shall define the types uint8_t and uint32_t, but the exact method of doing so is not prescribed by this standard. The section in the include file shown below is a suggested way of defining uint8_t and uint32_t for a wide variety of SystemVerilog platforms. * SystemVerilog Direct Programming Interface (DPI).",
+      "relatedLinks": [
+        "clause-35",
+        "annex-h"
+      ],
+      "subsections": [
+        {
+          "number": "I.1",
+          "title": "General",
+          "page": 1292
+        },
+        {
+          "number": "I.2",
+          "title": "Overview",
+          "page": 1292
+        },
+        {
+          "number": "I.3",
+          "title": "Source code",
+          "page": 1292
+        }
+      ]
+    },
+    {
+      "id": "annex-j",
+      "kind": "annex",
+      "number": "Annex J",
+      "title": "Inclusion of foreign language code",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "simple",
+      "page": 1302,
+      "endPage": 1305,
+      "pageCount": 4,
+      "summary": "Conventions for linking/loading foreign object code.",
+      "pdfExcerpt": "Inclusion of foreign language code This annex describes common guidelines for the inclusion of foreign language code into a SystemVerilog application. The intention of these guidelines is to enable the redistribution of C binaries in shared object form. Foreign language code is functionality that is included into SystemVerilog using the DPI. As a result, all statements of this annex apply only to code included using this interface; code included by using other interfaces (e.g., VPI) is outside the scope of this standard. Due to the nature of the DPI, most foreign language code is usually created from C or C++ source code, although nothing precludes the creation of appropriate object code from other languages.",
+      "relatedLinks": [
+        "clause-35"
+      ],
+      "subsections": [
+        {
+          "number": "J.1",
+          "title": "General",
+          "page": 1302
+        },
+        {
+          "number": "J.2",
+          "title": "Overview",
+          "page": 1302
+        },
+        {
+          "number": "J.3",
+          "title": "Location independence",
+          "page": 1303
+        },
+        {
+          "number": "J.4",
+          "title": "Object code inclusion",
+          "page": 1303
+        }
+      ]
+    },
+    {
+      "id": "annex-k",
+      "kind": "annex",
+      "number": "Annex K",
+      "title": "vpi_user.h",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 1306,
+      "endPage": 1322,
+      "pageCount": 17,
+      "summary": "Full `vpi_user.h` C header file definition.",
+      "pdfExcerpt": "This annex shows the contents of the vpi_user.h include file. This is a normative include file that shall be provided by all SystemVerilog simulators. /******************************************************************************* * IEEE Std 1800 Programming Language Interface (PLI) * This file contains the constant definitions, structure definitions, and * routine declarations used by the SystemVerilog Verification Procedural * Interface (VPI) access routines. ******************************************************************************/ /******************************************************************************* * NOTE: the constant values 1 through 299 are reserved for use in this * vpi_user.h file.",
+      "relatedLinks": [
+        "clause-36",
+        "clause-38"
+      ],
+      "subsections": [
+        {
+          "number": "K.1",
+          "title": "General",
+          "page": 1306
+        },
+        {
+          "number": "K.2",
+          "title": "Source code",
+          "page": 1306
+        }
+      ]
+    },
+    {
+      "id": "annex-l",
+      "kind": "annex",
+      "number": "Annex L",
+      "title": "vpi_compatibility.h",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "simple",
+      "page": 1323,
+      "endPage": 1325,
+      "pageCount": 3,
+      "summary": "Full `vpi_compatibility.h` compatibility header.",
+      "pdfExcerpt": "This include file contains special macro definitions required to support VPI compatibility mode functionality (see 36.12, especially 36.12.2.1). It is automatically included by vpi_user.h (see Annex K), and therefore should not be included directly from user application code. /******************************************************************************* * NOTE: THIS FILE IS INCLUDED BY vpi_user.h. DO NOT INCLUDE THIS FILE FROM * USER APPLICATION CODE. * This file contains the macro definitions used by the SystemVerilog PLI * to implement backwards compatibility mode functionality. ******************************************************************************/ #ifdef VPI_COMPATIBILITY_H #error \"The vpi_compatibility.",
+      "relatedLinks": [
+        "clause-36"
+      ],
+      "subsections": [
+        {
+          "number": "L.1",
+          "title": "General",
+          "page": 1323
+        },
+        {
+          "number": "L.2",
+          "title": "Source code",
+          "page": 1323
+        }
+      ]
+    },
+    {
+      "id": "annex-m",
+      "kind": "annex",
+      "number": "Annex M",
+      "title": "sv_vpi_user.h",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 1326,
+      "endPage": 1336,
+      "pageCount": 11,
+      "summary": "Full `sv_vpi_user.h` SystemVerilog VPI extensions header.",
+      "pdfExcerpt": "This annex shows the contents of the sv_vpi_user.h include file. This is a normative include file that shall be provided by all SystemVerilog simulators. /*************************************************************************** * SystemVerilog VPI extensions. * This file contains the constant definitions, structure definitions, and * routine declarations used by the SystemVerilog Verification Procedural * Interface (VPI) access routines. **************************************************************************/ /*************************************************************************** * The constant values 600 through 999 are reserved for use in this file.",
+      "relatedLinks": [
+        "clause-37",
+        "clause-38"
+      ],
+      "subsections": [
+        {
+          "number": "M.1",
+          "title": "General",
+          "page": 1326
+        },
+        {
+          "number": "M.2",
+          "title": "Source code",
+          "page": 1326
+        }
+      ]
+    },
+    {
+      "id": "annex-n",
+      "kind": "annex",
+      "number": "Annex N",
+      "title": "Algorithm for probabilistic distribution functions",
+      "part": "Annexes",
+      "status": "normative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 1337,
+      "endPage": 1344,
+      "pageCount": 8,
+      "summary": "Algorithms for probabilistic distribution functions (`$dist_*`).",
+      "pdfExcerpt": "Algorithm for probabilistic distribution functions This annex lists the C source code for the SystemVerilog probabilistic distribution system functions. for the syntactical definition of these system functions. SystemVerilog function C function $dist_uniform rtl_dist_uniform $dist_normal rtl_dist_normal $dist_exponential rtl_dist_exponential $dist_poisson rtl_dist_poisson $dist_chi_square rtl_dist_chi_square $dist_t rtl_dist_t $dist_erlang rtl_dist_erlang $random rtl_dist_uniform (seed, LONG_MIN, LONG_MAX) The algorithm for these functions is defined by the C code in N.2. * Algorithm for probabilistic distribution functions.",
+      "relatedLinks": [
+        "clause-18",
+        "clause-20"
+      ],
+      "subsections": [
+        {
+          "number": "N.1",
+          "title": "General",
+          "page": 1337
+        },
+        {
+          "number": "N.2",
+          "title": "Source code",
+          "page": 1337
+        }
+      ]
+    },
+    {
+      "id": "annex-o",
+      "kind": "annex",
+      "number": "Annex O",
+      "title": "Encryption/decryption flow",
+      "part": "Annexes",
+      "status": "informative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "moderate",
+      "page": 1345,
+      "endPage": 1348,
+      "pageCount": 4,
+      "summary": "Informative IP encryption/decryption envelope flow.",
+      "pdfExcerpt": "Encryption/decryption flow This annex describes a number of scenarios that can be used for IP protection. It also shows how the relevant pragmas are used to achieve the desired effect of securely protecting, distributing, and decrypting the model. The data to be protected from inappropriate access or from unauthorized modification is placed within a protect begin-end block. Information in the begin-end block, once encrypted, is also protected. O.3 Tool vendor secret key encryption system In the secret key encryption system, the key is tool vendor proprietary and is embedded within the tool itself. The same key is used for both encryption and decryption.",
+      "relatedLinks": [
+        "clause-34"
+      ],
+      "subsections": [
+        {
+          "number": "O.1",
+          "title": "General",
+          "page": 1345
+        },
+        {
+          "number": "O.2",
+          "title": "Overview",
+          "page": 1345
+        },
+        {
+          "number": "O.3",
+          "title": "Tool vendor secret key encryption system",
+          "page": 1345
+        },
+        {
+          "number": "O.4",
+          "title": "IP author secret key encryption system",
+          "page": 1346
+        },
+        {
+          "number": "O.5",
+          "title": "Digital envelopes",
+          "page": 1347
+        }
+      ]
+    },
+    {
+      "id": "annex-p",
+      "kind": "annex",
+      "number": "Annex P",
+      "title": "Glossary",
+      "part": "Annexes",
+      "status": "informative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Core",
+      "complexity": "simple",
+      "page": 1349,
+      "endPage": 1351,
+      "pageCount": 3,
+      "summary": "Glossary of normative SystemVerilog terminology.",
+      "pdfExcerpt": "For the purposes of this document, the following terms and definitions apply. The IEEE Standards Dictionary Online should be consulted for terms not defined in this clause. 21 aggregate: A set or collection of singular values, e.g., an aggregate expression, data object, or data type. An aggregate data type is any unpacked structure, unpacked union, or unpacked array data type. Aggregates may be copied or compared as a whole, but not typically used in an expression as a whole. assertion: An assertion statement. assertion statement: A statement that specifies the verification function to be performed on an underlying property.",
+      "relatedLinks": [
+        "clause-01",
+        "data-types-guide"
+      ],
+      "subsections": []
+    },
+    {
+      "id": "annex-q",
+      "kind": "annex",
+      "number": "Annex Q",
+      "title": "Bibliography",
+      "part": "Annexes",
+      "status": "informative",
+      "category": "annexes",
+      "categoryLabel": "Normative & Informative Annexes",
+      "importance": "Reference",
+      "complexity": "simple",
+      "page": 1352,
+      "endPage": 1354,
+      "pageCount": 3,
+      "summary": "Informative bibliography and related standards.",
+      "pdfExcerpt": "Bibliographical references are resources that provide additional or helpful material but do not need to be understood or used to implement this standard. Reference to these resources is made for informational use only. [B1] IEEE Std 1497\u2122-2001, IEEE Standard for Standard Delay Format (SDF) for the Electronic Design [B2] IEEE Std 1735\u2122-2014, IEEE Recommended Practice for Encryption and Management of Electronic Design Intellectual Property (IP). [B3] ISO/IEC 9899:1999, Programming Languages\u2014C.24 [B4] SystemVerilog 3.1a Language Reference Manual, Accellera\u2019s Extensions to Verilog\u00ae, 2004.25 IEEE publications are available from The Institute of Electrical and Electronics Engineers (http://standards.ieee.org/).",
+      "relatedLinks": [
+        "clause-02"
+      ],
+      "subsections": []
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "accept_on",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "alias",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "always",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "always_comb",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "always_ff",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "always_latch",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "and",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "assert",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "assign",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "assume",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "automatic",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "before",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "begin",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "bind",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "bins",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "binsof",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "bit",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "break",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "buf",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "bufif0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "bufif1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "byte",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "case",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "casex",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "casez",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "cell",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "chandle",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "checker",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "class",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "clocking",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "cmos",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "config",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "const",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "constraint",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "context",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "continue",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "cover",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "covergroup",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "coverpoint",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "cross",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "deassign",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "default",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "defparam",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "design",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "disable",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "dist",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "do",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "edge",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "else",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "end",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "endcase",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "endchecker",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endclass",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "endclocking",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "endconfig",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endfunction",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "endgenerate",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endgroup",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "endinterface",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endmodule",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endpackage",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endprimitive",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endprogram",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "endproperty",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "endsequence",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "endspecify",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "endtable",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "endtask",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "enum",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "event",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "eventually",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "expect",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "export",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "extends",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "extern",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "final",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "first_match",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "for",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "force",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "foreach",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "forever",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "fork",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "forkjoin",
+      "category": "Misc & Specifiers"
+    },
+    {
+      "keyword": "function",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "generate",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "genvar",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "global",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "highz0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "highz1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "if",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "iff",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "ifnone",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "ignore_bins",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "illegal_bins",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "implements",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "implies",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "import",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "incdir",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "include",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "initial",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "inout",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "input",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "inside",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "instance",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "int",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "integer",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "interconnect",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "interface",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "intersect",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "join",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "join_any",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "join_none",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "large",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "let",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "liblist",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "library",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "local",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "localparam",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "logic",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "longint",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "macromodule",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "matches",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "medium",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "modport",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "module",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "nand",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "negedge",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "nettype",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "new",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "nexttime",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "nmos",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "nor",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "noshowcancelled",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "not",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "notif0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "notif1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "null",
+      "category": "Misc & Specifiers"
+    },
+    {
+      "keyword": "or",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "output",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "package",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "packed",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "parameter",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "pmos",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "posedge",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "primitive",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "priority",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "program",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "property",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "protected",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "pull0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "pull1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "pulldown",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "pullup",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "pulsestyle_ondetect",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "pulsestyle_onevent",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "pure",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "rand",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "randc",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "randcase",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "randsequence",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "rcmos",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "real",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "realtime",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "ref",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "reg",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "reject_on",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "release",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "repeat",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "restrict",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "return",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "rnmos",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "rpmos",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "rtran",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "rtranif0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "rtranif1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "s_always",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "s_eventually",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "s_nexttime",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "s_until",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "s_until_with",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "scalared",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "sequence",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "shortint",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "shortreal",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "showcancelled",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "signed",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "small",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "soft",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "solve",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "specify",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "specparam",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "static",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "string",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "strong",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "strong0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "strong1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "struct",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "super",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "supply0",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "supply1",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "sync_accept_on",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "sync_reject_on",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "table",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "tagged",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "task",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "this",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "throughout",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "time",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "timeprecision",
+      "category": "Misc & Specifiers"
+    },
+    {
+      "keyword": "timeunit",
+      "category": "Misc & Specifiers"
+    },
+    {
+      "keyword": "tran",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "tranif0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "tranif1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "tri",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "tri0",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "tri1",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "triand",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "trior",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "trireg",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "type",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "typedef",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "union",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "unique",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "unique0",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "unsigned",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "until",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "until_with",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "untyped",
+      "category": "Misc & Specifiers"
+    },
+    {
+      "keyword": "use",
+      "category": "Design Units & Hierarchy"
+    },
+    {
+      "keyword": "uwire",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "var",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "vectored",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "virtual",
+      "category": "Classes & OOP"
+    },
+    {
+      "keyword": "void",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "wait",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "wait_order",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "wand",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "weak",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "weak0",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "weak1",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "while",
+      "category": "Procedural & Control Flow"
+    },
+    {
+      "keyword": "wildcard",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "wire",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "with",
+      "category": "Randomization & Coverage"
+    },
+    {
+      "keyword": "within",
+      "category": "Assertions & Clocking"
+    },
+    {
+      "keyword": "wor",
+      "category": "Data Types & Nets"
+    },
+    {
+      "keyword": "xnor",
+      "category": "Gates, Switches & Timing"
+    },
+    {
+      "keyword": "xor",
+      "category": "Gates, Switches & Timing"
+    }
+  ],
+  "deltas2023": [
+    {
+      "id": "triple-quoted-strings",
+      "title": "Triple-Quoted Multiline String Literals",
+      "clause": "5.9 (Syntax 5-3)",
+      "impact": "High",
+      "summary": "Introduces `\"\"\"...\"\"\"` string literals allowing raw newlines and unescaped double quotes without `\\n` or `\\\"`.",
+      "before": "string msg = \"Line 1\\n\\\"Quoted\\\" line 2\";",
+      "after": "string msg = \"\"\"Line 1\n\"Quoted\" line 2\"\"\";",
+      "wikiSlug": "clause-05",
+      "pdfHits2017": 0,
+      "pdfHits2023": 27
+    },
+    {
+      "id": "weak-reference",
+      "title": "Weak References (std::weak_reference)",
+      "clause": "8.30 & Annex G.7",
+      "impact": "High",
+      "summary": "Adds a GC-friendly parameterized class in the built-in `std` package so caches and observers don't keep dead objects alive.",
+      "before": "// Manual cleanup or memory leaks in long TB runs\nmy_obj cache[int];",
+      "after": "import std::*;\nweak_reference#(my_obj) cache[int];\ncache[id] = new(obj);\nmy_obj live = cache[id].get(); // null if GC'd",
+      "wikiSlug": "clause-08",
+      "pdfHits2017": 0,
+      "pdfHits2023": 14
+    },
+    {
+      "id": "class-method-specifiers",
+      "title": "Class & Method Specifiers (:final, :initial, :extends)",
+      "clause": "8.3 & 8.20",
+      "impact": "High",
+      "summary": "Explicit compile-time qualifiers prevent unwanted subclassing/overriding and catch accidental method signature mismatches.",
+      "before": "class Process;\n  virtual function void run(); endfunction\nendclass",
+      "after": "class :final TopPacket extends Packet;\n  virtual function :extends :final void run(); endfunction\nendclass",
+      "wikiSlug": "oop-and-classes",
+      "pdfHits2017": 0,
+      "pdfHits2023": 12
+    },
+    {
+      "id": "type-param-restrictions",
+      "title": "Typed Parameter Restrictions",
+      "clause": "6.20.3",
+      "impact": "Medium",
+      "summary": "Constrains `parameter type` declarations to `enum`, `struct`, `union`, `class`, or `interface class` at elaboration time.",
+      "before": "module dut #(parameter type T = int) ();",
+      "after": "module dut #(\n  parameter type struct T_PKT = my_pkt_t,\n  parameter type enum   T_ST  = my_state_e,\n  parameter type class  T_TXN = base_txn\n) ();",
+      "wikiSlug": "clause-06",
+      "pdfHits2017": 3,
+      "pdfHits2023": 10
+    },
+    {
+      "id": "array-map",
+      "title": "Functional Array map() Method",
+      "clause": "7.12.5",
+      "impact": "Medium",
+      "summary": "New array manipulation method returning a transformed array via `with (...)` and `.index` access.",
+      "before": "foreach (A[i]) C[i] = A[i] + B[i];",
+      "after": "C = A.map(a) with (a + B[a.index]);",
+      "wikiSlug": "clause-07",
+      "pdfHits2017": 0,
+      "pdfHits2023": 3
+    },
+    {
+      "id": "inline-random-control",
+      "title": "Inline Random Variable Control & randomize(null)",
+      "clause": "18.11",
+      "impact": "Medium",
+      "summary": "Dedicated clause clarifying inline `randomize(var_list)` selection and `randomize(null)` checker mode that validates constraints without mutating state.",
+      "before": "// Had to toggle rand_mode(0) across fields manually",
+      "after": "if (!txn.randomize(null)) $error(\"State violates constraints!\");",
+      "wikiSlug": "clause-18",
+      "pdfHits2017": 0,
+      "pdfHits2023": 1
+    },
+    {
+      "id": "vpi-2023-models",
+      "title": "Updated VPI Models & Clarifications",
+      "clause": "37.23, 37.24, 37.50",
+      "impact": "Low",
+      "summary": "Refines VPI object diagrams for nettype declarations, generic interconnects, and concurrent assertions \u2014 with zero new reserved keywords in Annex B.",
+      "before": "// Partial/ambiguous VPI coverage in 1800-2017",
+      "after": "// Explicit VPI diagrams for nettype, interconnect & SVA",
+      "wikiSlug": "clause-37",
+      "pdfHits2017": 0,
+      "pdfHits2023": 3
+    }
+  ]
+}

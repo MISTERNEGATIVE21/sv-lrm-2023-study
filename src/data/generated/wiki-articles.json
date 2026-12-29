@@ -1,0 +1,2071 @@
+{
+  "annex-a": {
+    "slug": "annex-a",
+    "filePath": "annexes/annex-a.md",
+    "title": "Annex A \u2014 Formal syntax",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "Annex A",
+    "pages": "1172-1218",
+    "links": [
+      "annex-a",
+      "annex-b",
+      "clause-01",
+      "clause-05"
+    ],
+    "content": "# Annex A: Formal syntax\n\n> **Part:** Annexes \u00b7 **Pages:** 1172\u20131218 (47 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nComplete normative Backus-Naur Form (BNF) grammar for IEEE Std 1800-2023.\n\n## LRM Opening Snapshot\n\nThe formal syntax of SystemVerilog is described using Backus-Naur Form (BNF). The syntax of SystemVerilog source is derived from the starting symbol source_text. The syntax of a library map file is derived from the starting symbol library_text. The conventions used are as follows: \u2014 Keywords and punctuation are in bold-red text. \u2014 Syntactic categories are named in nonbold text. \u2014 A vertical bar ( | ) separates alternatives. \u2014 Square brackets ( [ ] ) enclose optional items. \u2014 Braces ( { } ) enclose items that can be repeated zero or more times. \u2014 Superscript numbers inserted in BNF productions refer to the corresponding list element in A.10 that specifies a clarification or limitation on the application of the BNF production.\n\n## Related Study Nodes\n\n[[clause-01]] \u00b7 [[clause-05]] \u00b7 [[annex-b]]\n\n## Subsections & Page Map (10 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `A.1` | Source text | p. 1172 |\n| `A.2` | Declarations | p. 1181 |\n| `A.3` | Primitive instances | p. 1193 |\n| `A.4` | Instantiations | p. 1194 |\n| `A.5` | UDP declaration and instantiation | p. 1196 |\n| `A.6` | Behavioral statements | p. 1197 |\n| `A.7` | Specify section | p. 1204 |\n| `A.8` | Expressions | p. 1208 |\n| `A.9` | General | p. 1213 |\n| `A.10` | BNF clarifications | p. 1216 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-a",
+      "annex-b",
+      "annex-c",
+      "annex-d",
+      "annex-e",
+      "annex-f",
+      "annex-g",
+      "annex-h",
+      "annex-i",
+      "annex-j",
+      "annex-k",
+      "annex-l",
+      "annex-m",
+      "annex-n",
+      "annex-o",
+      "annex-p",
+      "annex-q",
+      "clause-01",
+      "clause-02",
+      "clause-03",
+      "clause-04",
+      "clause-05",
+      "clause-06",
+      "clause-07",
+      "clause-08",
+      "clause-09",
+      "clause-10",
+      "clause-11",
+      "clause-12",
+      "clause-13",
+      "clause-14",
+      "clause-15",
+      "clause-16",
+      "clause-17",
+      "clause-18",
+      "clause-19",
+      "clause-20",
+      "clause-21",
+      "clause-22",
+      "clause-23",
+      "clause-24",
+      "clause-25",
+      "clause-26",
+      "clause-27",
+      "clause-28",
+      "clause-29",
+      "clause-30",
+      "clause-31",
+      "clause-32",
+      "clause-33",
+      "clause-34",
+      "clause-35",
+      "clause-36",
+      "clause-37",
+      "clause-38",
+      "clause-39",
+      "clause-40",
+      "clause-41"
+    ]
+  },
+  "annex-b": {
+    "slug": "annex-b",
+    "filePath": "annexes/annex-b.md",
+    "title": "Annex B \u2014 Keywords",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Essential",
+    "clause": "Annex B",
+    "pages": "1219-1220",
+    "links": [
+      "annex-a",
+      "clause-05"
+    ],
+    "content": "# Annex B: Keywords\n\n> **Part:** Annexes \u00b7 **Pages:** 1219\u20131220 (2 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nExact normative table of all 248 reserved SystemVerilog keywords.\n\n## LRM Opening Snapshot\n\nSystemVerilog reserves the keywords listed in Table B.1. accept_on default forkjoin alias defparam function always design generate always_comb disable genvar always_ff dist global always_latch do highz0 and edge highz1 assert else if assign end iff assume endcase ifnone automatic endchecker ignore_bins before endclass illegal_bins begin endclocking implements bind endconfig implies bins endfunction import binsof endgenerate incdir bit endgroup include break endinterface initial buf endmodule inout bufif0 endpackage input bufif1 endprimitive inside byte endprogram instance case endproperty int casex endspecify integer casez endsequence interconnect cell endtable interface chandle endtask intersect checker enum join class event join_any clock...\n\n## Related Study Nodes\n\n[[clause-05]] \u00b7 [[annex-a]]\n\n## Subsections & Page Map (0 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `Annex B` | Keywords | p. 1219 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-a",
+      "clause-01",
+      "clause-05",
+      "whats-new-2023"
+    ]
+  },
+  "annex-c": {
+    "slug": "annex-c",
+    "filePath": "annexes/annex-c.md",
+    "title": "Annex C \u2014 Deprecation",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Core",
+    "clause": "Annex C",
+    "pages": "1221-1224",
+    "links": [
+      "annex-a",
+      "clause-01",
+      "whats-new-2023"
+    ],
+    "content": "# Annex C: Deprecation\n\n> **Part:** Annexes \u00b7 **Pages:** 1221\u20131224 (4 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nDeprecated constructs (e.g., `defparam`, legacy SV3.1a DPI access) and migration advice.\n\n## LRM Opening Snapshot\n\nThis annex identifies constructs that either \u2014 have been deprecated from SystemVerilog and no longer appear in this standard, or \u2014 are under consideration for deprecation and might be removed from future versions of this standard. C.2 Constructs that have been deprecated C.2.1 PLI TF and ACC routine libraries IEEE Std 1364-2005 deprecated the Programming Language Interface (PLI) libraries containing the task/ function (TF) and access (ACC) routines that were contained in previous versions of that standard. These routines were described in Clause 21 through Clause 25, Annex E, and Annex F of IEEE Std 1364-2001. The text of these deprecated clauses and annexes do not appear in this version of the standard.\n\n## Related Study Nodes\n\n[[clause-01]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (4 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `C.1` | General | p. 1221 |\n| `C.2` | Constructs that have been deprecated | p. 1221 |\n| `C.3` | Accellera SystemVerilog 3.1a-compatible access to packed data | p. 1222 |\n| `C.4` | Constructs identified for deprecation | p. 1222 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "rtl-best-practices",
+      "whats-new-2023"
+    ]
+  },
+  "annex-d": {
+    "slug": "annex-d",
+    "filePath": "annexes/annex-d.md",
+    "title": "Annex D \u2014 Optional system tasks and system functions",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Reference",
+    "clause": "Annex D",
+    "pages": "1225-1231",
+    "links": [
+      "annex-a",
+      "clause-20"
+    ],
+    "content": "# Annex D: Optional system tasks and system functions\n\n> **Part:** Annexes \u00b7 **Pages:** 1225\u20131231 (7 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nOptional legacy system tasks and functions.\n\n## LRM Opening Snapshot\n\nOptional system tasks and system functions The system tasks and system functions described in this annex are for informative purposes only and are not part of this standard. This annex describes system tasks and system functions, which are companions to the system tasks and system functions described in Clause 20 and Clause 21. The system tasks and system functions described in this annex may not be available in all implementations of SystemVerilog. The following system tasks and system functions are described in this annex: $countdrivers [D.2] $reset_count [D.8] $getpattern [D.3] $reset_value [D.8] $incsave [D.9] $restart [D.9] $input [D.4] $save [D.9] $key [D.5] $scale [D.10] $list [D.6] $scope [D.11] $log [D.7] $showscopes [D.\n\n## Related Study Nodes\n\n[[clause-20]]\n\n## Subsections & Page Map (14 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `D.1` | General | p. 1225 |\n| `D.2` | $countdrivers | p. 1225 |\n| `D.3` | $getpattern | p. 1226 |\n| `D.4` | $input | p. 1227 |\n| `D.5` | $key and $nokey | p. 1227 |\n| `D.6` | $list | p. 1227 |\n| `D.7` | $log and $nolog | p. 1227 |\n| `D.8` | $reset, $reset_count, and $reset_value | p. 1228 |\n| `D.9` | $save, $restart, and $incsave | p. 1229 |\n| `D.10` | $scale | p. 1230 |\n| `D.11` | $scope | p. 1230 |\n| `D.12` | $showscopes | p. 1230 |\n| `D.13` | $showvars | p. 1230 |\n| `D.14` | $sreadmemb and $sreadmemh | p. 1230 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-20"
+    ]
+  },
+  "annex-e": {
+    "slug": "annex-e",
+    "filePath": "annexes/annex-e.md",
+    "title": "Annex E \u2014 Optional compiler directives",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Reference",
+    "clause": "Annex E",
+    "pages": "1232-1233",
+    "links": [
+      "annex-a",
+      "clause-22"
+    ],
+    "content": "# Annex E: Optional compiler directives\n\n> **Part:** Annexes \u00b7 **Pages:** 1232\u20131233 (2 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nOptional legacy compiler directives.\n\n## LRM Opening Snapshot\n\nOptional compiler directives The compiler directives described in this annex are for informative purposes only and are not part of this standard. This annex describes additional compiler directives as companions to the compiler directives described in Clause 22. The compiler directives described in this annex may not be available in all implementations of SystemVerilog. The following compiler directives are described in this annex: `default_decay_time [E.2] `delay_mode_path [E.5] `default_trireg_strength [E.3] `delay_mode_unit [E.6] `delay_mode_distributed [E.4] `delay_mode_zero [E.7] The `default_decay_time compiler directive specifies the decay time for the trireg nets that do not have any decay time specified in the declaration.\n\n## Related Study Nodes\n\n[[clause-22]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `E.1` | General | p. 1232 |\n| `E.2` | `default_decay_time | p. 1232 |\n| `E.3` | `default_trireg_strength | p. 1232 |\n| `E.4` | `delay_mode_distributed | p. 1233 |\n| `E.5` | `delay_mode_path | p. 1233 |\n| `E.6` | `delay_mode_unit | p. 1233 |\n| `E.7` | `delay_mode_zero | p. 1233 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": []
+  },
+  "annex-f": {
+    "slug": "annex-f",
+    "filePath": "annexes/annex-f.md",
+    "title": "Annex F \u2014 Formal semantics of concurrent assertions",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "advanced",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Advanced",
+    "clause": "Annex F",
+    "pages": "1234-1256",
+    "links": [
+      "annex-a",
+      "assertions-sva",
+      "clause-16"
+    ],
+    "content": "# Annex F: Formal semantics of concurrent assertions\n\n> **Part:** Annexes \u00b7 **Pages:** 1234\u20131256 (23 pages) \u00b7 **Priority:** Advanced\n\n## Study Summary\n\nMathematical formal semantics of concurrent assertions and rewriting algorithms.\n\n## LRM Opening Snapshot\n\nFormal semantics of concurrent assertions This annex presents a formal semantics for SystemVerilog concurrent assertions. Immediate assertions and coverage statements are not discussed here. Throughout this annex, \u201cassertion\u201d is used to mean \u201cconcurrent assertion\u201d and \u201ciff\u201d is used to mean \u201cif and only if.\u201d The semantics is defined by a relation that determines when a finite or infinite word (i.e., trace) satisfies an assertion. Intuitively, such a word represents a sequence of valuations of SystemVerilog variables sampled at the finest relevant granularity of time (e.g., at the granularity of simulator cycles). The process by which such words are produced is closely related to the SystemVerilog scheduling semantics and is not defined here.\n\n## Related Study Nodes\n\n[[clause-16]] \u00b7 [[assertions-sva]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `F.1` | General | p. 1234 |\n| `F.2` | Overview | p. 1234 |\n| `F.3` | Abstract syntax | p. 1235 |\n| `F.4` | Rewriting algorithms | p. 1241 |\n| `F.5` | Semantics | p. 1245 |\n| `F.6` | Extended expressions | p. 1255 |\n| `F.7` | Recursive properties | p. 1255 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "assertions-sva",
+      "clause-16"
+    ]
+  },
+  "annex-g": {
+    "slug": "annex-g",
+    "filePath": "annexes/annex-g.md",
+    "title": "Annex G \u2014 Std package",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Essential",
+    "clause": "Annex G",
+    "pages": "1257-1258",
+    "links": [
+      "annex-a",
+      "clause-08",
+      "clause-09",
+      "clause-15",
+      "clause-18",
+      "clause-26",
+      "whats-new-2023"
+    ],
+    "content": "# Annex G: Std package\n\n> **Part:** Annexes \u00b7 **Pages:** 1257\u20131258 (2 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nBuilt-in `std` package prototypes: `semaphore`, `mailbox`, `randomize`, `process` (`:final`), and 2023 `weak_reference`.\n\n## LRM Opening Snapshot\n\nThis annex describes the contents of the built-in standard package, including the following: \u2014 The semaphore class \u2014 The randomize function \u2014 The weak reference class The standard package contains system types (see 26.7). The following types are provided by the std built-in package. The descriptions of the semantics of these types are defined in the indicated subclauses. The semaphore class is described in 15.3, and its prototype is as follows: function new(int keyCount = 0); function void put(int keyCount = 1); task get(int keyCount = 1); function int try_get(int keyCount = 1); The mailbox class is described in 15.\n\n## Related Study Nodes\n\n[[clause-08]] \u00b7 [[clause-09]] \u00b7 [[clause-15]] \u00b7 [[clause-18]] \u00b7 [[clause-26]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `G.1` | General | p. 1257 |\n| `G.2` | Overview | p. 1257 |\n| `G.3` | Semaphore | p. 1257 |\n| `G.4` | Mailbox | p. 1257 |\n| `G.5` | Randomize | p. 1258 |\n| `G.6` | Process | p. 1258 |\n| `G.7` | Weak reference | p. 1258 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-08",
+      "clause-15",
+      "clause-18",
+      "clause-26",
+      "ipc-and-dpi",
+      "oop-and-classes",
+      "whats-new-2023"
+    ]
+  },
+  "annex-h": {
+    "slug": "annex-h",
+    "filePath": "annexes/annex-h.md",
+    "title": "Annex H \u2014 DPI C layer",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Core",
+    "clause": "Annex H",
+    "pages": "1259-1291",
+    "links": [
+      "annex-a",
+      "annex-i",
+      "clause-35",
+      "ipc-and-dpi"
+    ],
+    "content": "# Annex H: DPI C layer\n\n> **Part:** Annexes \u00b7 **Pages:** 1259\u20131291 (33 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nNormative DPI C-layer specification, open arrays, logic vectors, and portability rules.\n\n## LRM Opening Snapshot\n\nThis annex describes the foreign language side of the direct programming interface (DPI). The SystemVerilog DPI allows direct inter-language function calls between SystemVerilog and any foreign programming language with a C function call protocol and linking model, as follows: \u2014 Functions implemented in C and given import declarations in SystemVerilog can be called from SystemVerilog; such functions are referred to as imported functions. \u2014 Functions implemented in SystemVerilog and specified in export declarations can be called from C; such functions are referred to as exported functions. \u2014 Tasks implemented in SystemVerilog and specified in export declarations can be called from C; such functions are referred to as exported tasks.\n\n## Related Study Nodes\n\n[[clause-35]] \u00b7 [[annex-i]] \u00b7 [[ipc-and-dpi]]\n\n## Subsections & Page Map (14 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `H.1` | General | p. 1259 |\n| `H.2` | Overview | p. 1259 |\n| `H.3` | Naming conventions | p. 1260 |\n| `H.4` | Portability | p. 1260 |\n| `H.5` | svdpi.h include file | p. 1260 |\n| `H.6` | Semantic constraints | p. 1261 |\n| `H.7` | Data types | p. 1263 |\n| `H.8` | Argument passing modes | p. 1267 |\n| `H.9` | Context tasks and functions | p. 1270 |\n| `H.10` | Include files | p. 1274 |\n| `H.11` | Arrays | p. 1277 |\n| `H.12` | Open arrays | p. 1280 |\n| `H.13` | Time and timescale | p. 1286 |\n| `H.14` | SV3.1a-compatible access to packed data (deprecated functionality) | p. 1286 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-i",
+      "clause-35",
+      "ipc-and-dpi"
+    ]
+  },
+  "annex-i": {
+    "slug": "annex-i",
+    "filePath": "annexes/annex-i.md",
+    "title": "Annex I \u2014 svdpi.h",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "Annex I",
+    "pages": "1292-1301",
+    "links": [
+      "annex-a",
+      "annex-h",
+      "clause-35"
+    ],
+    "content": "# Annex I: svdpi.h\n\n> **Part:** Annexes \u00b7 **Pages:** 1292\u20131301 (10 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nFull `svdpi.h` C header file definition.\n\n## LRM Opening Snapshot\n\nThis annex lists the contents of the svdpi.h include file. This is a normative include file that shall be provided by all SystemVerilog simulators. However, there is deprecated functionality at the bottom of the file that need not be provided. This functionality is clearly delimited by comments in the file. Implementations shall define the types uint8_t and uint32_t, but the exact method of doing so is not prescribed by this standard. The section in the include file shown below is a suggested way of defining uint8_t and uint32_t for a wide variety of SystemVerilog platforms. * SystemVerilog Direct Programming Interface (DPI).\n\n## Related Study Nodes\n\n[[clause-35]] \u00b7 [[annex-h]]\n\n## Subsections & Page Map (3 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `I.1` | General | p. 1292 |\n| `I.2` | Overview | p. 1292 |\n| `I.3` | Source code | p. 1292 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-h",
+      "clause-35"
+    ]
+  },
+  "annex-j": {
+    "slug": "annex-j",
+    "filePath": "annexes/annex-j.md",
+    "title": "Annex J \u2014 Inclusion of foreign language code",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Reference",
+    "clause": "Annex J",
+    "pages": "1302-1305",
+    "links": [
+      "annex-a",
+      "clause-35"
+    ],
+    "content": "# Annex J: Inclusion of foreign language code\n\n> **Part:** Annexes \u00b7 **Pages:** 1302\u20131305 (4 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nConventions for linking/loading foreign object code.\n\n## LRM Opening Snapshot\n\nInclusion of foreign language code This annex describes common guidelines for the inclusion of foreign language code into a SystemVerilog application. The intention of these guidelines is to enable the redistribution of C binaries in shared object form. Foreign language code is functionality that is included into SystemVerilog using the DPI. As a result, all statements of this annex apply only to code included using this interface; code included by using other interfaces (e.g., VPI) is outside the scope of this standard. Due to the nature of the DPI, most foreign language code is usually created from C or C++ source code, although nothing precludes the creation of appropriate object code from other languages.\n\n## Related Study Nodes\n\n[[clause-35]]\n\n## Subsections & Page Map (4 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `J.1` | General | p. 1302 |\n| `J.2` | Overview | p. 1302 |\n| `J.3` | Location independence | p. 1303 |\n| `J.4` | Object code inclusion | p. 1303 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-35"
+    ]
+  },
+  "annex-k": {
+    "slug": "annex-k",
+    "filePath": "annexes/annex-k.md",
+    "title": "Annex K \u2014 vpi_user.h",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "Annex K",
+    "pages": "1306-1322",
+    "links": [
+      "annex-a",
+      "clause-36",
+      "clause-38"
+    ],
+    "content": "# Annex K: vpi_user.h\n\n> **Part:** Annexes \u00b7 **Pages:** 1306\u20131322 (17 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nFull `vpi_user.h` C header file definition.\n\n## LRM Opening Snapshot\n\nThis annex shows the contents of the vpi_user.h include file. This is a normative include file that shall be provided by all SystemVerilog simulators. /******************************************************************************* * IEEE Std 1800 Programming Language Interface (PLI) * This file contains the constant definitions, structure definitions, and * routine declarations used by the SystemVerilog Verification Procedural * Interface (VPI) access routines. ******************************************************************************/ /******************************************************************************* * NOTE: the constant values 1 through 299 are reserved for use in this * vpi_user.h file.\n\n## Related Study Nodes\n\n[[clause-36]] \u00b7 [[clause-38]]\n\n## Subsections & Page Map (2 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `K.1` | General | p. 1306 |\n| `K.2` | Source code | p. 1306 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-36",
+      "clause-38"
+    ]
+  },
+  "annex-l": {
+    "slug": "annex-l",
+    "filePath": "annexes/annex-l.md",
+    "title": "Annex L \u2014 vpi_compatibility.h",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Reference",
+    "clause": "Annex L",
+    "pages": "1323-1325",
+    "links": [
+      "annex-a",
+      "clause-36"
+    ],
+    "content": "# Annex L: vpi_compatibility.h\n\n> **Part:** Annexes \u00b7 **Pages:** 1323\u20131325 (3 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nFull `vpi_compatibility.h` compatibility header.\n\n## LRM Opening Snapshot\n\nThis include file contains special macro definitions required to support VPI compatibility mode functionality (see 36.12, especially 36.12.2.1). It is automatically included by vpi_user.h (see Annex K), and therefore should not be included directly from user application code. /******************************************************************************* * NOTE: THIS FILE IS INCLUDED BY vpi_user.h. DO NOT INCLUDE THIS FILE FROM * USER APPLICATION CODE. * This file contains the macro definitions used by the SystemVerilog PLI * to implement backwards compatibility mode functionality. ******************************************************************************/ #ifdef VPI_COMPATIBILITY_H #error \"The vpi_compatibility.\n\n## Related Study Nodes\n\n[[clause-36]]\n\n## Subsections & Page Map (2 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `L.1` | General | p. 1323 |\n| `L.2` | Source code | p. 1323 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": []
+  },
+  "annex-m": {
+    "slug": "annex-m",
+    "filePath": "annexes/annex-m.md",
+    "title": "Annex M \u2014 sv_vpi_user.h",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "Annex M",
+    "pages": "1326-1336",
+    "links": [
+      "annex-a",
+      "clause-37",
+      "clause-38"
+    ],
+    "content": "# Annex M: sv_vpi_user.h\n\n> **Part:** Annexes \u00b7 **Pages:** 1326\u20131336 (11 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nFull `sv_vpi_user.h` SystemVerilog VPI extensions header.\n\n## LRM Opening Snapshot\n\nThis annex shows the contents of the sv_vpi_user.h include file. This is a normative include file that shall be provided by all SystemVerilog simulators. /*************************************************************************** * SystemVerilog VPI extensions. * This file contains the constant definitions, structure definitions, and * routine declarations used by the SystemVerilog Verification Procedural * Interface (VPI) access routines. **************************************************************************/ /*************************************************************************** * The constant values 600 through 999 are reserved for use in this file.\n\n## Related Study Nodes\n\n[[clause-37]] \u00b7 [[clause-38]]\n\n## Subsections & Page Map (2 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `M.1` | General | p. 1326 |\n| `M.2` | Source code | p. 1326 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-36",
+      "clause-37",
+      "clause-38"
+    ]
+  },
+  "annex-n": {
+    "slug": "annex-n",
+    "filePath": "annexes/annex-n.md",
+    "title": "Annex N \u2014 Algorithm for probabilistic distribution functions",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "Annex N",
+    "pages": "1337-1344",
+    "links": [
+      "annex-a",
+      "clause-18",
+      "clause-20"
+    ],
+    "content": "# Annex N: Algorithm for probabilistic distribution functions\n\n> **Part:** Annexes \u00b7 **Pages:** 1337\u20131344 (8 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nAlgorithms for probabilistic distribution functions (`$dist_*`).\n\n## LRM Opening Snapshot\n\nAlgorithm for probabilistic distribution functions This annex lists the C source code for the SystemVerilog probabilistic distribution system functions. for the syntactical definition of these system functions. SystemVerilog function C function $dist_uniform rtl_dist_uniform $dist_normal rtl_dist_normal $dist_exponential rtl_dist_exponential $dist_poisson rtl_dist_poisson $dist_chi_square rtl_dist_chi_square $dist_t rtl_dist_t $dist_erlang rtl_dist_erlang $random rtl_dist_uniform (seed, LONG_MIN, LONG_MAX) The algorithm for these functions is defined by the C code in N.2. * Algorithm for probabilistic distribution functions.\n\n## Related Study Nodes\n\n[[clause-18]] \u00b7 [[clause-20]]\n\n## Subsections & Page Map (2 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `N.1` | General | p. 1337 |\n| `N.2` | Source code | p. 1337 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": []
+  },
+  "annex-o": {
+    "slug": "annex-o",
+    "filePath": "annexes/annex-o.md",
+    "title": "Annex O \u2014 Encryption/decryption flow",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "Annex O",
+    "pages": "1345-1348",
+    "links": [
+      "annex-a",
+      "clause-34"
+    ],
+    "content": "# Annex O: Encryption/decryption flow\n\n> **Part:** Annexes \u00b7 **Pages:** 1345\u20131348 (4 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nInformative IP encryption/decryption envelope flow.\n\n## LRM Opening Snapshot\n\nEncryption/decryption flow This annex describes a number of scenarios that can be used for IP protection. It also shows how the relevant pragmas are used to achieve the desired effect of securely protecting, distributing, and decrypting the model. The data to be protected from inappropriate access or from unauthorized modification is placed within a protect begin-end block. Information in the begin-end block, once encrypted, is also protected. O.3 Tool vendor secret key encryption system In the secret key encryption system, the key is tool vendor proprietary and is embedded within the tool itself. The same key is used for both encryption and decryption.\n\n## Related Study Nodes\n\n[[clause-34]]\n\n## Subsections & Page Map (5 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `O.1` | General | p. 1345 |\n| `O.2` | Overview | p. 1345 |\n| `O.3` | Tool vendor secret key encryption system | p. 1345 |\n| `O.4` | IP author secret key encryption system | p. 1346 |\n| `O.5` | Digital envelopes | p. 1347 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-34"
+    ]
+  },
+  "annex-p": {
+    "slug": "annex-p",
+    "filePath": "annexes/annex-p.md",
+    "title": "Annex P \u2014 Glossary",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Core",
+    "clause": "Annex P",
+    "pages": "1349-1351",
+    "links": [
+      "annex-a",
+      "clause-01",
+      "data-types-guide"
+    ],
+    "content": "# Annex P: Glossary\n\n> **Part:** Annexes \u00b7 **Pages:** 1349\u20131351 (3 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nGlossary of normative SystemVerilog terminology.\n\n## LRM Opening Snapshot\n\nFor the purposes of this document, the following terms and definitions apply. The IEEE Standards Dictionary Online should be consulted for terms not defined in this clause. 21 aggregate: A set or collection of singular values, e.g., an aggregate expression, data object, or data type. An aggregate data type is any unpacked structure, unpacked union, or unpacked array data type. Aggregates may be copied or compared as a whole, but not typically used in an expression as a whole. assertion: An assertion statement. assertion statement: A statement that specifies the verification function to be performed on an underlying property.\n\n## Related Study Nodes\n\n[[clause-01]] \u00b7 [[data-types-guide]]\n\n## Subsections & Page Map (0 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `Annex P` | Glossary | p. 1349 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": []
+  },
+  "annex-q": {
+    "slug": "annex-q",
+    "filePath": "annexes/annex-q.md",
+    "title": "Annex Q \u2014 Bibliography",
+    "category": "Normative & Informative Annexes",
+    "tags": [
+      "annex",
+      "annexes",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Reference",
+    "clause": "Annex Q",
+    "pages": "1352-1354",
+    "links": [
+      "annex-a",
+      "clause-02"
+    ],
+    "content": "# Annex Q: Bibliography\n\n> **Part:** Annexes \u00b7 **Pages:** 1352\u20131354 (3 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nInformative bibliography and related standards.\n\n## LRM Opening Snapshot\n\nBibliographical references are resources that provide additional or helpful material but do not need to be understood or used to implement this standard. Reference to these resources is made for informational use only. [B1] IEEE Std 1497\u2122-2001, IEEE Standard for Standard Delay Format (SDF) for the Electronic Design [B2] IEEE Std 1735\u2122-2014, IEEE Recommended Practice for Encryption and Management of Electronic Design Intellectual Property (IP). [B3] ISO/IEC 9899:1999, Programming Languages\u2014C.24 [B4] SystemVerilog 3.1a Language Reference Manual, Accellera\u2019s Extensions to Verilog\u00ae, 2004.25 IEEE publications are available from The Institute of Electrical and Electronics Engineers (http://standards.ieee.org/).\n\n## Related Study Nodes\n\n[[clause-02]]\n\n## Subsections & Page Map (0 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `Annex Q` | Bibliography | p. 1352 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-02"
+    ]
+  },
+  "assertions-sva": {
+    "slug": "assertions-sva",
+    "filePath": "assertions-sva.md",
+    "title": "SystemVerilog Assertions (SVA) & Checkers",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "sva",
+      "assertions",
+      "sequences",
+      "properties",
+      "formal",
+      "essential"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "annex-f",
+      "clause-04",
+      "clause-16",
+      "clause-17",
+      "clause-23",
+      "scheduling-regions"
+    ],
+    "content": "# SystemVerilog Assertions (SVA) & Checkers\n\nSynthesizes [[clause-16]], [[clause-17]], and [[annex-f]].\n\n## Immediate vs Deferred vs Concurrent Assertions\n\n- **Immediate (`assert (expr)`)**: Procedural, evaluated instantaneously in the Active region like an `if`.\n- **Deferred Immediate (`assert #0` / `assert final`)**: Eliminates combinational glitch false failures by deferring reporting to Observed/Postponed.\n- **Concurrent (`assert property (...)`)**: Clock-sampled in the **Preponed** region ([[scheduling-regions]]) and evaluated in **Observed** across multiple cycles.\n\n## High-Value SVA Operators\n\n```systemverilog\n// Overlapping (|->): rhs starts same cycle lhs finishes\nproperty p_req_gnt;\n  @(posedge clk) disable iff (!rst_n)\n  req |-> ##[1:3] gnt;\nendproperty\n\n// Non-overlapping (|=>): rhs starts next cycle\n// Repetition: a[*3] consecutive, a[->2] goto, a[=2] non-consecutive\n// Stability: $rose(sig), $fell(sig), $stable(sig), $past(sig, 1)\nassert property (p_req_gnt) else $error(\"Missing gnt after req\");\n```\n\n## Binding Checkers Without Touching RTL\n\nUse `bind` ([[clause-23]]) to attach assertion modules or `checker` blocks ([[clause-17]]) to any RTL instance cleanly for both simulation and formal verification.\n\n## Cross-Links\n\n[[clause-16]] \u00b7 [[clause-17]] \u00b7 [[clause-04]] \u00b7 [[clause-23]] \u00b7 [[annex-f]] \u00b7 [[scheduling-regions]]",
+    "backlinks": [
+      "annex-f",
+      "clause-16",
+      "clause-17",
+      "scheduling-regions"
+    ]
+  },
+  "clause-01": {
+    "slug": "clause-01",
+    "filePath": "clauses/clause-01.md",
+    "title": "Clause 1 \u2014 Overview",
+    "category": "Foundations & Scheduling",
+    "tags": [
+      "clause",
+      "foundations",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Core",
+    "clause": "1",
+    "pages": "41-47",
+    "links": [
+      "annex-a",
+      "annex-b",
+      "clause-02",
+      "clause-03",
+      "whats-new-2023"
+    ],
+    "content": "# Clause 1: Overview\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 41\u201347 (7 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nEstablishes scope, purpose, BNF notation, color conventions, and deprecated clause pointers for IEEE Std 1800-2023.\n\n## LRM Opening Snapshot\n\nIEEE Standard for SystemVerilog\u2014 Specification, and Verification This standard provides the definition of the language syntax and semantics for the IEEE Std 1800\u2122 SystemVerilog language, which is a unified hardware design, specification, and verification language. The standard includes support for behavioral, register transfer level (RTL), and gate-level hardware descriptions; testbench, coverage, assertion, object-oriented, and constrained random constructs; and also provides application programming interfaces (APIs) to foreign programming languages. This standard develops the IEEE Std 1800 SystemVerilog language in order to meet the increasing usage of the language in specification, design, and verification of hardware.\n\n## Related Study Nodes\n\n[[clause-02]] \u00b7 [[clause-03]] \u00b7 [[annex-a]] \u00b7 [[annex-b]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (11 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `1.1` | Scope | p. 41 |\n| `1.2` | Purpose | p. 41 |\n| `1.3` | Content summary | p. 41 |\n| `1.4` | Special terms | p. 42 |\n| `1.5` | Conventions used in this standard | p. 42 |\n| `1.6` | Syntactic description | p. 43 |\n| `1.7` | Use of color in this standard | p. 43 |\n| `1.8` | Contents of this standard | p. 43 |\n| `1.9` | Deprecated clauses | p. 47 |\n| `1.10` | Examples | p. 47 |\n| `1.11` | Prerequisites | p. 47 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-a",
+      "annex-c",
+      "annex-p",
+      "clause-02"
+    ]
+  },
+  "clause-02": {
+    "slug": "clause-02",
+    "filePath": "clauses/clause-02.md",
+    "title": "Clause 2 \u2014 Normative references",
+    "category": "Foundations & Scheduling",
+    "tags": [
+      "clause",
+      "foundations",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Reference",
+    "clause": "2",
+    "pages": "48-49",
+    "links": [
+      "annex-a",
+      "annex-q",
+      "clause-01"
+    ],
+    "content": "# Clause 2: Normative references\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 48\u201349 (2 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nLists normative IEEE and international standards required to interpret SystemVerilog-2023.\n\n## LRM Opening Snapshot\n\nThe following referenced documents are indispensable for the application of this standard (i.e., they must be understood and used, so each referenced document is cited in the text and its relationship to this document is explained). For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments or corrigenda) applies. Anderson, R., Biham, E., and Knudsen, L. \u201cSerpent: A Proposal for the Advanced Encryption Standard,\u201d NIST AES Proposal, 1998.12 ANSI X9.52-1998, American National Standard for Financial Services\u2014Triple Data Encryption Algorithm ElGamal, T.\n\n## Related Study Nodes\n\n[[clause-01]] \u00b7 [[annex-q]]\n\n## Subsections & Page Map (0 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `2` | Normative references | p. 48 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-q",
+      "clause-01"
+    ]
+  },
+  "clause-03": {
+    "slug": "clause-03",
+    "filePath": "clauses/clause-03.md",
+    "title": "Clause 3 \u2014 Design and verification building blocks",
+    "category": "Foundations & Scheduling",
+    "tags": [
+      "clause",
+      "foundations",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "3",
+    "pages": "50-61",
+    "links": [
+      "annex-a",
+      "clause-04",
+      "clause-23",
+      "clause-24",
+      "clause-25",
+      "clause-26",
+      "rtl-best-practices"
+    ],
+    "content": "# Clause 3: Design and verification building blocks\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 50\u201361 (12 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nIntroduces modules, programs, interfaces, checkers, packages, compilation units, namespaces, and timeunits/precision.\n\n## LRM Opening Snapshot\n\n3. Design and verification building blocks This clause describes the following: \u2014 The purpose of modules, programs, interfaces, checkers, and primitives \u2014 An overview of subroutines \u2014 An overview of packages \u2014 An overview of configurations \u2014 An overview of design hierarchy \u2014 Definition of compilation and elaboration \u2014 Declaration name spaces \u2014 Simulation time, time units, and time precision This clause defines several important SystemVerilog terms and concepts that are used throughout this document. The clause also provides an overview of the purpose and usage of the modeling blocks used to represent a hardware design and its verification environment.\n\n## Related Study Nodes\n\n[[clause-04]] \u00b7 [[clause-23]] \u00b7 [[clause-24]] \u00b7 [[clause-25]] \u00b7 [[clause-26]] \u00b7 [[rtl-best-practices]]\n\n## Subsections & Page Map (14 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `3.1` | General | p. 50 |\n| `3.2` | Design elements | p. 50 |\n| `3.3` | Modules | p. 50 |\n| `3.4` | Programs | p. 51 |\n| `3.5` | Interfaces | p. 52 |\n| `3.6` | Checkers | p. 53 |\n| `3.7` | Primitives | p. 53 |\n| `3.8` | Subroutines | p. 53 |\n| `3.9` | Packages | p. 53 |\n| `3.10` | Configurations | p. 54 |\n| `3.11` | Overview of hierarchy | p. 54 |\n| `3.12` | Compilation and elaboration | p. 55 |\n| `3.13` | Name spaces | p. 57 |\n| `3.14` | Simulation time units and precision | p. 58 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-01",
+      "clause-04",
+      "clause-17",
+      "clause-22",
+      "clause-23",
+      "clause-26",
+      "clause-33",
+      "rtl-best-practices"
+    ]
+  },
+  "clause-04": {
+    "slug": "clause-04",
+    "filePath": "clauses/clause-04.md",
+    "title": "Clause 4 \u2014 Scheduling semantics",
+    "category": "Foundations & Scheduling",
+    "tags": [
+      "clause",
+      "foundations",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "4",
+    "pages": "62-72",
+    "links": [
+      "annex-a",
+      "clause-03",
+      "clause-09",
+      "clause-10",
+      "clause-14",
+      "clause-16",
+      "clause-24",
+      "scheduling-regions"
+    ],
+    "content": "# Clause 4: Scheduling semantics\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 62\u201372 (11 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nDefines the stratified event queue across Active, Inactive, NBA, Observed, Reactive, Re-Inactive, Re-NBA, and Postponed regions.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Event-based simulation scheduling semantics \u2014 SystemVerilog\u2019s stratified event scheduling algorithm \u2014 Determinism and nondeterminism of event ordering \u2014 Possible sources of race conditions \u2014 PLI callback control points 4.2 Execution of a hardware model and its verification environment The balance of the clauses of this standard describe the behavior of each of the elements of the language. This clause gives an overview of the interactions between these elements, especially with respect to the scheduling and execution of events. The elements that make up the SystemVerilog language can be used to describe the behavior, at varying levels of abstraction, of electronic hardware.\n\n## Related Study Nodes\n\n[[clause-03]] \u00b7 [[clause-09]] \u00b7 [[clause-10]] \u00b7 [[clause-14]] \u00b7 [[clause-16]] \u00b7 [[clause-24]] \u00b7 [[scheduling-regions]]\n\n## Subsections & Page Map (10 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `4.1` | General | p. 62 |\n| `4.2` | Execution of a hardware model and its verification environment | p. 62 |\n| `4.3` | Event simulation | p. 62 |\n| `4.4` | Stratified event scheduler | p. 63 |\n| `4.5` | SystemVerilog simulation reference algorithm | p. 68 |\n| `4.6` | Determinism | p. 69 |\n| `4.7` | Nondeterminism | p. 69 |\n| `4.8` | Race conditions | p. 69 |\n| `4.9` | Scheduling implication of assignments | p. 70 |\n| `4.10` | PLI callback control points | p. 71 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "assertions-sva",
+      "clause-03",
+      "clause-09",
+      "clause-10",
+      "clause-14",
+      "clause-16",
+      "clause-24",
+      "interfaces-clocking",
+      "scheduling-regions"
+    ]
+  },
+  "clause-05": {
+    "slug": "clause-05",
+    "filePath": "clauses/clause-05.md",
+    "title": "Clause 5 \u2014 Lexical conventions",
+    "category": "Foundations & Scheduling",
+    "tags": [
+      "clause",
+      "foundations",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Core",
+    "clause": "5",
+    "pages": "73-87",
+    "links": [
+      "annex-a",
+      "annex-b",
+      "clause-06",
+      "clause-22",
+      "whats-new-2023"
+    ],
+    "content": "# Clause 5: Lexical conventions\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 73\u201387 (15 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nCovers lexical tokens, comments, numbers, identifiers, attributes, and the new 2023 triple-quoted multiline string literals (`\"\"\"...\"\"\"`).\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Lexical tokens (white space, comments, operators) \u2014 Integer, real, string, array, structure, and time literals \u2014 Built-in method calls SystemVerilog source text files shall be a stream of lexical tokens. A lexical token shall consist of one or more characters. The layout of tokens in a source file shall be free format; that is, spaces and newline characters shall not be syntactically significant other than being token separators, except for escaped identifiers (see 5.6.1). The types of lexical tokens in the language are as follows: White space shall contain the characters for spaces, tabs, newlines, formfeeds, and end of file.\n\n## Related Study Nodes\n\n[[clause-06]] \u00b7 [[clause-22]] \u00b7 [[annex-b]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (13 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `5.1` | General | p. 73 |\n| `5.2` | Lexical tokens | p. 73 |\n| `5.3` | White space | p. 73 |\n| `5.4` | Comments | p. 73 |\n| `5.5` | Operators | p. 73 |\n| `5.6` | Identifiers, keywords, and system names | p. 74 |\n| `5.7` | Numbers | p. 75 |\n| `5.8` | Time literals | p. 80 |\n| `5.9` | String literals | p. 80 |\n| `5.10` | Structure literals | p. 83 |\n| `5.11` | Array literals | p. 85 |\n| `5.12` | Attributes | p. 85 |\n| `5.13` | Built-in methods | p. 87 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-a",
+      "annex-b",
+      "clause-06",
+      "clause-21",
+      "clause-22",
+      "whats-new-2023"
+    ]
+  },
+  "clause-06": {
+    "slug": "clause-06",
+    "filePath": "clauses/clause-06.md",
+    "title": "Clause 6 \u2014 Data types",
+    "category": "Data Types, Aggregates & OOP",
+    "tags": [
+      "clause",
+      "types-and-oop",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "6",
+    "pages": "88-145",
+    "links": [
+      "annex-a",
+      "clause-05",
+      "clause-07",
+      "clause-10",
+      "clause-11",
+      "data-types-guide",
+      "whats-new-2023"
+    ],
+    "content": "# Clause 6: Data types\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 88\u2013145 (58 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nSpecifies 2-state vs 4-state types, nets vs variables, enums, typedefs, nettypes, parameter type restrictions (2023), and casting.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 SystemVerilog logic value and strength set \u2014 Singular variable declarations \u2014 Singular net and variable data types \u2014 Scope and lifetime of data \u2014 Type compatibility \u2014 Type operator and type casting 6.2 Data types and data objects SystemVerilog makes a distinction between an object and its data type. A data type is a set of values and a set of operations that can be performed on those values. Data types can be used to declare data objects or to define user-defined data types that are constructed from other data types. A data object is a named entity that has a data value and a data type associated with it, such as a parameter, a variable, or a net.\n\n## Related Study Nodes\n\n[[clause-05]] \u00b7 [[clause-07]] \u00b7 [[clause-10]] \u00b7 [[clause-11]] \u00b7 [[data-types-guide]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (25 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `6.1` | General | p. 88 |\n| `6.2` | Data types and data objects | p. 88 |\n| `6.3` | Value set | p. 88 |\n| `6.4` | Singular and aggregate types | p. 89 |\n| `6.5` | Nets and variables | p. 90 |\n| `6.6` | Net types | p. 91 |\n| `6.7` | Net declarations | p. 102 |\n| `6.8` | Variable declarations | p. 105 |\n| `6.9` | Vector declarations | p. 107 |\n| `6.10` | Implicit declarations | p. 108 |\n| `6.11` | Integer data types | p. 109 |\n| `6.12` | Real, shortreal, and realtime data types | p. 110 |\n| `6.13` | Void data type | p. 110 |\n| `6.14` | Chandle data type | p. 111 |\n| `6.15` | Class | p. 111 |\n| `6.16` | String data type | p. 112 |\n| `6.17` | Event data type | p. 117 |\n| `6.18` | User-defined types | p. 117 |\n| `6.19` | Enumerations | p. 119 |\n| `6.20` | Constants | p. 124 |\n| `6.21` | Scope and lifetime | p. 132 |\n| `6.22` | Type compatibility | p. 134 |\n| `6.23` | Type operator | p. 138 |\n| `6.24` | Casting | p. 139 |\n| `6.25` | Parameterized data types | p. 144 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-05",
+      "clause-07",
+      "clause-10",
+      "clause-11",
+      "data-types-guide",
+      "whats-new-2023"
+    ]
+  },
+  "clause-07": {
+    "slug": "clause-07",
+    "filePath": "clauses/clause-07.md",
+    "title": "Clause 7 \u2014 Aggregate data types",
+    "category": "Data Types, Aggregates & OOP",
+    "tags": [
+      "clause",
+      "types-and-oop",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "7",
+    "pages": "146-178",
+    "links": [
+      "annex-a",
+      "clause-06",
+      "clause-08",
+      "clause-11",
+      "data-types-guide",
+      "whats-new-2023"
+    ],
+    "content": "# Clause 7: Aggregate data types\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 146\u2013178 (33 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nCovers packed/unpacked structs, unions, fixed/dynamic/associative arrays, queues, array manipulation methods including 2023 `map()`.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Structure definitions and usage \u2014 Union definitions and usage \u2014 Packed arrays, unpacked arrays, including dynamic arrays, associative arrays, and queues \u2014 Array query and manipulation methods A structure represents a collection of data types that can be referenced as a whole, or the individual data types that make up the structure can be referenced by name. By default, structures are unpacked, meaning that there is an implementation-dependent packing of the data types. Unpacked structures can contain any data type. Structure declarations follow the C syntax, but without the optional structure tags before the \u201c{\u201d. The syntax for structure declarations is shown in Syntax 7-1. ...\n\n## Related Study Nodes\n\n[[clause-06]] \u00b7 [[clause-08]] \u00b7 [[clause-11]] \u00b7 [[data-types-guide]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (12 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `7.1` | General | p. 146 |\n| `7.2` | Structures | p. 146 |\n| `7.3` | Unions | p. 148 |\n| `7.4` | Packed and unpacked arrays | p. 153 |\n| `7.5` | Dynamic arrays | p. 157 |\n| `7.6` | Array assignments | p. 160 |\n| `7.7` | Arrays as arguments to subroutines | p. 162 |\n| `7.8` | Associative arrays | p. 163 |\n| `7.9` | Associative array methods | p. 166 |\n| `7.10` | Queues | p. 169 |\n| `7.11` | Array querying functions | p. 173 |\n| `7.12` | Array manipulation methods | p. 173 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-06",
+      "clause-08",
+      "clause-11",
+      "data-types-guide",
+      "whats-new-2023"
+    ]
+  },
+  "clause-08": {
+    "slug": "clause-08",
+    "filePath": "clauses/clause-08.md",
+    "title": "Clause 8 \u2014 Classes",
+    "category": "Data Types, Aggregates & OOP",
+    "tags": [
+      "clause",
+      "types-and-oop",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "8",
+    "pages": "179-219",
+    "links": [
+      "annex-a",
+      "annex-g",
+      "clause-07",
+      "clause-13",
+      "clause-18",
+      "oop-and-classes",
+      "whats-new-2023"
+    ],
+    "content": "# Clause 8: Classes\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 179\u2013219 (41 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nFull OOP specification: classes, inheritance, polymorphism, interface classes, `:final`/`:initial`/`:extends` (2023), and `std::weak_reference` (Clause 8.30).\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Virtual classes and methods \u2014 Parameterized classes A class is a type that includes data and subroutines (functions and tasks) that operate on those data. A class\u2019s data are referred to as class properties, and its subroutines are called methods; both are members of the class. The class properties and methods, taken together, define the contents and capabilities of some kind of object. For example, a packet might be an object. It might have a command field, an address, a sequence number, a time stamp, and a packet payload. In addition, there are various things that can be done with a packet: initialize the packet, set the command, read the packet\u2019s status, or check the sequence number.\n\n## Related Study Nodes\n\n[[clause-07]] \u00b7 [[clause-13]] \u00b7 [[clause-18]] \u00b7 [[oop-and-classes]] \u00b7 [[whats-new-2023]] \u00b7 [[annex-g]]\n\n## Subsections & Page Map (30 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `8.1` | General | p. 179 |\n| `8.2` | Overview | p. 179 |\n| `8.3` | Syntax | p. 180 |\n| `8.4` | Objects (class instance) | p. 181 |\n| `8.5` | Object properties and object parameter data | p. 183 |\n| `8.6` | Object methods | p. 183 |\n| `8.7` | Constructors | p. 184 |\n| `8.8` | Typed constructor calls | p. 185 |\n| `8.9` | Static class properties | p. 186 |\n| `8.10` | Static methods | p. 186 |\n| `8.11` | This | p. 187 |\n| `8.12` | Assignment, renaming, and copying | p. 187 |\n| `8.13` | Inheritance and subclasses | p. 189 |\n| `8.14` | Overridden members | p. 190 |\n| `8.15` | Super | p. 191 |\n| `8.16` | Casting | p. 191 |\n| `8.17` | Chaining constructors | p. 192 |\n| `8.18` | Data hiding and encapsulation | p. 194 |\n| `8.19` | Constant class properties | p. 195 |\n| `8.20` | Virtual methods | p. 195 |\n| `8.21` | Abstract classes and pure virtual methods | p. 198 |\n| `8.22` | Polymorphism: dynamic method lookup | p. 199 |\n| `8.23` | Class scope resolution operator :: | p. 200 |\n| `8.24` | Out-of-block declarations | p. 202 |\n| `8.25` | Parameterized classes | p. 203 |\n| `8.26` | Interface classes | p. 206 |\n| `8.27` | Typedef class | p. 215 |\n| `8.28` | Classes and structures | p. 216 |\n| `8.29` | Memory management | p. 216 |\n| `8.30` | Weak references | p. 217 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-g",
+      "clause-07",
+      "clause-13",
+      "clause-18",
+      "clause-19",
+      "clause-26",
+      "constrained-random",
+      "oop-and-classes",
+      "whats-new-2023"
+    ]
+  },
+  "clause-09": {
+    "slug": "clause-09",
+    "filePath": "clauses/clause-09.md",
+    "title": "Clause 9 \u2014 Processes",
+    "category": "Procedural RTL & Expressions",
+    "tags": [
+      "clause",
+      "procedural-rtl",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Essential",
+    "clause": "9",
+    "pages": "220-246",
+    "links": [
+      "annex-a",
+      "clause-04",
+      "clause-10",
+      "clause-12",
+      "clause-15",
+      "ipc-and-dpi",
+      "rtl-best-practices"
+    ],
+    "content": "# Clause 9: Processes\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 220\u2013246 (27 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nDefines `initial`, `always`, `always_comb`, `always_ff`, `always_latch`, `final`, `fork...join/join_any/join_none`, and `std::process` control.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Structured procedures (initial procedures, always procedures, final procedures) \u2014 Block statements (begin-end sequential blocks, fork-join parallel blocks) \u2014 Timing control (delays, events, waits, intra-assignment) \u2014 Process threads and process control 9.2 Structured procedures All structured procedures in SystemVerilog are specified within one of the following constructs: \u2014 initial procedure, denoted with the keyword initial (see 9.2.1) \u2014 always procedure, denoted with the keywords: \u2022 always_comb (see 9.2.2.2) \u2022 always_latch (see 9.2.2.3) \u2022 always_ff (see 9.2.2.4) \u2014 final procedure, denoted with the keyword final (see 9.2.3) The syntax for these structured procedures is shown in Syntax 9-1.\n\n## Related Study Nodes\n\n[[clause-04]] \u00b7 [[clause-10]] \u00b7 [[clause-12]] \u00b7 [[clause-15]] \u00b7 [[rtl-best-practices]] \u00b7 [[ipc-and-dpi]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `9.1` | General | p. 220 |\n| `9.2` | Structured procedures | p. 220 |\n| `9.3` | Block statements | p. 224 |\n| `9.4` | Procedural timing controls | p. 230 |\n| `9.5` | Process execution threads | p. 240 |\n| `9.6` | Process control | p. 240 |\n| `9.7` | Fine-grain process control | p. 244 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-g",
+      "clause-04",
+      "clause-12",
+      "clause-13",
+      "clause-15",
+      "ipc-and-dpi",
+      "rtl-best-practices",
+      "scheduling-regions"
+    ]
+  },
+  "clause-10": {
+    "slug": "clause-10",
+    "filePath": "clauses/clause-10.md",
+    "title": "Clause 10 \u2014 Assignment statements",
+    "category": "Procedural RTL & Expressions",
+    "tags": [
+      "clause",
+      "procedural-rtl",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Essential",
+    "clause": "10",
+    "pages": "247-268",
+    "links": [
+      "annex-a",
+      "clause-04",
+      "clause-06",
+      "clause-11",
+      "rtl-best-practices",
+      "scheduling-regions"
+    ],
+    "content": "# Clause 10: Assignment statements\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 247\u2013268 (22 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nCovers continuous assignments, procedural blocking (`=`) vs nonblocking (`<=`), procedural continuous assign, and assignment patterns.\n\n## LRM Opening Snapshot\n\n10. Assignment statements This clause describes the following: \u2014 Continuous assignments \u2014 Procedural blocking and nonblocking assignments \u2014 Procedural continuous assignments (assign, deassign, force, release) The assignment is the basic mechanism for placing values into nets and variables. There are two basic forms \u2014 The continuous assignment, which assigns values to nets or variables \u2014 The procedural assignment, which assigns values to variables Continuous assignments drive nets or variables in a manner similar to the way gates drive nets or variables. The expression on the right-hand side can be thought of as a combinational circuit that drives the net or variable continuously. In contrast, procedural assignments put values in variables.\n\n## Related Study Nodes\n\n[[clause-04]] \u00b7 [[clause-06]] \u00b7 [[clause-11]] \u00b7 [[scheduling-regions]] \u00b7 [[rtl-best-practices]]\n\n## Subsections & Page Map (11 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `10.1` | General | p. 247 |\n| `10.2` | Overview | p. 247 |\n| `10.3` | Continuous assignments | p. 248 |\n| `10.4` | Procedural assignments | p. 251 |\n| `10.5` | Variable declaration assignment (variable initialization) | p. 256 |\n| `10.6` | Procedural continuous assignments | p. 256 |\n| `10.7` | Assignment extension and truncation | p. 258 |\n| `10.8` | Assignment-like contexts | p. 259 |\n| `10.9` | Assignment patterns | p. 260 |\n| `10.10` | Unpacked array concatenation | p. 264 |\n| `10.11` | Net aliasing | p. 267 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-04",
+      "clause-06",
+      "clause-09",
+      "clause-11",
+      "rtl-best-practices",
+      "scheduling-regions"
+    ]
+  },
+  "clause-11": {
+    "slug": "clause-11",
+    "filePath": "clauses/clause-11.md",
+    "title": "Clause 11 \u2014 Operators and expressions",
+    "category": "Procedural RTL & Expressions",
+    "tags": [
+      "clause",
+      "procedural-rtl",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "11",
+    "pages": "269-313",
+    "links": [
+      "annex-a",
+      "clause-06",
+      "clause-07",
+      "clause-10",
+      "data-types-guide"
+    ],
+    "content": "# Clause 11: Operators and expressions\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 269\u2013313 (45 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nDefines operators, precedence, bit-length and signedness rules, streaming operators (`{<<{}}`, `{>>{}}`), and `inside`/wildcard equality.\n\n## LRM Opening Snapshot\n\n11. Operators and expressions This clause describes the following: \u2014 Expression semantics \u2014 Operations on expressions \u2014 Operator precedence \u2014 Operand size extension rules \u2014 Signed and unsigned operation rules \u2014 Bit-select and part-select operations and longest static prefix \u2014 Bit-stream operations This clause describes the operators and operands available in SystemVerilog and how to use them to form expressions. An expression is a construct that combines operands with operators to produce a result that is a function of the values of the operands and the semantic meaning of the operator. Any legal operand, such as a net bit- select, without any operator is considered an expression.\n\n## Related Study Nodes\n\n[[clause-06]] \u00b7 [[clause-07]] \u00b7 [[clause-10]] \u00b7 [[data-types-guide]]\n\n## Subsections & Page Map (12 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `11.1` | General | p. 269 |\n| `11.2` | Overview | p. 269 |\n| `11.3` | Operators | p. 270 |\n| `11.4` | Operator descriptions | p. 275 |\n| `11.5` | Operands | p. 295 |\n| `11.6` | Expression bit lengths | p. 298 |\n| `11.7` | Signed expressions | p. 301 |\n| `11.8` | Expression evaluation rules | p. 302 |\n| `11.9` | Tagged union expressions and member access | p. 303 |\n| `11.10` | String literal expressions | p. 304 |\n| `11.11` | Minimum, typical, and maximum delay expressions | p. 306 |\n| `11.12` | Let construct | p. 307 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-06",
+      "clause-07",
+      "clause-10",
+      "clause-12",
+      "data-types-guide"
+    ]
+  },
+  "clause-12": {
+    "slug": "clause-12",
+    "filePath": "clauses/clause-12.md",
+    "title": "Clause 12 \u2014 Procedural programming statements",
+    "category": "Procedural RTL & Expressions",
+    "tags": [
+      "clause",
+      "procedural-rtl",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "12",
+    "pages": "314-334",
+    "links": [
+      "annex-a",
+      "clause-09",
+      "clause-11",
+      "rtl-best-practices"
+    ],
+    "content": "# Clause 12: Procedural programming statements\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 314\u2013334 (21 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nCovers `if/else`, `case/casez/casex`, `unique`/`unique0`/`priority` qualifiers, loops (`for`, `foreach`, `while`, `do-while`, `repeat`), and jumps.\n\n## LRM Opening Snapshot\n\n12. Procedural programming statements This clause describes the following: \u2014 Selection statements (if\u2013else, case, casez, casex, unique, unique0, priority) \u2014 Loop statements (for, repeat, foreach, while, do...while, forever) \u2014 Jump statements (break, continue, return) Procedural programming statements shall be contained within any of the following constructs: \u2014 Procedural blocks that automatically activate, introduced with one of the keywords: See Clause 9 for a description of each type of procedural block. \u2014 Procedural blocks that activate when called, introduced with one of the keywords: See Clause 13 for a description of tasks and functions. Procedural programming statements include the following: \u2014 Selection statements (see 12.4 and 12.\n\n## Related Study Nodes\n\n[[clause-09]] \u00b7 [[clause-11]] \u00b7 [[rtl-best-practices]]\n\n## Subsections & Page Map (8 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `12.1` | General | p. 314 |\n| `12.2` | Overview | p. 314 |\n| `12.3` | Syntax | p. 314 |\n| `12.4` | Conditional if\u2013else statement | p. 315 |\n| `12.5` | Case statement | p. 320 |\n| `12.6` | Pattern matching conditional statements | p. 325 |\n| `12.7` | Loop statements | p. 329 |\n| `12.8` | Jump statements | p. 334 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-09",
+      "rtl-best-practices"
+    ]
+  },
+  "clause-13": {
+    "slug": "clause-13",
+    "filePath": "clauses/clause-13.md",
+    "title": "Clause 13 \u2014 Tasks and functions (subroutines)",
+    "category": "Procedural RTL & Expressions",
+    "tags": [
+      "clause",
+      "procedural-rtl",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "13",
+    "pages": "335-353",
+    "links": [
+      "annex-a",
+      "clause-08",
+      "clause-09",
+      "clause-35",
+      "ipc-and-dpi"
+    ],
+    "content": "# Clause 13: Tasks and functions (subroutines)\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 335\u2013353 (19 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nDefines tasks, functions, automatic vs static lifetimes, pass-by-value/ref/const ref, default arguments, and `void` functions.\n\n## LRM Opening Snapshot\n\n13. Tasks and functions (subroutines) This clause describes the following: \u2014 Function declarations \u2014 Calling tasks and functions Tasks and functions provide the ability to execute common procedures from several different places in a description. They also provide a means of breaking up large procedures into smaller ones to make it easier to read and debug the source descriptions. This clause discusses the differences between tasks and functions, describes how to define and invoke tasks and functions, and presents examples of each. Tasks and functions are collectively referred to as subroutines. The following rules distinguish tasks from functions, with exceptions noted in 13.4.\n\n## Related Study Nodes\n\n[[clause-08]] \u00b7 [[clause-09]] \u00b7 [[clause-35]] \u00b7 [[ipc-and-dpi]]\n\n## Subsections & Page Map (8 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `13.1` | General | p. 335 |\n| `13.2` | Overview | p. 335 |\n| `13.3` | Tasks | p. 335 |\n| `13.4` | Functions | p. 340 |\n| `13.5` | Subroutine calls and argument passing | p. 347 |\n| `13.6` | Import and export functions | p. 352 |\n| `13.7` | Task and function names | p. 352 |\n| `13.8` | Parameterized tasks and functions | p. 352 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-08",
+      "clause-35",
+      "ipc-and-dpi"
+    ]
+  },
+  "clause-14": {
+    "slug": "clause-14",
+    "filePath": "clauses/clause-14.md",
+    "title": "Clause 14 \u2014 Clocking blocks",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "clause",
+      "verification",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "14",
+    "pages": "354-371",
+    "links": [
+      "annex-a",
+      "clause-04",
+      "clause-16",
+      "clause-24",
+      "clause-25",
+      "interfaces-clocking",
+      "scheduling-regions"
+    ],
+    "content": "# Clause 14: Clocking blocks\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 354\u2013371 (18 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nSpecifies clocking blocks, input/output skews, clocking drives (`<=`), default clocking, and race-free testbench synchronization.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Clocking block declarations \u2014 Input and output skews \u2014 Clocking block signal events \u2014 Synchronous events \u2014 Synchronous drives Module port connections and interfaces can specify the signals or nets through which a testbench communicates with a device under test (DUT). However, such specification does not explicitly denote any timing disciplines, synchronization requirements, or clocking paradigms. The clocking block construct identifies clock signals and captures the timing and synchronization requirements of the blocks being modeled. A clocking block is defined between the keywords clocking and endclocking.\n\n## Related Study Nodes\n\n[[clause-04]] \u00b7 [[clause-16]] \u00b7 [[clause-24]] \u00b7 [[clause-25]] \u00b7 [[interfaces-clocking]] \u00b7 [[scheduling-regions]]\n\n## Subsections & Page Map (16 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `14.1` | General | p. 354 |\n| `14.2` | Overview | p. 354 |\n| `14.3` | Clocking block declaration | p. 354 |\n| `14.4` | Input and output skews | p. 356 |\n| `14.5` | Hierarchical expressions | p. 357 |\n| `14.6` | Signals in multiple clocking blocks | p. 358 |\n| `14.7` | Clocking block scope and lifetime | p. 358 |\n| `14.8` | Multiple clocking blocks example | p. 358 |\n| `14.9` | Interfaces and clocking blocks | p. 359 |\n| `14.10` | Clocking block events | p. 360 |\n| `14.11` | Cycle delay: ## | p. 361 |\n| `14.12` | Default clocking | p. 361 |\n| `14.13` | Input sampling | p. 363 |\n| `14.14` | Global clocking | p. 363 |\n| `14.15` | Synchronous events | p. 367 |\n| `14.16` | Synchronous drives | p. 368 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-04",
+      "clause-15",
+      "clause-16",
+      "clause-24",
+      "clause-25",
+      "interfaces-clocking",
+      "scheduling-regions"
+    ]
+  },
+  "clause-15": {
+    "slug": "clause-15",
+    "filePath": "clauses/clause-15.md",
+    "title": "Clause 15 \u2014 Interprocess synchronization and communication",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "clause",
+      "verification",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "15",
+    "pages": "372-382",
+    "links": [
+      "annex-a",
+      "annex-g",
+      "clause-09",
+      "clause-14",
+      "ipc-and-dpi"
+    ],
+    "content": "# Clause 15: Interprocess synchronization and communication\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 372\u2013382 (11 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nDefines interprocess synchronization using `std::semaphore`, `std::mailbox`, named `event`s (`->`, `->>`), and `wait_order`.\n\n## LRM Opening Snapshot\n\n15. Interprocess synchronization and communication This clause describes the following: High-level and easy-to-use synchronization and communication mechanisms are essential to control the kinds of interactions that occur between dynamic processes used to model a complex system or a highly reactive testbench. The basic synchronization mechanism is the named event type, along with the event trigger and event control constructs (i.e., -> and @). This type of control is limited to static objects. It is adequate for synchronization at the hardware level and simple system level, but falls short of the needs of a highly dynamic, reactive testbench.\n\n## Related Study Nodes\n\n[[clause-09]] \u00b7 [[clause-14]] \u00b7 [[annex-g]] \u00b7 [[ipc-and-dpi]]\n\n## Subsections & Page Map (5 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `15.1` | General | p. 372 |\n| `15.2` | Overview | p. 372 |\n| `15.3` | Semaphores | p. 372 |\n| `15.4` | Mailboxes | p. 374 |\n| `15.5` | Named events | p. 377 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-g",
+      "clause-09",
+      "ipc-and-dpi"
+    ]
+  },
+  "clause-16": {
+    "slug": "clause-16",
+    "filePath": "clauses/clause-16.md",
+    "title": "Clause 16 \u2014 Assertions",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "clause",
+      "verification",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "16",
+    "pages": "383-502",
+    "links": [
+      "annex-a",
+      "annex-f",
+      "assertions-sva",
+      "clause-04",
+      "clause-14",
+      "clause-17",
+      "clause-39"
+    ],
+    "content": "# Clause 16: Assertions\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 383\u2013502 (120 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nDeep specification of immediate, deferred, and concurrent SystemVerilog Assertions (SVA): sequences, properties, operators, and `bind`.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Immediate assertions \u2014 Concurrent assertions \u2014 Sequence specifications \u2014 Property specifications An assertion specifies a behavior of the system. Assertions are primarily used to validate the behavior of a design. In addition, assertions can be used to provide functional coverage and to flag that input stimulus, which is used for validation, does not conform to assumed requirements. An assertion appears as an assertion statement that states the verification function to be performed. The statement shall be of one of the following kinds: \u2014 assert, to specify the property as an obligation for the design that is to be checked to verify that the property holds.\n\n## Related Study Nodes\n\n[[clause-04]] \u00b7 [[clause-14]] \u00b7 [[clause-17]] \u00b7 [[clause-39]] \u00b7 [[annex-f]] \u00b7 [[assertions-sva]]\n\n## Subsections & Page Map (18 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `16.1` | General | p. 383 |\n| `16.2` | Overview | p. 383 |\n| `16.3` | Immediate assertions | p. 383 |\n| `16.4` | Deferred assertions | p. 386 |\n| `16.5` | Concurrent assertions overview | p. 393 |\n| `16.6` | Boolean expressions | p. 396 |\n| `16.7` | Sequences | p. 398 |\n| `16.8` | Declaring sequences | p. 402 |\n| `16.9` | Sequence operations | p. 410 |\n| `16.10` | Local variables | p. 432 |\n| `16.11` | Calling subroutines on match of a sequence | p. 438 |\n| `16.12` | Declaring properties | p. 439 |\n| `16.13` | Multiclock support | p. 465 |\n| `16.14` | Concurrent assertions | p. 475 |\n| `16.15` | Disable iff resolution | p. 493 |\n| `16.16` | Clock resolution | p. 495 |\n| `16.17` | Expect statement | p. 500 |\n| `16.18` | Clocking blocks and concurrent assertions | p. 501 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-f",
+      "assertions-sva",
+      "clause-04",
+      "clause-14",
+      "clause-17",
+      "clause-39",
+      "scheduling-regions"
+    ]
+  },
+  "clause-17": {
+    "slug": "clause-17",
+    "filePath": "clauses/clause-17.md",
+    "title": "Clause 17 \u2014 Checkers",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "clause",
+      "verification",
+      "advanced",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Advanced",
+    "clause": "17",
+    "pages": "503-521",
+    "links": [
+      "annex-a",
+      "assertions-sva",
+      "clause-03",
+      "clause-16"
+    ],
+    "content": "# Clause 17: Checkers\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 503\u2013521 (19 pages) \u00b7 **Priority:** Advanced\n\n## Study Summary\n\nDefines `checker` constructs for encapsulating assertions, free variables, formal verification modeling, and reusable verification IP.\n\n## LRM Opening Snapshot\n\nAssertions provide building blocks to validate the behavior of the design. In many cases there is a need to group several assertions together into bigger blocks having a well-defined functionality. These verification blocks may also need to contain modeling code to compute values of auxiliary variables used in assertions or covergroup instances to be integrated with cover statements. The checker construct in SystemVerilog was specifically created to represent such verification blocks encapsulating assertions along with the modeling code. The intended use of checkers is to serve as verification library units, or as building blocks for creating abstract auxiliary models used in formal verification.\n\n## Related Study Nodes\n\n[[clause-16]] \u00b7 [[clause-03]] \u00b7 [[assertions-sva]]\n\n## Subsections & Page Map (9 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `17.1` | Overview | p. 503 |\n| `17.2` | Checker declaration | p. 503 |\n| `17.3` | Checker instantiation | p. 506 |\n| `17.4` | Context inference | p. 509 |\n| `17.5` | Checker procedures | p. 510 |\n| `17.6` | Covergroups in checkers | p. 512 |\n| `17.7` | Checker variables | p. 513 |\n| `17.8` | Functions in checkers | p. 519 |\n| `17.9` | Complex checker example | p. 520 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "assertions-sva",
+      "clause-16"
+    ]
+  },
+  "clause-18": {
+    "slug": "clause-18",
+    "filePath": "clauses/clause-18.md",
+    "title": "Clause 18 \u2014 Constrained random value generation",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "clause",
+      "verification",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "18",
+    "pages": "522-574",
+    "links": [
+      "annex-a",
+      "annex-g",
+      "clause-08",
+      "clause-19",
+      "constrained-random",
+      "whats-new-2023"
+    ],
+    "content": "# Clause 18: Constrained random value generation\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 522\u2013574 (53 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nConstrained random value generation: `rand`/`randc`, `constraint`, `soft`, `unique`, `dist`, `solve...before`, inline constraints, and `randomize(null)`.\n\n## LRM Opening Snapshot\n\n18. Constrained random value generation This clause describes the following: \u2014 Randomization methods \u2014 Disabling randomization \u2014 Controlling constraints \u2014 Scope variable randomization \u2014 Seeding the random number generator (RNG) \u2014 Random weighted case statements \u2014 Random sequence generation Constraint-driven test generation allows users to automatically generate tests for functional verification. Random testing can be more effective than a traditional, directed testing approach. By specifying constraints, one can easily create tests that can find hard-to-reach corner cases. SystemVerilog allows users to specify constraints in a compact, declarative way.\n\n## Related Study Nodes\n\n[[clause-08]] \u00b7 [[clause-19]] \u00b7 [[annex-g]] \u00b7 [[constrained-random]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (17 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `18.1` | General | p. 522 |\n| `18.2` | Overview | p. 522 |\n| `18.3` | Concepts and usage | p. 522 |\n| `18.4` | Random variables | p. 525 |\n| `18.5` | Constraint blocks | p. 528 |\n| `18.6` | Randomization methods | p. 550 |\n| `18.7` | Inline constraints\u2014randomize() with | p. 552 |\n| `18.8` | Disabling random variables with rand_mode() | p. 554 |\n| `18.9` | Controlling constraints with constraint_mode() | p. 556 |\n| `18.10` | Dynamic constraint modification | p. 557 |\n| `18.11` | Inline random variable control | p. 557 |\n| `18.12` | Randomization of scope variables\u2014std::randomize() | p. 558 |\n| `18.13` | Random number system functions and methods | p. 560 |\n| `18.14` | Random stability | p. 561 |\n| `18.15` | Manually seeding randomize | p. 564 |\n| `18.16` | Random weighted case\u2014randcase | p. 564 |\n| `18.17` | Random sequence generation\u2014randsequence | p. 565 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-g",
+      "annex-n",
+      "clause-08",
+      "clause-19",
+      "constrained-random",
+      "functional-coverage",
+      "oop-and-classes",
+      "whats-new-2023"
+    ]
+  },
+  "clause-19": {
+    "slug": "clause-19",
+    "filePath": "clauses/clause-19.md",
+    "title": "Clause 19 \u2014 Functional coverage",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "clause",
+      "verification",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "19",
+    "pages": "575-618",
+    "links": [
+      "annex-a",
+      "clause-08",
+      "clause-18",
+      "clause-40",
+      "functional-coverage"
+    ],
+    "content": "# Clause 19: Functional coverage\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 575\u2013618 (44 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nFunctional coverage modeling: `covergroup`, `coverpoint`, bins (`bins`, `illegal_bins`, `ignore_bins`, `wildcard`), `cross`, options, and class-embedded covergroups.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Defining coverage groups \u2014 Defining coverage points \u2014 Defining cross coverage \u2014 Coverage system tasks and system functions \u2014 Coverage computation Functional verification comprises a large portion of the resources required to design and validate a complex system. Often, the validation needs to be comprehensive without redundant effort. To minimize wasted effort, coverage is used as a guide for directing verification resources by identifying tested and untested portions of the design. Coverage is defined as the percentage of verification objectives that have been met.\n\n## Related Study Nodes\n\n[[clause-08]] \u00b7 [[clause-18]] \u00b7 [[clause-40]] \u00b7 [[functional-coverage]]\n\n## Subsections & Page Map (11 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `19.1` | General | p. 575 |\n| `19.2` | Overview | p. 575 |\n| `19.3` | Defining the coverage model: covergroup | p. 576 |\n| `19.4` | Using covergroups in classes | p. 578 |\n| `19.5` | Defining coverage points | p. 582 |\n| `19.6` | Defining cross coverage | p. 597 |\n| `19.7` | Specifying coverage options | p. 605 |\n| `19.8` | Predefined coverage methods | p. 610 |\n| `19.9` | Predefined coverage system tasks and system functions | p. 612 |\n| `19.10` | Organization of option and type_option members | p. 613 |\n| `19.11` | Coverage computation | p. 614 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-18",
+      "clause-40",
+      "constrained-random",
+      "functional-coverage",
+      "oop-and-classes",
+      "whats-new-2023"
+    ]
+  },
+  "clause-20": {
+    "slug": "clause-20",
+    "filePath": "clauses/clause-20.md",
+    "title": "Clause 20 \u2014 Utility system tasks and system functions",
+    "category": "System Tasks, I/O & Directives",
+    "tags": [
+      "clause",
+      "system-io",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "20",
+    "pages": "619-653",
+    "links": [
+      "annex-a",
+      "annex-d",
+      "clause-21",
+      "clause-22"
+    ],
+    "content": "# Clause 20: Utility system tasks and system functions\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 619\u2013653 (35 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nUtility system tasks/functions: simulation control, timescale, conversion, math, bit-vector, severity (`$fatal`/`$error`/`$warning`/`$info`), and assertion control.\n\n## LRM Opening Snapshot\n\n20. Utility system tasks and system functions This clause describes the utility system tasks and system functions that are part of SystemVerilog. Clause 21 presents additional system tasks and system functions that are specific to I/O operations. The system tasks and system functions described in this clause are divided into several categories, as follows: Simulation control tasks (20.2) Assertion control tasks (20.11) $finish $stop $asserton $assertoff $exit $assertkill $assertcontrol Simulation time functions (20.3) $assertpasson $assertpassoff $assertfailon $assertfailoff $realtime $stime $assertnonvacuouson $assertvacuousoff Sampled value functions (20.12) Timescale tasks and functions (20.\n\n## Related Study Nodes\n\n[[clause-21]] \u00b7 [[clause-22]] \u00b7 [[annex-d]]\n\n## Subsections & Page Map (17 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `20.1` | General | p. 619 |\n| `20.2` | Simulation control system tasks | p. 620 |\n| `20.3` | Simulation time system functions | p. 620 |\n| `20.4` | Timescale system tasks and system functions | p. 622 |\n| `20.5` | Conversion functions | p. 626 |\n| `20.6` | Data query functions | p. 628 |\n| `20.7` | Array query functions | p. 630 |\n| `20.8` | Math functions | p. 632 |\n| `20.9` | Bit vector system functions | p. 633 |\n| `20.10` | Severity system tasks | p. 635 |\n| `20.11` | Assertion control system tasks | p. 637 |\n| `20.12` | Sampled value system functions | p. 644 |\n| `20.13` | Coverage system functions | p. 644 |\n| `20.14` | Probabilistic distribution functions | p. 644 |\n| `20.15` | Stochastic analysis tasks and functions | p. 646 |\n| `20.16` | Programmable logic array modeling system tasks | p. 648 |\n| `20.17` | Miscellaneous tasks and functions | p. 652 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-d",
+      "annex-n",
+      "clause-21"
+    ]
+  },
+  "clause-21": {
+    "slug": "clause-21",
+    "filePath": "clauses/clause-21.md",
+    "title": "Clause 21 \u2014 Input/output system tasks and system functions",
+    "category": "System Tasks, I/O & Directives",
+    "tags": [
+      "clause",
+      "system-io",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "21",
+    "pages": "654-703",
+    "links": [
+      "annex-a",
+      "clause-05",
+      "clause-20"
+    ],
+    "content": "# Clause 21: Input/output system tasks and system functions\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 654\u2013703 (50 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nI/O system tasks: `$display`/`$write`/`$strobe`/`$monitor`, file descriptors (`$fopen`/`$fclose`), `$readmemh`/`$readmemb`, and VCD dumping.\n\n## LRM Opening Snapshot\n\n21. Input/output system tasks and system functions This clause describes input/output (I/O) system tasks and system functions. These system tasks and system functions are divided into several categories as follows: Display tasks (21.2) Memory load tasks (21.4) $display $write $readmemb $readmemh $displayb $writeb $displayh $writeh Memory dump tasks (21.5) $displayo $writeo $strobe $monitor $writememb $writememh $strobeb $monitorb $strobeh $monitorh Command line input (21.6) $strobeo $monitoro $test$plusargs $value$plusargs File I/O tasks and functions (21.\n\n## Related Study Nodes\n\n[[clause-20]] \u00b7 [[clause-05]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `21.1` | General | p. 654 |\n| `21.2` | Display system tasks | p. 654 |\n| `21.3` | File input/output system tasks and system functions | p. 665 |\n| `21.4` | Loading memory array data from a file | p. 676 |\n| `21.5` | Writing memory array data to a file | p. 679 |\n| `21.6` | Command line input | p. 680 |\n| `21.7` | Value change dump (VCD) files | p. 683 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-20"
+    ]
+  },
+  "clause-22": {
+    "slug": "clause-22",
+    "filePath": "clauses/clause-22.md",
+    "title": "Clause 22 \u2014 Compiler directives",
+    "category": "System Tasks, I/O & Directives",
+    "tags": [
+      "clause",
+      "system-io",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "22",
+    "pages": "704-727",
+    "links": [
+      "annex-a",
+      "clause-03",
+      "clause-05",
+      "clause-26"
+    ],
+    "content": "# Clause 22: Compiler directives\n\n> **Part:** Part One: Design and Verification Constructs \u00b7 **Pages:** 704\u2013727 (24 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nCompiler directives: `` `define ``, `` `include ``, `` `ifdef ``, `` `timescale ``, `` `default_nettype ``, `` `pragma ``, and `` `resetall ``.\n\n## LRM Opening Snapshot\n\nThis clause describes the following compiler directives (listed alphabetically): `__FILE__ [22.13] `__LINE__ [22.13] `begin_keywords [22.14] `celldefine [22.10] `default_nettype [22.8] `define [22.5.1] `else [22.6] `elsif [22.6] `end_keywords [22.14] `endcelldefine [22.10] `endif [22.6] `ifdef [22.6] `ifndef [22.6] `include [22.4] `line [22.12] `nounconnected_drive [22.9] `pragma [22.11] `resetall [22.3] `timescale [22.7] `unconnected_drive [22.9] `undef [22.5.2] `undefineall [22.5.3] All compiler directives are preceded by the (`) character. This character is called grave accent (ASCII 0x60). It is different from the character ('), which is the apostrophe character (ASCII 0x27).\n\n## Related Study Nodes\n\n[[clause-05]] \u00b7 [[clause-03]] \u00b7 [[clause-26]]\n\n## Subsections & Page Map (14 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `22.1` | General | p. 704 |\n| `22.2` | Overview | p. 704 |\n| `22.3` | `resetall | p. 705 |\n| `22.4` | `include | p. 705 |\n| `22.5` | `define, `undef, and `undefineall | p. 706 |\n| `22.6` | `ifdef, `else, `elsif, `endif, `ifndef | p. 712 |\n| `22.7` | `timescale | p. 716 |\n| `22.8` | `default_nettype | p. 718 |\n| `22.9` | `unconnected_drive and `nounconnected_drive | p. 718 |\n| `22.10` | `celldefine and `endcelldefine | p. 718 |\n| `22.11` | `pragma | p. 718 |\n| `22.12` | `line | p. 719 |\n| `22.13` | `__FILE__ and `__LINE__ | p. 720 |\n| `22.14` | `begin_keywords, `end_keywords | p. 721 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-e",
+      "clause-05",
+      "clause-20"
+    ]
+  },
+  "clause-23": {
+    "slug": "clause-23",
+    "filePath": "clauses/clause-23.md",
+    "title": "Clause 23 \u2014 Modules and hierarchy",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "clause",
+      "hierarchy-design",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "23",
+    "pages": "728-773",
+    "links": [
+      "annex-a",
+      "clause-03",
+      "clause-25",
+      "clause-26",
+      "clause-27",
+      "clause-33",
+      "rtl-best-practices"
+    ],
+    "content": "# Clause 23: Modules and hierarchy\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 728\u2013773 (46 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nModules, port connection styles (`.*`, `.name`), parameters vs localparams, `bind`, hierarchical names, and elaboration rules.\n\n## LRM Opening Snapshot\n\n23. Modules and hierarchy This clause describes the following: \u2014 Formal syntax for module definitions \u2014 Formal syntax for module instantiations \u2014 Hierarchical name referencing \u2014 Parameter redefinition \u2014 Elaboration considerations The module construct is the basic building block of a SystemVerilog design. The primary purpose of a module is to encapsulate the data, functionality, and timing of digital hardware objects. A module can represent low-level digital components, such as a simple AND gate, or an entire complex digital system. A module can represent function and timing at a very detailed level, at a very abstract level, or as a mix of abstract and detail levels.\n\n## Related Study Nodes\n\n[[clause-03]] \u00b7 [[clause-25]] \u00b7 [[clause-26]] \u00b7 [[clause-27]] \u00b7 [[clause-33]] \u00b7 [[rtl-best-practices]]\n\n## Subsections & Page Map (11 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `23.1` | General | p. 728 |\n| `23.2` | Module definitions | p. 728 |\n| `23.3` | Module instances (hierarchy) | p. 740 |\n| `23.4` | Nested modules | p. 751 |\n| `23.5` | Extern modules | p. 752 |\n| `23.6` | Hierarchical names | p. 753 |\n| `23.7` | Member selects and hierarchical names | p. 757 |\n| `23.8` | Upwards name referencing | p. 759 |\n| `23.9` | Scope rules | p. 761 |\n| `23.10` | Overriding module parameters | p. 763 |\n| `23.11` | Binding auxiliary code to scopes or instances | p. 771 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "assertions-sva",
+      "clause-03",
+      "clause-25",
+      "clause-26",
+      "clause-27",
+      "clause-33",
+      "rtl-best-practices"
+    ]
+  },
+  "clause-24": {
+    "slug": "clause-24",
+    "filePath": "clauses/clause-24.md",
+    "title": "Clause 24 \u2014 Programs",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "clause",
+      "hierarchy-design",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "24",
+    "pages": "774-779",
+    "links": [
+      "annex-a",
+      "clause-04",
+      "clause-14",
+      "clause-25",
+      "interfaces-clocking",
+      "scheduling-regions"
+    ],
+    "content": "# Clause 24: Programs\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 774\u2013779 (6 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nProgram blocks, Reactive region execution semantics, `$exit`, and anonymous programs.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Program declarations \u2014 Program scheduling semantics \u2014 Programs in conjunction with clocking blocks \u2014 Anonymous programs The module is the basic building block for designs. Modules can contain hierarchies of other modules, nets, variables, subroutine declarations, and procedural statements within always and initial procedures. This construct works extremely well for the description of hardware. However, for the testbench, the emphasis is not in the hardware-level details such as wires, structural hierarchy, and interconnects, but in modeling the complete environment in which a design is verified.\n\n## Related Study Nodes\n\n[[clause-04]] \u00b7 [[clause-14]] \u00b7 [[clause-25]] \u00b7 [[scheduling-regions]] \u00b7 [[interfaces-clocking]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `24.1` | General | p. 774 |\n| `24.2` | Overview | p. 774 |\n| `24.3` | The program construct | p. 774 |\n| `24.4` | Eliminating testbench races | p. 778 |\n| `24.5` | Blocking tasks in cycle/event mode | p. 778 |\n| `24.6` | Program-wide space and anonymous programs | p. 779 |\n| `24.7` | Program control tasks | p. 779 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-03",
+      "clause-04",
+      "clause-14",
+      "clause-25",
+      "interfaces-clocking",
+      "scheduling-regions"
+    ]
+  },
+  "clause-25": {
+    "slug": "clause-25",
+    "filePath": "clauses/clause-25.md",
+    "title": "Clause 25 \u2014 Interfaces",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "clause",
+      "hierarchy-design",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "25",
+    "pages": "780-806",
+    "links": [
+      "annex-a",
+      "clause-14",
+      "clause-23",
+      "clause-24",
+      "interfaces-clocking"
+    ],
+    "content": "# Clause 25: Interfaces\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 780\u2013806 (27 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nInterfaces, `modport` declarations, tasks/functions in interfaces, parameterized interfaces, and `virtual interface` handles.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Purpose of interfaces \u2014 Interface modports \u2014 Parameterized interfaces \u2014 Virtual interfaces \u2014 Accessing interface objects The communication between blocks of a digital system is a critical area that can affect everything from ease of RTL coding to hardware-software partitioning to performance analysis to bus implementation choices and protocol checking. The interface construct in SystemVerilog was specifically created to encapsulate the communication between blocks, allowing a smooth migration from abstract system-level design through successive refinement down to lower level register-transfer and structural views of the design.\n\n## Related Study Nodes\n\n[[clause-14]] \u00b7 [[clause-23]] \u00b7 [[clause-24]] \u00b7 [[interfaces-clocking]]\n\n## Subsections & Page Map (10 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `25.1` | General | p. 780 |\n| `25.2` | Overview | p. 780 |\n| `25.3` | Interface syntax | p. 781 |\n| `25.4` | Ports in interfaces | p. 785 |\n| `25.5` | Modports | p. 786 |\n| `25.6` | Interfaces and specify blocks | p. 792 |\n| `25.7` | Tasks and functions in interfaces | p. 793 |\n| `25.8` | Parameterized interfaces | p. 799 |\n| `25.9` | Virtual interfaces | p. 801 |\n| `25.10` | Access to interface objects | p. 806 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-03",
+      "clause-14",
+      "clause-23",
+      "clause-24",
+      "interfaces-clocking"
+    ]
+  },
+  "clause-26": {
+    "slug": "clause-26",
+    "filePath": "clauses/clause-26.md",
+    "title": "Clause 26 \u2014 Packages",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "clause",
+      "hierarchy-design",
+      "essential",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Essential",
+    "clause": "26",
+    "pages": "807-817",
+    "links": [
+      "annex-a",
+      "annex-g",
+      "clause-03",
+      "clause-08",
+      "clause-23",
+      "rtl-best-practices"
+    ],
+    "content": "# Clause 26: Packages\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 807\u2013817 (11 pages) \u00b7 **Priority:** Essential\n\n## Study Summary\n\nPackages, wildcard vs explicit imports, search order rules, `export`, package headers, and the built-in `std` package.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Package declarations \u2014 Referencing data within packages \u2014 Package search order rules \u2014 Exporting imported names from packages \u2014 The std built-in package 26.2 Package declarations SystemVerilog packages provide an additional mechanism for sharing parameters, data, type, task, function, sequence, property, and checker declarations among multiple SystemVerilog modules, interfaces, programs, and checkers. Packages are explicitly named scopes appearing at the outermost level of the source text (at the same level as top-level modules and primitives). Types, nets, variables, tasks, functions, sequences, properties, and checkers may be declared within a package.\n\n## Related Study Nodes\n\n[[clause-03]] \u00b7 [[clause-08]] \u00b7 [[clause-23]] \u00b7 [[annex-g]] \u00b7 [[rtl-best-practices]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `26.1` | General | p. 807 |\n| `26.2` | Package declarations | p. 807 |\n| `26.3` | Referencing data in packages | p. 808 |\n| `26.4` | Using packages in module headers | p. 812 |\n| `26.5` | Search order rules | p. 813 |\n| `26.6` | Exporting imported names from packages | p. 815 |\n| `26.7` | The std built-in package | p. 816 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-g",
+      "clause-03",
+      "clause-22",
+      "clause-23",
+      "rtl-best-practices"
+    ]
+  },
+  "clause-27": {
+    "slug": "clause-27",
+    "filePath": "clauses/clause-27.md",
+    "title": "Clause 27 \u2014 Generate constructs",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "clause",
+      "hierarchy-design",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "27",
+    "pages": "818-828",
+    "links": [
+      "annex-a",
+      "clause-23",
+      "rtl-best-practices"
+    ],
+    "content": "# Clause 27: Generate constructs\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 818\u2013828 (11 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nGenerate constructs: `genvar`, loop generates, conditional `if`/`case` generates, and hierarchical naming of generate blocks.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Loop generate constructs \u2014 Conditional generate constructs \u2014 External names in unnamed generate constructs Generate constructs are used to either conditionally or multiply instantiate generate blocks into a model. A generate block is a collection of one or more module items. A generate block may not contain port declarations, specify blocks, or specparam declarations. Parameters declared in generate blocks shall be treated as localparams (see 6.20.4). All other module items, including other generate constructs, are allowed in a generate block. Generate constructs provide the ability for parameter values to affect the structure of the design.\n\n## Related Study Nodes\n\n[[clause-23]] \u00b7 [[rtl-best-practices]]\n\n## Subsections & Page Map (6 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `27.1` | General | p. 818 |\n| `27.2` | Overview | p. 818 |\n| `27.3` | Generate construct syntax | p. 818 |\n| `27.4` | Loop generate constructs | p. 820 |\n| `27.5` | Conditional generate constructs | p. 824 |\n| `27.6` | External names for unnamed generate blocks | p. 827 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-23",
+      "rtl-best-practices"
+    ]
+  },
+  "clause-28": {
+    "slug": "clause-28",
+    "filePath": "clauses/clause-28.md",
+    "title": "Clause 28 \u2014 Gate-level and switch-level modeling",
+    "category": "Gate-Level, UDPs & Timing",
+    "tags": [
+      "clause",
+      "gate-timing",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Reference",
+    "clause": "28",
+    "pages": "829-859",
+    "links": [
+      "annex-a",
+      "clause-29",
+      "clause-30"
+    ],
+    "content": "# Clause 28: Gate-level and switch-level modeling\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 829\u2013859 (31 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nGate-level primitives (`and`, `or`, `bufif1`, etc.), MOS/CMOS switches, logic strengths, and gate/net delays.\n\n## LRM Opening Snapshot\n\n28. Gate-level and switch-level modeling This clause describes the following: \u2014 Gate and switch primitives \u2014 Logic strength modeling \u2014 Gate and net delays This clause describes the syntax and semantics of the built-in primitives of gate- and switch-level modeling and how a hardware design can be described using these primitives. There are 14 logic gates and 12 switches predefined in the SystemVerilog to provide the gate- and switch-level modeling facility. Modeling with logic gates and switches has the following advantages: \u2014 Gates provide a much closer one-to-one mapping between the actual circuit and the model. \u2014 There is no continuous assignment equivalent to the bidirectional transfer gate. 28.\n\n## Related Study Nodes\n\n[[clause-29]] \u00b7 [[clause-30]]\n\n## Subsections & Page Map (16 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `28.1` | General | p. 829 |\n| `28.2` | Overview | p. 829 |\n| `28.3` | Gate and switch declaration syntax | p. 829 |\n| `28.4` | and, nand, nor, or, xor, and xnor gates | p. 835 |\n| `28.5` | buf and not gates | p. 836 |\n| `28.6` | bufif1, bufif0, notif1, and notif0 gates | p. 837 |\n| `28.7` | MOS switches | p. 838 |\n| `28.8` | Bidirectional pass switches | p. 839 |\n| `28.9` | CMOS switches | p. 840 |\n| `28.10` | pullup and pulldown sources | p. 841 |\n| `28.11` | Logic strength modeling | p. 842 |\n| `28.12` | Strengths and values of combined signals | p. 843 |\n| `28.13` | Strength reduction by nonresistive devices | p. 855 |\n| `28.14` | Strength reduction by resistive devices | p. 855 |\n| `28.15` | Strengths of net types | p. 855 |\n| `28.16` | Gate and net delays | p. 856 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-29"
+    ]
+  },
+  "clause-29": {
+    "slug": "clause-29",
+    "filePath": "clauses/clause-29.md",
+    "title": "Clause 29 \u2014 User-defined primitives",
+    "category": "Gate-Level, UDPs & Timing",
+    "tags": [
+      "clause",
+      "gate-timing",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "29",
+    "pages": "860-870",
+    "links": [
+      "annex-a",
+      "clause-28"
+    ],
+    "content": "# Clause 29: User-defined primitives\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 860\u2013870 (11 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nUser-defined primitives (UDPs): combinational, level-sensitive, and edge-sensitive state tables.\n\n## LRM Opening Snapshot\n\n29. User-defined primitives This clause describes the following: \u2014 User-defined primitive (UDP) definitions \u2014 Combinational UDPs \u2014 Level-sensitive sequential UDPs \u2014 Edge-sensitive sequential UDPs \u2014 Sequential UDP initialization This clause describes a modeling technique to augment the set of predefined gate primitives by designing and specifying new primitive elements called UDPs. Instances of these new UDPs can be used in exactly the same manner as the gate primitives to represent the circuit being modeled.\n\n## Related Study Nodes\n\n[[clause-28]]\n\n## Subsections & Page Map (10 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `29.1` | General | p. 860 |\n| `29.2` | Overview | p. 860 |\n| `29.3` | UDP definition | p. 860 |\n| `29.4` | Combinational UDPs | p. 864 |\n| `29.5` | Level-sensitive sequential UDPs | p. 865 |\n| `29.6` | Edge-sensitive sequential UDPs | p. 865 |\n| `29.7` | Sequential UDP initialization | p. 866 |\n| `29.8` | UDP instances | p. 868 |\n| `29.9` | Mixing level-sensitive and edge-sensitive descriptions | p. 869 |\n| `29.10` | Level-sensitive dominance | p. 870 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-28"
+    ]
+  },
+  "clause-30": {
+    "slug": "clause-30",
+    "filePath": "clauses/clause-30.md",
+    "title": "Clause 30 \u2014 Specify blocks",
+    "category": "Gate-Level, UDPs & Timing",
+    "tags": [
+      "clause",
+      "gate-timing",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Reference",
+    "clause": "30",
+    "pages": "871-894",
+    "links": [
+      "annex-a",
+      "clause-31",
+      "clause-32"
+    ],
+    "content": "# Clause 30: Specify blocks\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 871\u2013894 (24 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nSpecify blocks, module path declarations (`specparam`, `=>`, `*>`) and pulse filtering behavior.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Module path declarations \u2014 Module path delays \u2014 Mixed path and distributed delays \u2014 Pulse control filtering Two types of constructs are often used to describe delays for structural models such as ASIC cells. They are \u2014 Distributed delays, which specify the time it takes events to propagate through gates and nets inside \u2014 Module path delays, which describe the time it takes an event at a source (input port or inout port) to propagate to a destination (output port or inout port) This clause describes how paths are specified in a module and how delays are assigned to these paths. 30.\n\n## Related Study Nodes\n\n[[clause-31]] \u00b7 [[clause-32]]\n\n## Subsections & Page Map (7 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `30.1` | General | p. 871 |\n| `30.2` | Overview | p. 871 |\n| `30.3` | Specify block declaration | p. 871 |\n| `30.4` | Module path declarations | p. 872 |\n| `30.5` | Assigning delays to module paths | p. 881 |\n| `30.6` | Mixing module path delays and distributed delays | p. 885 |\n| `30.7` | Detailed control of pulse filtering behavior | p. 886 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-28",
+      "clause-31",
+      "clause-32"
+    ]
+  },
+  "clause-31": {
+    "slug": "clause-31",
+    "filePath": "clauses/clause-31.md",
+    "title": "Clause 31 \u2014 Timing checks",
+    "category": "Gate-Level, UDPs & Timing",
+    "tags": [
+      "clause",
+      "gate-timing",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Reference",
+    "clause": "31",
+    "pages": "895-923",
+    "links": [
+      "annex-a",
+      "clause-30",
+      "clause-32"
+    ],
+    "content": "# Clause 31: Timing checks\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 895\u2013923 (29 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nTiming checks: `$setup`, `$hold`, `$setuphold`, `$recovery`, `$removal`, `$width`, `$period`, notifiers, and conditioned events.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Stability timing checks \u2014 Clock and control timing checks \u2014 Edge control specifiers \u2014 Enabling timing checks \u2014 Vectors in timing checks \u2014 Negative timing checks Timing checks can be placed in specify blocks to verify the timing performance of a design by making sure critical events occur within given time limits. The syntax for system timing checks is given in Syntax 31-1.\n\n## Related Study Nodes\n\n[[clause-30]] \u00b7 [[clause-32]]\n\n## Subsections & Page Map (9 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `31.1` | General | p. 895 |\n| `31.2` | Overview | p. 895 |\n| `31.3` | Timing checks using a stability window | p. 898 |\n| `31.4` | Timing checks for clock and control signals | p. 905 |\n| `31.5` | Edge-control specifiers | p. 914 |\n| `31.6` | Notifiers: user-defined responses to timing violations | p. 915 |\n| `31.7` | Enabling timing checks with conditioned events | p. 917 |\n| `31.8` | Vector signals in timing checks | p. 918 |\n| `31.9` | Negative timing checks | p. 919 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-30",
+      "clause-32"
+    ]
+  },
+  "clause-32": {
+    "slug": "clause-32",
+    "filePath": "clauses/clause-32.md",
+    "title": "Clause 32 \u2014 Backannotation using the standard delay format",
+    "category": "Gate-Level, UDPs & Timing",
+    "tags": [
+      "clause",
+      "gate-timing",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "32",
+    "pages": "924-933",
+    "links": [
+      "annex-a",
+      "clause-30",
+      "clause-31"
+    ],
+    "content": "# Clause 32: Backannotation using the standard delay format\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 924\u2013933 (10 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nStandard Delay Format (SDF) backannotation mapping for timing simulation.\n\n## LRM Opening Snapshot\n\n32. Backannotation using the standard delay format This clause describes the following: \u2014 Standard delay format (SDF) annotator \u2014 Mapping SDF constructs to SystemVerilog \u2014 Multiple annotations \u2014 Multiple SDF files \u2014 Pulse limit annotation \u2014 SDF to SystemVerilog value mapping \u2014 The $sdf_annotate SDF file reader SDF files contain timing values for specify path delays, specparam values, timing check constraints, and interconnect delays. SDF files can also contain other information in addition to simulation timing, but these need not concern SystemVerilog simulation.\n\n## Related Study Nodes\n\n[[clause-30]] \u00b7 [[clause-31]]\n\n## Subsections & Page Map (9 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `32.1` | General | p. 924 |\n| `32.2` | Overview | p. 924 |\n| `32.3` | The SDF annotator | p. 924 |\n| `32.4` | Mapping of SDF constructs to SystemVerilog | p. 924 |\n| `32.5` | Multiple annotations | p. 929 |\n| `32.6` | Multiple SDF files | p. 930 |\n| `32.7` | Pulse limit annotation | p. 930 |\n| `32.8` | SDF to SystemVerilog delay value mapping | p. 931 |\n| `32.9` | Loading timing data from an SDF file | p. 932 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-30",
+      "clause-31"
+    ]
+  },
+  "clause-33": {
+    "slug": "clause-33",
+    "filePath": "clauses/clause-33.md",
+    "title": "Clause 33 \u2014 Configuring the contents of a design",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "clause",
+      "hierarchy-design",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "33",
+    "pages": "934-948",
+    "links": [
+      "annex-a",
+      "clause-03",
+      "clause-23"
+    ],
+    "content": "# Clause 33: Configuring the contents of a design\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 934\u2013948 (15 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nDesign configurations (`config`, `design`, `liblist`, `instance`, `cell`) for binding alternate module implementations.\n\n## LRM Opening Snapshot\n\n33. Configuring the contents of a design This clause describes the following: \u2014 Configuration libraries \u2014 Configuration syntax \u2014 Using libraries and configurations To facilitate both the sharing of SystemVerilog designs between designers and/or design groups and the repeatability of the exact contents of a given simulation (or other tool) session, the concept of configurations is used in the SystemVerilog language. A configuration is simply an explicit set of rules to specify the exact source description to be used to represent each instance in a design. The operation of selecting a source representation for an instance is referred to as binding the instance. The following example shows a simple configuration problem: file top.v file adder.\n\n## Related Study Nodes\n\n[[clause-03]] \u00b7 [[clause-23]]\n\n## Subsections & Page Map (8 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `33.1` | General | p. 934 |\n| `33.2` | Overview | p. 934 |\n| `33.3` | Libraries | p. 935 |\n| `33.4` | Configurations | p. 937 |\n| `33.5` | Using libraries and configs | p. 943 |\n| `33.6` | Configuration examples | p. 944 |\n| `33.7` | Displaying library binding information | p. 946 |\n| `33.8` | Library mapping examples | p. 946 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-23"
+    ]
+  },
+  "clause-34": {
+    "slug": "clause-34",
+    "filePath": "clauses/clause-34.md",
+    "title": "Clause 34 \u2014 Protected envelopes",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "clause",
+      "hierarchy-design",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "34",
+    "pages": "949-969",
+    "links": [
+      "annex-a",
+      "annex-o"
+    ],
+    "content": "# Clause 34: Protected envelopes\n\n> **Part:** Part Two: Hierarchy Constructs \u00b7 **Pages:** 949\u2013969 (21 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nProtected envelopes (`pragma protect`) for IP encryption, decryption, and licensing.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 Processing protected envelopes \u2014 Protect pragma directives \u2014 Protect pragma keywords Protected envelopes specify a region of text that shall be transformed prior to analysis by the source language processor. These regions of text are structured to provide the source language processor with the specification of the cryptographic algorithm, key, envelope attributes, and textual design data. All information that identifies a protected envelope is introduced by the protect pragma (see 22.11). This pragma is reserved by this standard for the description of protected envelopes and is the prefix for specifying the regions and processing specifications for each protected envelope.\n\n## Related Study Nodes\n\n[[annex-o]]\n\n## Subsections & Page Map (5 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `34.1` | General | p. 949 |\n| `34.2` | Overview | p. 949 |\n| `34.3` | Processing protected envelopes | p. 949 |\n| `34.4` | Protect pragma directives | p. 951 |\n| `34.5` | Protect pragma keywords | p. 953 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-o"
+    ]
+  },
+  "clause-35": {
+    "slug": "clause-35",
+    "filePath": "clauses/clause-35.md",
+    "title": "Clause 35 \u2014 Direct programming interface",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "clause",
+      "apis-pli",
+      "core",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Core",
+    "clause": "35",
+    "pages": "970-984",
+    "links": [
+      "annex-a",
+      "annex-h",
+      "annex-i",
+      "annex-j",
+      "clause-13",
+      "ipc-and-dpi"
+    ],
+    "content": "# Clause 35: Direct programming interface\n\n> **Part:** Part Three: Application Programming Interfaces \u00b7 **Pages:** 970\u2013984 (15 pages) \u00b7 **Priority:** Core\n\n## Study Summary\n\nDirect Programming Interface (DPI-C): `import \"DPI-C\"` and `export \"DPI-C\"`, pure/context calls, and C type mappings.\n\n## LRM Opening Snapshot\n\n35. Direct programming interface This clause describes the following: \u2014 Direct programming interface (DPI) tasks and functions \u2014 Importing and exporting functions \u2014 Importing and exporting tasks \u2014 Disabling DPI tasks and functions This clause highlights the DPI and provides a detailed description of the SystemVerilog layer of the interface. The C layer is defined in Annex H. DPI is an interface between SystemVerilog and a foreign programming language. It consists of two separate layers: the SystemVerilog layer and a foreign language layer. Both sides of DPI are fully isolated. Which programming language is actually used as the foreign language is transparent and irrelevant for the SystemVerilog side of this interface.\n\n## Related Study Nodes\n\n[[annex-h]] \u00b7 [[annex-i]] \u00b7 [[annex-j]] \u00b7 [[clause-13]] \u00b7 [[ipc-and-dpi]]\n\n## Subsections & Page Map (9 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `35.1` | General | p. 970 |\n| `35.2` | Overview | p. 970 |\n| `35.3` | Two layers of DPI | p. 971 |\n| `35.4` | Global name space of imported and exported functions | p. 972 |\n| `35.5` | Imported tasks and functions | p. 973 |\n| `35.6` | Calling imported functions | p. 981 |\n| `35.7` | Exported functions | p. 982 |\n| `35.8` | Exported tasks | p. 983 |\n| `35.9` | Disabling DPI tasks and functions | p. 983 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-h",
+      "annex-i",
+      "annex-j",
+      "clause-13",
+      "ipc-and-dpi"
+    ]
+  },
+  "clause-36": {
+    "slug": "clause-36",
+    "filePath": "clauses/clause-36.md",
+    "title": "Clause 36 \u2014 Programming language interface (PLI/VPI) overview",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "clause",
+      "apis-pli",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "36",
+    "pages": "985-997",
+    "links": [
+      "annex-a",
+      "annex-k",
+      "annex-m",
+      "clause-37",
+      "clause-38"
+    ],
+    "content": "# Clause 36: Programming language interface (PLI/VPI) overview\n\n> **Part:** Part Three: Application Programming Interfaces \u00b7 **Pages:** 985\u2013997 (13 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nProgramming Language Interface (PLI/VPI) architecture, callbacks, and tool integration overview.\n\n## LRM Opening Snapshot\n\n36. Programming language interface (PLI/VPI) overview This clause describes the following: \u2014 Definition and history of PLI and VPI \u2014 User-defined system tasks and system functions \u2014 VPI sizetf, compiletf, and calltf routines \u2014 Access to SystemVerilog and simulation objects \u2014 List of VPI routines by functional category 36.2 PLI purpose and history The Programming Language Interface (PLI) is a procedural interface that allows foreign language functions to access the internal data structures of a SystemVerilog simulation. The SystemVerilog Verification Procedural Interface (VPI) is part of the PLI.\n\n## Related Study Nodes\n\n[[clause-37]] \u00b7 [[clause-38]] \u00b7 [[annex-k]] \u00b7 [[annex-m]]\n\n## Subsections & Page Map (12 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `36.1` | General | p. 985 |\n| `36.2` | PLI purpose and history | p. 985 |\n| `36.3` | User-defined system task and system function names | p. 986 |\n| `36.4` | User-defined system task and system function arguments | p. 987 |\n| `36.5` | User-defined system task and system function types | p. 987 |\n| `36.6` | User-supplied PLI applications | p. 987 |\n| `36.7` | PLI include files | p. 987 |\n| `36.8` | VPI sizetf, compiletf, and calltf routines | p. 987 |\n| `36.9` | PLI mechanism | p. 988 |\n| `36.10` | VPI access to SystemVerilog objects and simulation objects | p. 990 |\n| `36.11` | List of VPI routines by functional category | p. 991 |\n| `36.12` | VPI backwards compatibility features and limitations | p. 993 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-k",
+      "annex-l",
+      "clause-37",
+      "clause-38",
+      "clause-39",
+      "clause-40",
+      "clause-41",
+      "ipc-and-dpi"
+    ]
+  },
+  "clause-37": {
+    "slug": "clause-37",
+    "filePath": "clauses/clause-37.md",
+    "title": "Clause 37 \u2014 VPI object model diagrams",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "clause",
+      "apis-pli",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Reference",
+    "clause": "37",
+    "pages": "998-1087",
+    "links": [
+      "annex-a",
+      "annex-m",
+      "clause-36",
+      "clause-38",
+      "whats-new-2023"
+    ],
+    "content": "# Clause 37: VPI object model diagrams\n\n> **Part:** Part Three: Application Programming Interfaces \u00b7 **Pages:** 998\u20131087 (90 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nVPI object model diagrams including 2023 updates for nettype declarations, generic interconnect, and concurrent assertions.\n\n## LRM Opening Snapshot\n\n37. VPI object model diagrams This clause describes the following: \u2014 Using VPI data models \u2014 VPI data model diagrams A handle is an opaque reference to an object in the VPI information model. It is represented as a value of the data type vpiHandle (see Annex K); however, the interpretation of the representation is implementation defined. A handle allows a VPI program to refer to an object without assuming details of the representation of the object. The VPI provides functions that operate on objects referred to by handles. The particular operations that are legal for an object referred to by a handle depend on the type of the object.\n\n## Related Study Nodes\n\n[[clause-36]] \u00b7 [[clause-38]] \u00b7 [[annex-m]] \u00b7 [[whats-new-2023]]\n\n## Subsections & Page Map (85 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `37.1` | General | p. 998 |\n| `37.2` | VPI handles | p. 998 |\n| `37.3` | VPI object classifications | p. 999 |\n| `37.4` | Key to data model diagrams | p. 1005 |\n| `37.5` | Module | p. 1008 |\n| `37.6` | Interface | p. 1009 |\n| `37.7` | Modport | p. 1009 |\n| `37.8` | Interface task or function declaration | p. 1009 |\n| `37.9` | Program | p. 1010 |\n| `37.10` | Instance | p. 1011 |\n| `37.11` | Instance arrays | p. 1013 |\n| `37.12` | Scope | p. 1014 |\n| `37.13` | IO declaration | p. 1015 |\n| `37.14` | Ports | p. 1016 |\n| `37.15` | Reference objects | p. 1017 |\n| `37.16` | Nets | p. 1019 |\n| `37.17` | Variables | p. 1025 |\n| `37.18` | Packed array variables | p. 1029 |\n| `37.19` | Variable select | p. 1030 |\n| `37.20` | Memory | p. 1031 |\n| `37.21` | Variable drivers and loads | p. 1031 |\n| `37.22` | Object range | p. 1032 |\n| `37.23` | Nettype declaration | p. 1032 |\n| `37.24` | Generic interconnect | p. 1033 |\n| `37.25` | Typespec | p. 1034 |\n| `37.26` | Structures and unions | p. 1036 |\n| `37.27` | Named events | p. 1037 |\n| `37.28` | Parameter, spec param, def param, param assign | p. 1038 |\n| `37.29` | Virtual interface | p. 1039 |\n| `37.30` | Interface typespec | p. 1041 |\n| `37.31` | Class definition | p. 1042 |\n| `37.32` | Class typespec | p. 1043 |\n| `37.33` | Class variables and class objects | p. 1045 |\n| `37.34` | Constraint, constraint ordering, distribution | p. 1047 |\n| `37.35` | Primitive, prim term | p. 1048 |\n| `37.36` | UDP | p. 1049 |\n| `37.37` | Intermodule path | p. 1049 |\n| `37.38` | Constraint expression | p. 1050 |\n| `37.39` | Module path, path term | p. 1051 |\n| `37.40` | Timing check | p. 1052 |\n| `37.41` | Task and function declaration | p. 1053 |\n| `37.42` | Task and function call | p. 1054 |\n| `37.43` | Frames | p. 1056 |\n| `37.44` | Threads | p. 1057 |\n| `37.45` | Delay terminals | p. 1057 |\n| `37.46` | Net drivers and loads | p. 1058 |\n| `37.47` | Continuous assignment | p. 1059 |\n| `37.48` | Clocking block | p. 1060 |\n| `37.49` | Assertion | p. 1061 |\n| `37.50` | Concurrent assertion | p. 1062 |\n| `37.51` | Property declaration | p. 1063 |\n| `37.52` | Property specification | p. 1064 |\n| `37.53` | Sequence declaration | p. 1065 |\n| `37.54` | Sequence expression | p. 1066 |\n| `37.55` | Immediate assertions | p. 1067 |\n| `37.56` | Multiclock sequence expression | p. 1068 |\n| `37.57` | Let | p. 1068 |\n| `37.58` | Simple expressions | p. 1069 |\n| `37.59` | Expressions | p. 1070 |\n| `37.60` | Atomic statement | p. 1073 |\n| `37.61` | Dynamic prefixing | p. 1074 |\n| `37.62` | Event statement | p. 1075 |\n| `37.63` | Process | p. 1075 |\n| `37.64` | Assignment | p. 1076 |\n| `37.65` | Event control | p. 1076 |\n| `37.66` | While, repeat | p. 1077 |\n| `37.67` | Waits | p. 1077 |\n| `37.68` | Delay control | p. 1077 |\n| `37.69` | Repeat control | p. 1078 |\n| `37.70` | Forever | p. 1078 |\n| `37.71` | If, if\u2013else | p. 1078 |\n| `37.72` | Case, pattern | p. 1079 |\n| `37.73` | Expect | p. 1080 |\n| `37.74` | For | p. 1080 |\n| `37.75` | Do-while, foreach | p. 1080 |\n| `37.76` | Alias statement | p. 1081 |\n| `37.77` | Disables | p. 1081 |\n| `37.78` | Return statement | p. 1081 |\n| `37.79` | Assign statement, deassign, force, release | p. 1082 |\n| `37.80` | Callback | p. 1082 |\n| `37.81` | Time queue | p. 1083 |\n| `37.82` | Active time format | p. 1083 |\n| `37.83` | Attribute | p. 1084 |\n| `37.84` | Iterator | p. 1085 |\n| `37.85` | Generates | p. 1086 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-m",
+      "clause-36",
+      "clause-38",
+      "whats-new-2023"
+    ]
+  },
+  "clause-38": {
+    "slug": "clause-38",
+    "filePath": "clauses/clause-38.md",
+    "title": "Clause 38 \u2014 VPI routine definitions",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "clause",
+      "apis-pli",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "complex",
+    "importance": "Reference",
+    "clause": "38",
+    "pages": "1088-1146",
+    "links": [
+      "annex-a",
+      "annex-k",
+      "annex-m",
+      "clause-36",
+      "clause-37"
+    ],
+    "content": "# Clause 38: VPI routine definitions\n\n> **Part:** Part Three: Application Programming Interfaces \u00b7 **Pages:** 1088\u20131146 (59 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nReference definitions for all standard `vpi_*` routines for inspecting and controlling simulation objects.\n\n## LRM Opening Snapshot\n\n38. VPI routine definitions This clause describes the VPI routines and explains their function, syntax, and usage. The routines are listed in alphabetical order. The following conventions are used in the definitions of the PLI routines described in this clause: \u2014 Synopsis: A brief description of the PLI routine functionality, intended to be used as a quick reference when searching for PLI routines to perform specific tasks. \u2014 Syntax: The exact name of the PLI routine and the order of the arguments passed to the routine. \u2014 Returns: The definition of the value returned when the PLI routine is called, along with a brief description of what the value represents.\n\n## Related Study Nodes\n\n[[clause-36]] \u00b7 [[clause-37]] \u00b7 [[annex-k]] \u00b7 [[annex-m]]\n\n## Subsections & Page Map (41 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `38.1` | General | p. 1088 |\n| `38.2` | vpi_chk_error() | p. 1088 |\n| `38.3` | vpi_compare_objects() | p. 1089 |\n| `38.4` | vpi_control() | p. 1091 |\n| `38.5` | vpi_flush() | p. 1092 |\n| `38.6` | vpi_get() | p. 1092 |\n| `38.7` | vpi_get64() | p. 1093 |\n| `38.8` | vpi_get_cb_info() | p. 1093 |\n| `38.9` | vpi_get_data() | p. 1094 |\n| `38.10` | vpi_get_delays() | p. 1095 |\n| `38.11` | vpi_get_str() | p. 1097 |\n| `38.12` | vpi_get_systf_info() | p. 1098 |\n| `38.13` | vpi_get_time() | p. 1099 |\n| `38.14` | vpi_get_userdata() | p. 1100 |\n| `38.15` | vpi_get_value() | p. 1100 |\n| `38.16` | vpi_get_value_array() | p. 1106 |\n| `38.17` | vpi_get_vlog_info() | p. 1110 |\n| `38.18` | vpi_handle() | p. 1111 |\n| `38.19` | vpi_handle_by_index() | p. 1112 |\n| `38.20` | vpi_handle_by_multi_index() | p. 1112 |\n| `38.21` | vpi_handle_by_name() | p. 1113 |\n| `38.22` | vpi_handle_multi() | p. 1114 |\n| `38.23` | vpi_iterate() | p. 1114 |\n| `38.24` | vpi_mcd_close() | p. 1115 |\n| `38.25` | vpi_mcd_flush() | p. 1116 |\n| `38.26` | vpi_mcd_name() | p. 1116 |\n| `38.27` | vpi_mcd_open() | p. 1117 |\n| `38.28` | vpi_mcd_printf() | p. 1118 |\n| `38.29` | vpi_mcd_vprintf() | p. 1119 |\n| `38.30` | vpi_printf() | p. 1119 |\n| `38.31` | vpi_put_data() | p. 1120 |\n| `38.32` | vpi_put_delays() | p. 1122 |\n| `38.33` | vpi_put_userdata() | p. 1125 |\n| `38.34` | vpi_put_value() | p. 1125 |\n| `38.35` | vpi_put_value_array() | p. 1128 |\n| `38.36` | vpi_register_cb() | p. 1132 |\n| `38.37` | vpi_register_systf() | p. 1140 |\n| `38.38` | vpi_release_handle() | p. 1144 |\n| `38.39` | vpi_remove_cb() | p. 1144 |\n| `38.40` | vpi_scan() | p. 1145 |\n| `38.41` | vpi_vprintf() | p. 1146 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "annex-k",
+      "annex-m",
+      "clause-36",
+      "clause-37"
+    ]
+  },
+  "clause-39": {
+    "slug": "clause-39",
+    "filePath": "clauses/clause-39.md",
+    "title": "Clause 39 \u2014 Assertion API",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "clause",
+      "apis-pli",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "39",
+    "pages": "1147-1155",
+    "links": [
+      "annex-a",
+      "clause-16",
+      "clause-36"
+    ],
+    "content": "# Clause 39: Assertion API\n\n> **Part:** Part Three: Application Programming Interfaces \u00b7 **Pages:** 1147\u20131155 (9 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nAssertion API for registering callbacks and inspecting SVA state from C tools.\n\n## LRM Opening Snapshot\n\nThis clause describes the following: \u2014 SystemVerilog assertion API \u2014 Obtaining assertion handles \u2014 Assertions system callbacks \u2014 Assertion control API functions SystemVerilog provides assertion capabilities to enable the following: \u2014 A user\u2019s C code to react to assertion events \u2014 Third-party assertion \u201cwaveform\u201d dumping tools to be written \u2014 Third-party assertion coverage tools to be written \u2014 Third-party assertion debug tools to be written This subclause defines how to obtain assertion handles and other static assertion information. 39.3.1 Obtaining assertion handles SystemVerilog extends the VPI navigation model to encompass assertions, properties, and sequences.\n\n## Related Study Nodes\n\n[[clause-16]] \u00b7 [[clause-36]]\n\n## Subsections & Page Map (5 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `39.1` | General | p. 1147 |\n| `39.2` | Overview | p. 1147 |\n| `39.3` | Static information | p. 1147 |\n| `39.4` | Dynamic information | p. 1148 |\n| `39.5` | Control functions | p. 1152 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-16"
+    ]
+  },
+  "clause-40": {
+    "slug": "clause-40",
+    "filePath": "clauses/clause-40.md",
+    "title": "Clause 40 \u2014 Code coverage control and API",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "clause",
+      "apis-pli",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "moderate",
+    "importance": "Reference",
+    "clause": "40",
+    "pages": "1156-1169",
+    "links": [
+      "annex-a",
+      "clause-19",
+      "clause-36"
+    ],
+    "content": "# Clause 40: Code coverage control and API\n\n> **Part:** Part Three: Application Programming Interfaces \u00b7 **Pages:** 1156\u20131169 (14 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nCode coverage control and query API for EDA coverage tooling.\n\n## LRM Opening Snapshot\n\n40. Code coverage control and API This clause describes the following: \u2014 SystemVerilog coverage API \u2014 Coverage constants \u2014 Coverage VPI routines \u2014 Coverage VPI extensions This clause defines the coverage API in SystemVerilog. 40.2.1 SystemVerilog coverage API The following criteria are used within this API: a) This API shall be similar for all coverages. A wide number of coverage types are available, with possibly different sets offered by different vendors. Maintaining a common interface across all the different types enhances portability and ease of use. b) At a minimum, the following types of coverage shall be supported: 3) Finite state machine (FSM) coverage c) Coverage APIs shall be extensible in a transparent manner, i.e.\n\n## Related Study Nodes\n\n[[clause-19]] \u00b7 [[clause-36]]\n\n## Subsections & Page Map (5 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `40.1` | General | p. 1156 |\n| `40.2` | Overview | p. 1156 |\n| `40.3` | SystemVerilog real-time coverage access | p. 1157 |\n| `40.4` | FSM recognition | p. 1162 |\n| `40.5` | VPI coverage extensions | p. 1165 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": [
+      "clause-19",
+      "functional-coverage"
+    ]
+  },
+  "clause-41": {
+    "slug": "clause-41",
+    "filePath": "clauses/clause-41.md",
+    "title": "Clause 41 \u2014 Data read API",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "clause",
+      "apis-pli",
+      "reference",
+      "ieee-1800-2023"
+    ],
+    "complexity": "simple",
+    "importance": "Reference",
+    "clause": "41",
+    "pages": "1170-1171",
+    "links": [
+      "annex-a",
+      "clause-36"
+    ],
+    "content": "# Clause 41: Data read API\n\n> **Part:** Part Three: Application Programming Interfaces \u00b7 **Pages:** 1170\u20131171 (2 pages) \u00b7 **Priority:** Reference\n\n## Study Summary\n\nData read API placeholder/deprecated reference retained for standard continuity.\n\n## LRM Opening Snapshot\n\nThis clause has been deprecated. See IEEE Std 1800-2005 for the contents of this clause. Downloaded on IEEE. OctoberAll rightsatreserved. 01,2024 20:05:22 UTC from IEEE Xplore. Restrictions apply. Downloaded on IEEE. OctoberAll rightsatreserved. 01,2024 20:05:22 UTC from IEEE Xplore. Restrictions apply.\n\n## Related Study Nodes\n\n[[clause-36]]\n\n## Subsections & Page Map (0 subsections)\n\n| Section | Title | Printed Page |\n| --- | --- | --- |\n| `41` | Data read API | p. 1170 |\n\n## Active Recall Checklist\n\n- [ ] Skim the subsection map and locate key BNF rules in [[annex-a]].\n- [ ] Review exact page references in `raw/1800-2023.pdf` (PDF page = printed page + 1).\n- [ ] Connect this section to its related deep-dive guides above.",
+    "backlinks": []
+  },
+  "constrained-random": {
+    "slug": "constrained-random",
+    "filePath": "constrained-random.md",
+    "title": "Constrained Random Verification (CRV)",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "crv",
+      "constraints",
+      "randomize",
+      "soft",
+      "dist",
+      "essential"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "clause-08",
+      "clause-18",
+      "clause-19",
+      "functional-coverage",
+      "oop-and-classes",
+      "whats-new-2023"
+    ],
+    "content": "# Constrained Random Verification (CRV)\n\nSynthesizes [[clause-18]] \u2014 the engine behind coverage-driven verification.\n\n## Core Mechanics\n\n- `rand` \u2014 uniformly random subject to active constraints.\n- `randc` \u2014 random-cyclic permutation (hits every legal value once before repeating; **cannot** use `solve...before`!).\n- **Lifecycle:** `pre_randomize()` \u2192 Constraint Solver \u2192 `post_randomize()`.\n\n## Essential Constraint Idioms\n\n```systemverilog\nclass axi_txn;\n  rand bit [3:0] len;\n  rand bit [2:0] size;\n  rand bit [31:0] addr;\n\n  constraint c_burst {\n    soft len inside {[0:15]};\n    size dist {0 := 10, 1 := 20, [2:3] :/ 70};\n    addr % (1 << size) == 0;\n    solve size before addr; // shapes distribution, NOT solution space\n  }\nendclass\n```\n\n## Inline Controls & 2023 Checker Mode\n\n- `txn.randomize() with { local::len == len; };` \u2014 use `local::` to disambiguate outer scope variables!\n- `txn.randomize(null);` (highlighted in Clause 18.11 of 1800-2023) checks whether current state satisfies all constraints without generating new random values.\n- `std::randomize(a, b) with { a < b; };` randomizes non-class variables cleanly.\n\n## Cross-Links\n\n[[clause-18]] \u00b7 [[clause-08]] \u00b7 [[clause-19]] \u00b7 [[functional-coverage]] \u00b7 [[oop-and-classes]] \u00b7 [[whats-new-2023]]",
+    "backlinks": [
+      "clause-18",
+      "functional-coverage",
+      "oop-and-classes",
+      "whats-new-2023"
+    ]
+  },
+  "data-types-guide": {
+    "slug": "data-types-guide",
+    "filePath": "data-types-guide.md",
+    "title": "SystemVerilog Data Types & Aggregate Structures",
+    "category": "Data Types, Aggregates & OOP",
+    "tags": [
+      "types",
+      "arrays",
+      "queues",
+      "structs",
+      "map",
+      "essential"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "clause-06",
+      "clause-07",
+      "clause-11",
+      "rtl-best-practices",
+      "whats-new-2023"
+    ],
+    "content": "# SystemVerilog Data Types & Aggregate Structures\n\nCovers [[clause-06]] and [[clause-07]] \u2014 the bedrock of synthesizable RTL modeling and dynamic verification data structures.\n\n## 2-State vs 4-State Types\n\n| Type | States | Width | Signed? | Typical Use |\n| --- | --- | --- | --- | --- |\n| `logic` | 4-state (`0,1,x,z`) | 1-bit (vectorizable) | Unsigned default | Synthesizable RTL (replaces `reg`) |\n| `bit` | 2-state (`0,1`) | 1-bit | Unsigned | Fast TB flags & vectors |\n| `byte` / `shortint` / `int` / `longint` | 2-state | 8/16/32/64 | Signed | Loops, counters, TLM packets |\n| `integer` / `time` | 4-state | 32 / 64 | Signed / Unsigned | Legacy / simulation time |\n\n> **Gotcha:** Passing an `x` into a 2-state `bit` or `int` silently coerces `x`/`z` to `0` \u2014 dangerous when checking reset propagation!\n\n## Packed vs Unpacked Arrays & Dynamic Containers\n\n- **Packed array** (`logic [3:0][7:0] bus`): contiguous bit vector, synthesizable, supports arithmetic and slicing.\n- **Unpacked array** (`logic [7:0] mem [0:255]`): element storage, models RAMs/register files.\n- **Dynamic array** (`int d[]`): allocated at runtime via `new[N]`; ideal for variable-size packet payloads.\n- **Queue** (`int q[$]`): O(1) `push_front`, `push_back`, `pop_front`, `pop_back`; ideal for scoreboards & FIFOs.\n- **Associative array** (`int aa[string]`): sparse hash-like storage; ideal for modeling huge address spaces in TB memory models.\n\n## 2023 Highlight: Functional `map()`\n\nIn IEEE 1800-2023 ([[whats-new-2023]], Clause 7.12.5):\n```systemverilog\nint scaled[] = A.map(x) with (x * 2 + x.index);\n```\n\n## Cross-Links\n\n[[clause-06]] \u00b7 [[clause-07]] \u00b7 [[clause-11]] \u00b7 [[whats-new-2023]] \u00b7 [[rtl-best-practices]]",
+    "backlinks": [
+      "annex-p",
+      "clause-06",
+      "clause-07",
+      "clause-11",
+      "whats-new-2023"
+    ]
+  },
+  "functional-coverage": {
+    "slug": "functional-coverage",
+    "filePath": "functional-coverage.md",
+    "title": "Functional Coverage Modeling",
+    "category": "Verification (SVA, CRV & Coverage)",
+    "tags": [
+      "coverage",
+      "covergroup",
+      "coverpoint",
+      "cross",
+      "bins",
+      "essential"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "clause-18",
+      "clause-19",
+      "clause-40",
+      "constrained-random",
+      "oop-and-classes"
+    ],
+    "content": "# Functional Coverage Modeling\n\nSynthesizes [[clause-19]] \u2014 closing the loop on verification completeness.\n\n## Anatomy of a `covergroup`\n\n```systemverilog\ncovergroup cg_pkt @(posedge clk);\n  option.per_instance = 1;\n  cp_len : coverpoint len {\n    bins small       = {[1:16]};\n    bins medium_[]   = {[17:64]};\n    bins jumbo       = {[65:255]};\n    illegal_bins bad = {0};\n  }\n  cp_cmd : coverpoint cmd iff (valid);\n  cx_cmd_len : cross cp_cmd, cp_len {\n    ignore_bins ign = binsof(cp_cmd.NOP);\n  }\nendgroup\n```\n\n## Key Gotchas\n\n- `auto_bin_max` defaults to **64** \u2014 wide signals silently bucket ranges unless you declare explicit bins!\n- Inside a class (Clause 19.4), an embedded covergroup must be constructed (`cg = new();`) inside the class constructor `new()`.\n- Distinguish `option` (per-instance) from `type_option` (aggregate across all instances).\n\n## Cross-Links\n\n[[clause-19]] \u00b7 [[clause-18]] \u00b7 [[clause-40]] \u00b7 [[constrained-random]] \u00b7 [[oop-and-classes]]",
+    "backlinks": [
+      "clause-19",
+      "constrained-random"
+    ]
+  },
+  "interfaces-clocking": {
+    "slug": "interfaces-clocking",
+    "filePath": "interfaces-clocking.md",
+    "title": "Interfaces, Modports & Clocking Blocks",
+    "category": "Hierarchy, Interfaces & Packages",
+    "tags": [
+      "interfaces",
+      "modport",
+      "clocking",
+      "virtual-interface",
+      "essential"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "clause-04",
+      "clause-14",
+      "clause-24",
+      "clause-25",
+      "scheduling-regions"
+    ],
+    "content": "# Interfaces, Modports & Clocking Blocks\n\nSynthesizes [[clause-14]], [[clause-24]], and [[clause-25]] \u2014 connecting DUT RTL cleanly to OOP testbenches.\n\n## Interface + Modport + Clocking Block Pattern\n\n```systemverilog\ninterface bus_if (input logic clk);\n  logic       req, gnt;\n  logic [7:0] data;\n\n  clocking cb @(posedge clk);\n    default input #1step output #0;\n    output req, data;\n    input  gnt;\n  endclocking\n\n  modport DUT (input clk, req, data, output gnt);\n  modport TB  (clocking cb);\nendinterface\n```\n\n- `input #1step` samples in the **Preponed** region \u2014 guaranteed race-free against RTL `always_ff` updates!\n- Testbench classes cannot instantiate interfaces directly; pass a `virtual bus_if` handle via `uvm_config_db` or constructors.\n\n## Cross-Links\n\n[[clause-14]] \u00b7 [[clause-24]] \u00b7 [[clause-25]] \u00b7 [[clause-04]] \u00b7 [[scheduling-regions]]",
+    "backlinks": [
+      "clause-14",
+      "clause-24",
+      "clause-25",
+      "scheduling-regions"
+    ]
+  },
+  "ipc-and-dpi": {
+    "slug": "ipc-and-dpi",
+    "filePath": "ipc-and-dpi.md",
+    "title": "Interprocess Sync, Fork/Join & DPI-C",
+    "category": "Foreign APIs (DPI-C & VPI)",
+    "tags": [
+      "ipc",
+      "semaphore",
+      "mailbox",
+      "fork-join",
+      "dpi-c",
+      "core"
+    ],
+    "complexity": "moderate",
+    "importance": "Core",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "annex-g",
+      "annex-h",
+      "clause-09",
+      "clause-13",
+      "clause-15",
+      "clause-35",
+      "clause-36"
+    ],
+    "content": "# Interprocess Sync, Fork/Join & DPI-C\n\nSynthesizes [[clause-09]], [[clause-15]], [[clause-35]], and [[annex-h]].\n\n## Process Fork Flavors\n\n- `fork ... join` \u2014 waits for **all** spawned threads.\n- `fork ... join_any` \u2014 resumes as soon as the **first** thread completes (common timeout pattern with `disable fork`).\n- `fork ... join_none` \u2014 spawns background threads immediately without blocking.\n\n> **Classic Trap:** Inside a `for` loop spawning `fork ... join_none`, capture loop variables with `automatic int idx = i;` so every thread doesn't see the final loop value!\n\n## Synchronization Primitives (`std` package, [[annex-g]])\n\n- **`semaphore`**: counting mutex (`get(n)`, `put(n)`, `try_get(n)`).\n- **`mailbox #(T)`**: typed FIFO channel between producer/consumer threads (`put`, `get`, `peek`, `try_*`).\n- **`event`**: trigger via `->e` (blocking) or `->>e` (nonblocking in NBA); prefer `wait(e.triggered)` over `@e` to avoid same-delta missed-event races.\n\n## DPI-C Fast Foreign Interface ([[clause-35]])\n\n```systemverilog\nimport \"DPI-C\" pure function int crc32_calc(input int data);\nexport \"DPI-C\" task sv_drive_word;\n```\n\nDPI-C lets C/C++ golden reference models plug directly into SystemVerilog with near-zero call overhead \u2014 far simpler than legacy VPI ([[clause-36]]).\n\n## Cross-Links\n\n[[clause-09]] \u00b7 [[clause-13]] \u00b7 [[clause-15]] \u00b7 [[clause-35]] \u00b7 [[annex-g]] \u00b7 [[annex-h]]",
+    "backlinks": [
+      "annex-h",
+      "clause-09",
+      "clause-13",
+      "clause-15",
+      "clause-35"
+    ]
+  },
+  "oop-and-classes": {
+    "slug": "oop-and-classes",
+    "filePath": "oop-and-classes.md",
+    "title": "Object-Oriented Programming & 2023 Class Features",
+    "category": "Data Types, Aggregates & OOP",
+    "tags": [
+      "oop",
+      "classes",
+      "polymorphism",
+      "weak_reference",
+      "final",
+      "essential"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "annex-g",
+      "clause-08",
+      "clause-18",
+      "clause-19",
+      "constrained-random",
+      "whats-new-2023"
+    ],
+    "content": "# Object-Oriented Programming & 2023 Class Features\n\nSynthesizes [[clause-08]] \u2014 essential for UVM, VIP architecture, and modern SystemVerilog verification.\n\n## Core OOP Pillars in SystemVerilog\n\n- **Encapsulation:** default `public`, plus `local` (class only) and `protected` (class + subclasses).\n- **Inheritance & Polymorphism:** `virtual function`/`task` enables dynamic dispatch through a base-class handle; `pure virtual` defines abstract contracts; `interface class` + `implements` gives multiple inheritance of APIs.\n- **Memory Management:** Automatic garbage collection based on reachability: *strongly reachable*, *weakly reachable* (new in 2023!), and *unreachable*.\n- **Parameterized Classes:** `class driver #(parameter type class T = base_txn);` \u2014 note that each specialization has its **own separate static members**.\n\n## Shallow vs Deep Copy\n\n- `dst = src;` copies the **handle** (both point to the same object).\n- `dst = new src;` performs a **shallow copy** (copies properties, but nested object handles still alias!).\n- Write a virtual `copy()` / `clone()` method for a true **deep copy**.\n\n## New in 1800-2023\n\n- **`:final`** seals classes or methods against extension/override.\n- **`:initial`** asserts a method introduces a new virtual slot (not accidentally overriding).\n- **`:extends`** asserts a method actually overrides a base-class method.\n- **`std::weak_reference#(T)`** (Clause 8.30, [[annex-g]]) avoids memory leaks in caches/observers.\n\n## Cross-Links\n\n[[clause-08]] \u00b7 [[clause-18]] \u00b7 [[clause-19]] \u00b7 [[annex-g]] \u00b7 [[whats-new-2023]] \u00b7 [[constrained-random]]",
+    "backlinks": [
+      "clause-08",
+      "constrained-random",
+      "functional-coverage",
+      "whats-new-2023"
+    ]
+  },
+  "rtl-best-practices": {
+    "slug": "rtl-best-practices",
+    "filePath": "rtl-best-practices.md",
+    "title": "Synthesizable RTL Design Guidelines",
+    "category": "Procedural RTL & Expressions",
+    "tags": [
+      "rtl",
+      "always_comb",
+      "always_ff",
+      "packages",
+      "generate",
+      "essential"
+    ],
+    "complexity": "moderate",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "annex-c",
+      "clause-03",
+      "clause-09",
+      "clause-10",
+      "clause-12",
+      "clause-23",
+      "clause-26",
+      "clause-27"
+    ],
+    "content": "# Synthesizable RTL Design Guidelines\n\nSynthesizes [[clause-09]], [[clause-10]], [[clause-12]], [[clause-23]], [[clause-26]], and [[clause-27]] for clean ASIC/FPGA design.\n\n## Core Rules\n\n1. **Use intent-specific procedural blocks:**\n   - `always_ff @(posedge clk or negedge rst_n)` for flip-flops (`<=` only).\n   - `always_comb` for combinational logic (`=` only; automatically infers sensitivity and runs at time 0!).\n   - `always_latch` when intentionally inferring transparent latches.\n2. **Replace `defparam` (deprecated in [[annex-c]])** with explicit named parameter overrides `#(.WIDTH(32))`.\n3. **Use `typedef enum logic [...]`** for FSM states so waveforms and linters show human-readable names.\n4. **Use `package` + `import pkg::*;`** cleanly, and avoid wildcard imports into compilation-unit scope (`$unit`).\n5. **Prefer `.*` or explicit `.port(sig)`** connections to prevent silent positional width mismatches.\n6. **Be cautious with `unique case` / `priority case`**: mismatches trigger runtime assertions AND synthesis assumptions about don't-care logic!\n\n## Cross-Links\n\n[[clause-03]] \u00b7 [[clause-09]] \u00b7 [[clause-10]] \u00b7 [[clause-12]] \u00b7 [[clause-23]] \u00b7 [[clause-26]] \u00b7 [[clause-27]] \u00b7 [[annex-c]]",
+    "backlinks": [
+      "clause-03",
+      "clause-09",
+      "clause-10",
+      "clause-12",
+      "clause-23",
+      "clause-26",
+      "clause-27",
+      "data-types-guide",
+      "scheduling-regions"
+    ]
+  },
+  "scheduling-regions": {
+    "slug": "scheduling-regions",
+    "filePath": "scheduling-regions.md",
+    "title": "Stratified Event Queue & Scheduling Semantics",
+    "category": "Foundations & Scheduling",
+    "tags": [
+      "scheduling",
+      "race-conditions",
+      "nba",
+      "reactive",
+      "essential"
+    ],
+    "complexity": "complex",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "assertions-sva",
+      "clause-04",
+      "clause-09",
+      "clause-10",
+      "clause-14",
+      "clause-16",
+      "clause-24",
+      "interfaces-clocking",
+      "rtl-best-practices"
+    ],
+    "content": "# Stratified Event Queue & Scheduling Semantics\n\nClause **4** ([[clause-04]]) is the single highest-ROI chapter in the entire LRM for eliminating RTL/testbench race conditions and acing VLSI interviews.\n\n## The Time-Slot Execution Loop\n\nWithin a single simulation time slot, SystemVerilog separates **Design Regions** from **Testbench (Reactive) Regions** around the **Observed** assertion evaluation region:\n\n1. **Preponed** \u2014 Samples stable pre-edge values used by concurrent assertions ([[assertions-sva]]) and clocking block inputs ([[interfaces-clocking]]).\n2. **Active** \u2014 Evaluates blocking assignments (`=`), continuous `assign`, RHS of NBA (`<=`), `$display`, and RTL `always_comb`/`always_ff`/`always` blocks.\n3. **Inactive** \u2014 `#0` explicit zero-delay events (discouraged in RTL; loops back to Active).\n4. **NBA (Nonblocking Assign Update)** \u2014 Updates LHS of all scheduled `<=` assignments (loops back to Active if triggered).\n5. **Observed** \u2014 Evaluates concurrent assertion properties ([[clause-16]]).\n6. **Reactive** \u2014 Runs `program` block processes ([[clause-24]]), assertion action blocks, and clocking block outputs.\n7. **Re-Inactive** \u2014 `#0` events from Reactive code.\n8. **Re-NBA** \u2014 Nonblocking assignment updates from Reactive code (loops back to Reactive).\n9. **Postponed** \u2014 Read-only region for `$strobe`, `$monitor`, and final sampling. No value changes allowed!\n\n## Golden Rules to Avoid Races\n\n- Use **nonblocking (`<=`)** in sequential `always_ff` blocks so RHS reads happen in Active and LHS writes commit cleanly in NBA.\n- Use **blocking (`=`)** in combinational `always_comb` / `always_latch` blocks.\n- Never mix `=` and `<=` on the same variable.\n- Prefer **clocking blocks** ([[clause-14]]) over legacy `program` blocks in modern UVM testbenches for deterministic sampling/driving skews.\n\n## Cross-Links\n\n[[clause-04]] \u00b7 [[clause-09]] \u00b7 [[clause-10]] \u00b7 [[clause-14]] \u00b7 [[clause-16]] \u00b7 [[clause-24]] \u00b7 [[interfaces-clocking]] \u00b7 [[rtl-best-practices]]",
+    "backlinks": [
+      "assertions-sva",
+      "clause-04",
+      "clause-10",
+      "clause-14",
+      "clause-24",
+      "interfaces-clocking"
+    ]
+  },
+  "whats-new-2023": {
+    "slug": "whats-new-2023",
+    "filePath": "whats-new-2023.md",
+    "title": "What's New in IEEE Std 1800-2023 vs 1800-2017",
+    "category": "2023 Revision Highlights",
+    "tags": [
+      "ieee-1800-2023",
+      "delta",
+      "revision",
+      "essential"
+    ],
+    "complexity": "moderate",
+    "importance": "Essential",
+    "clause": "",
+    "pages": "",
+    "links": [
+      "annex-b",
+      "annex-c",
+      "annex-g",
+      "clause-05",
+      "clause-06",
+      "clause-07",
+      "clause-08",
+      "clause-18",
+      "clause-19",
+      "clause-37",
+      "constrained-random",
+      "data-types-guide",
+      "oop-and-classes"
+    ],
+    "content": "# What's New in IEEE Std 1800-2023 vs 1800-2017\n\nVerified directly against your downloaded `1800-2017.pdf` and `1800-2023.pdf` LRMs. **Good news for tool compatibility:** Annex B reserves the exact same **248 keywords** \u2014 no new reserved keywords were introduced in 2023!\n\n## Headline Language Additions\n\n### 1. Triple-Quoted Multiline String Literals (`\"\"\"...\"\"\"`) \u2014 [[clause-05]]\nSyntax 5-3 adds `triple_quoted_string`, letting you embed newlines and unescaped single double-quotes directly inside string literals (great for UVM banners, SVUnit messages, and DPI/code templates).\n\n```systemverilog\nstring banner = \"\"\"\n  IEEE 1800-2023\n  \"Zero\" backslash escapes needed for quotes or newlines!\n\"\"\";\n```\n\n### 2. Class & Method Inheritance Specifiers (`:final`, `:initial`, `:extends`) \u2014 [[clause-08]]\nCompile-time intent specifiers prevent accidental subclassing and catch silent method-signature mismatch bugs (e.g., typoed overrides!).\n\n```systemverilog\nclass :final TopPacket extends LinkedPacket;\n  // Cannot be extended further (just like std::process in Annex G.6)\nendclass\n\nclass Base;\n  virtual function :initial void f1(); endfunction\nendclass\n\nclass Derived extends Base;\n  virtual function :extends :final void f1(); endfunction\nendclass\n```\n\n### 3. Weak References (`std::weak_reference`) \u2014 [[clause-08]], [[annex-g]]\nNew Clause **8.30** & Annex **G.7** add `class weak_reference #(type class T)` inside the built-in `std` package so caches, observers, and scoreboards can point to objects without preventing automatic garbage collection.\n\n```systemverilog\nimport std::*;\nweak_reference#(my_txn) wr = new(txn_handle);\nmy_txn live = wr.get(); // returns null if object was collected\n```\n\n### 4. Typed Parameter Restrictions \u2014 [[clause-06]]\nClause 6 now lets you constrain `parameter type` declarations to specific basic data categories, catching misuse at elaboration time:\n\n```systemverilog\nmodule fifo #(\n  parameter type struct T_DATA = my_pkg::pkt_t,\n  parameter type enum   T_MODE = my_pkg::mode_e\n) ( ... );\n```\n\nSupported forms: `type enum`, `type struct`, `type union`, `type class`, and `type interface class`.\n\n### 5. Array `map()` Transformation Method \u2014 [[clause-07]]\nNew array manipulation method (Clause 7.12.5) with functional `with (...)` syntax and `item.index` access:\n\n```systemverilog\nint A[] = '{1, 2, 3};\nint B[] = '{3, 4, 6};\nint C[] = A.map(a) with (a + B[a.index]); // '{4, 6, 9}\n```\n\n### 6. Inline Random Variable Control & Verification Refinements \u2014 [[clause-18]], [[clause-19]], [[clause-37]]\n- Explicit `randomize(null)` checker-mode semantics (Clause 18.11) and tightened inline `with` constraint rules (Clause 18.7).\n- Clarified covergroup usage inside classes (Clause 19.4), timescale system tasks (Clause 20.4), severity tasks (Clause 20.10), and VPI models for nettypes, generic interconnects, and concurrent assertions (Clause 37.23, 37.24, 37.50).\n\n## Cross-Links\n\n[[oop-and-classes]] \u00b7 [[data-types-guide]] \u00b7 [[constrained-random]] \u00b7 [[clause-05]] \u00b7 [[clause-06]] \u00b7 [[clause-07]] \u00b7 [[clause-08]] \u00b7 [[annex-b]] \u00b7 [[annex-c]] \u00b7 [[annex-g]]",
+    "backlinks": [
+      "annex-c",
+      "annex-g",
+      "clause-01",
+      "clause-05",
+      "clause-06",
+      "clause-07",
+      "clause-08",
+      "clause-18",
+      "clause-37",
+      "constrained-random",
+      "data-types-guide",
+      "oop-and-classes"
+    ]
+  }
+}
